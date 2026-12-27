@@ -2050,6 +2050,7 @@ static const struct RichBgConfig sRichBgConfigGeneric =
     {{0xFF, 0xFF}, {0, 0}, 0, RGB(7, 6, 11), RGB(19, 18, 23), 50};
 
 EWRAM_DATA static const struct RichBgConfig *sRichConfig = NULL;
+static u8 sRichFadeFrames;
 
 // data[0] scanline armado, data[1] temporizador,
 // data[2..3] sombras del jugador (posiciones izquierda/derecha),
@@ -2088,13 +2089,9 @@ static void RichRestoreIdle(struct Task *task)
 
 static void RichDisarm(struct Task *task)
 {
-    if (task->data[0])
-    {
-        gScanlineEffect.state = 3;
-        SetGpuReg(REG_OFFSET_BLDCNT, 0);
-        SetGpuReg(REG_OFFSET_BLDY, 0);
-        task->data[0] = 0;
-    }
+    // La banda va horneada en el tilemap; al salir de combate el
+    // tilemap y las paletas se recargan, no hay registros que soltar.
+    task->data[0] = 0;
     RichRestoreIdle(task);
     gBattleBgDriftX = 0;
 }
@@ -2217,7 +2214,7 @@ static void RichUpdateShadows(struct Task *task)
     // (monbg, flashes): no recolorear la sombra con ese color, que
     // clarea/oscurece de golpe. Solo reponer si la hoja se recargo.
     if ((paletteChanged || platformColor != sRichShadowPlatformColor)
-        && !gAnimScriptActive)
+        && !gAnimScriptActive && !gPaletteFade.active)
     {
         // Terrestre: nucleo con color sin llegar a mancha; volador: ligera.
         static const u8 amounts[2][3] = {{4, 6, 8}, {2, 4, 5}};
@@ -2382,6 +2379,86 @@ static void RichFillBandBuffers(void)
     }
 }
 
+
+// Banda de foco horneada en tilemap+paleta, sin BLDY ni scanline:
+// las filas lejanas (0-5) y el borde inferior (13-14) del terreno
+// BG3 se remapean a bancos de paleta oscurecidos (10-12, libres en
+// combate) copia de los del terreno (2-4). Asi el sombreado persiste
+// durante cualquier animacion aunque tome el blending (alpha de
+// Gruñido/Pistola Agua, monbg, flashes) y se funde a negro uniforme
+// con el resto, sin clareo al atacar ni franjas al terminar.
+// Se reaplica si restorebg/reshow recarga el tilemap.
+static u16 sRichBandPalChecksum;
+static void RichApplyBand(struct Task *task)
+{
+    volatile u16 *tilemap = (volatile u16 *)BG_SCREEN_ADDR(26);
+    s32 row, col, bank, i;
+    u16 checksum = 0;
+    s32 amount = 4 * sRichConfig->bandScale / 100;
+    if (amount < 1)
+        amount = 1;
+    // Refresco incondicional: monbg y otros fondos de animacion
+    // cargan su paleta sobre los bancos 10-12 y hay que reponer la
+    // copia oscurecida al frame siguiente, sin depender de checksum.
+    if (TRUE)
+    {
+        sRichBandPalChecksum = checksum;
+        for (bank = 0; bank < 3; bank++)
+            for (i = 0; i < 16; i++)
+            {
+                u16 dark = RichBlendToward(
+                    gPlttBufferUnfaded[BG_PLTT_ID(2 + bank) + i],
+                    RGB_BLACK, amount);
+                gPlttBufferUnfaded[BG_PLTT_ID(10 + bank) + i] = dark;
+                if (!gPaletteFade.active)
+                    gPlttBufferFaded[BG_PLTT_ID(10 + bank) + i] = dark;
+            }
+    }
+    // Remapeo idempotente: solo toca entradas aun en bancos 2-4,
+    // asi se reaplica tras restorebg sin depender de una entrada.
+    for (row = 0; row < 20; row++)
+    {
+        if (row >= 6 && row != 13 && row != 14)
+            continue;
+        for (col = 0; col < 32; col++)
+        {
+            u16 entry = tilemap[row * 32 + col];
+            u16 pal = (entry >> 12) & 0xF;
+            if (pal >= 2 && pal <= 4)
+                tilemap[row * 32 + col] =
+                    (entry & 0x0FFF) | ((pal + 8) << 12);
+        }
+    }
+    task->data[0] = 1;
+}
+
+// Repone el charco de luz si una animacion restauro la paleta del
+// fondo. Solo con el blending libre u nuestro: con monbg/alpha en
+// curso la paleta BG puede ser la silueta y no hay que tintarla.
+static void RichRestorePool(struct Task *task)
+{
+    s32 j;
+    if (!task->data[6] || sRichConfig->poolIdx[0] == 0xFF)
+        return;
+    if (GetGpuReg(REG_OFFSET_BLDCNT) != 0
+        && GetGpuReg(REG_OFFSET_BLDCNT)
+            != (BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN))
+        return;
+    for (j = 0; j < 2; j++)
+    {
+        u16 idx = BG_PLTT_ID(2) + sRichConfig->poolIdx[j];
+        u16 want = RichBlendToward(task->data[4 + j],
+                                   sRichConfig->poolTarget[j],
+                                   sRichConfig->poolAmount);
+        if (gPlttBufferUnfaded[idx] != want)
+        {
+            gPlttBufferUnfaded[idx] = want;
+            if (!gPaletteFade.active)
+                gPlttBufferFaded[idx] = want;
+        }
+    }
+}
+
 static void Task_BattleRichBg(u8 taskId)
 {
     struct Task *task = &gTasks[taskId];
@@ -2395,99 +2472,37 @@ static void Task_BattleRichBg(u8 taskId)
     }
     // La sombra sigue al Pokemon incluso dormidos (animaciones incluidas).
     RichUpdateShadows(task);
-    // La banda de foco NO se desarma al empezar una animacion: hacerlo
-    // aclaraba el fondo de golpe en cada ataque. Solo cede si la
-    // animacion se apropia del scanline (otro destino o parado) o del
-    // blending (BLDCNT distinto del nuestro o BLDY fijado por ella,
-    // p. ej. monbg/setalpha o el fondo negro de Sorpresa/Maldicion);
-    // al terminar, se rearma abajo y el fondo no cambia de brillo.
-    if (task->data[0]
-        && (gScanlineEffect.dmaDest != (void *)&REG_BLDY
-            || gScanlineEffect.state == 0))
+    if (gPaletteFade.active)
     {
-        // Scanline limpiado o tomado por otro (reshow, olas): no tocar
-        // registros ajenos, solo dar la banda por desarmada.
-        task->data[0] = 0;
-    }
-    else if (task->data[0] && (gAnimScriptActive || gPaletteFade.active)
-             && (GetGpuReg(REG_OFFSET_BLDCNT)
-                     != (BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN)
-                 || GetGpuReg(REG_OFFSET_BLDY) != 0))
-    {
-        gScanlineEffect.state = 3;
-        task->data[0] = 0;
-        // Devolver a la animacion su BLDY: el DMA de la banda lo
-        // estuvo sobrescribiendo por scanline hasta este frame.
-        if (GetGpuReg(REG_OFFSET_BLDY) != 0)
-            SetGpuReg(REG_OFFSET_BLDY, GetGpuReg(REG_OFFSET_BLDY));
-    }
-    if (gAnimScriptActive || gPaletteFade.active)
-    {
-        // Idle y deriva si ceden ante la animacion; la banda se queda.
+        // Fundido uniforme: banda y sombras van en paleta/tilemap y
+        // se funden con el resto; no recolorear nada durante el fade.
         RichRestoreIdle(task);
         gBattleBgDriftX = 0;
         return;
     }
+    if (gAnimScriptActive)
+    {
+        // Idle y deriva ceden ante la animacion; la banda se rearma
+        // en cuanto el blending queda libre y el charco se repone,
+        // para que el sombreado no desaparezca durante el ataque.
+        RichRestoreIdle(task);
+        gBattleBgDriftX = 0;
+        RichApplyBand(task);
+        RichRestorePool(task);
+        return;
+    }
+    sRichFadeFrames = 0;
     task->data[1]++;
 
-    if (!task->data[0] && gScanlineEffect.state == 0)
+    RichApplyBand(task);
+    // Charco de luz: guardar colores originales la primera vez.
+    if (!task->data[6] && sRichConfig->poolIdx[0] != 0xFF)
     {
-        struct ScanlineEffectParams params;
-        params.dmaDest = (void *)&REG_BLDY;
-        params.dmaControl = SCANLINE_EFFECT_DMACNT_16BIT;
-        params.initState = 1;
-        params.unused9 = 0;
-        RichFillBandBuffers();
-        SetGpuReg(REG_OFFSET_BLDY, 0);
-        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN);
-        ScanlineEffect_SetParams(params);
-        task->data[0] = 1;
-        // Charco de luz: indices de plataforma del terreno (tabla),
-        // calentados/aclarados desde el color original guardado, sin
-        // componer en cada rearme y respetando la paleta de la hora.
-        if (sRichConfig->poolIdx[0] != 0xFF)
-        {
-            s32 j;
-            if (!task->data[6])
-            {
-                task->data[4] = gPlttBufferUnfaded[BG_PLTT_ID(2) + sRichConfig->poolIdx[0]];
-                task->data[5] = gPlttBufferUnfaded[BG_PLTT_ID(2) + sRichConfig->poolIdx[1]];
-                task->data[6] = 1;
-            }
-            for (j = 0; j < 2; j++)
-            {
-                u16 idx = BG_PLTT_ID(2) + sRichConfig->poolIdx[j];
-                gPlttBufferUnfaded[idx] = RichBlendToward(task->data[4 + j],
-                                                          sRichConfig->poolTarget[j],
-                                                          sRichConfig->poolAmount);
-                gPlttBufferFaded[idx] = gPlttBufferUnfaded[idx];
-            }
-        }
+        task->data[4] = gPlttBufferUnfaded[BG_PLTT_ID(2) + sRichConfig->poolIdx[0]];
+        task->data[5] = gPlttBufferUnfaded[BG_PLTT_ID(2) + sRichConfig->poolIdx[1]];
+        task->data[6] = 1;
     }
-
-    // Si una animacion restauro la paleta del fondo y se llevo el
-    // charco de luz, reponerlo (la banda ya no se desarma, asi que el
-    // rearme de arriba no siempre pasa por aqui tras un ataque).
-    if (task->data[0] && task->data[6] && sRichConfig->poolIdx[0] != 0xFF)
-    {
-        s32 j;
-        for (j = 0; j < 2; j++)
-        {
-            u16 idx = BG_PLTT_ID(2) + sRichConfig->poolIdx[j];
-            u16 want = RichBlendToward(task->data[4 + j],
-                                       sRichConfig->poolTarget[j],
-                                       sRichConfig->poolAmount);
-            if (gPlttBufferUnfaded[idx] != want)
-            {
-                gPlttBufferUnfaded[idx] = want;
-                gPlttBufferFaded[idx] = want;
-            }
-        }
-        // Y la banda sigue siendo nuestra fuera de animacion.
-        if (GetGpuReg(REG_OFFSET_BLDCNT)
-            != (BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN))
-            SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN);
-    }
+    RichRestorePool(task);
 
     // Deriva de camara +-1 px cuantizada por cuartos (128 frames por
     // estado: 0, +1, 0, -1); solo con BG3 en su sitio.

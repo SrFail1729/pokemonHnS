@@ -1030,10 +1030,11 @@ static void SpriteCB_BallThrow_CaptureMon(struct Sprite *sprite)
 
 static void SpriteCB_PlayerMonSendOut_1(struct Sprite *sprite)
 {
-    sprite->data[0] = 25;
+    // Lanzamiento estilo Gen 4: arco mas alto y legible.
+    sprite->data[0] = 34;
     sprite->data[2] = GetBattlerSpriteCoord(sprite->sBattler, BATTLER_COORD_X_2);
     sprite->data[4] = GetBattlerSpriteCoord(sprite->sBattler, BATTLER_COORD_Y_PIC_OFFSET) + 24;
-    sprite->data[5] = -30;
+    sprite->data[5] = -42;
     sprite->oam.affineParam = sprite->sBattler;
     InitAnimArcTranslation(sprite);
     sprite->callback = SpriteCB_PlayerMonSendOut_2;
@@ -1110,10 +1111,10 @@ static void SpriteCB_ReleaseMon2FromBall(struct Sprite *sprite)
 
 static void SpriteCB_OpponentMonSendOut_1(struct Sprite *sprite)
 {
-    sprite->data[0] = 25;
+    sprite->data[0] = 34;
     sprite->data[2] = GetBattlerSpriteCoord(sprite->sBattler, BATTLER_COORD_X);
     sprite->data[4] = GetBattlerSpriteCoord(sprite->sBattler, BATTLER_COORD_Y) + 24;
-    sprite->data[5] = -30;
+    sprite->data[5] = -42;
     sprite->oam.affineParam = sprite->sBattler;
     InitAnimArcTranslation(sprite);
     sprite->callback = SpriteCB_OpponentMonSendOut_2;

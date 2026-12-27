@@ -4526,7 +4526,7 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
     }
     else
         description = sExpandedPlaceholder_PokedexDescription;
-    PrintInfoScreenText(description, GetStringCenterAlignXOffset(FONT_NORMAL, description, 0xF0), 93); //HGSS_Ui
+    PrintInfoScreenTextSmall(description, 14, 99); //HGSS_Ui descripcion con margenes
 
     //Type Icon(s) //HGSS_Ui
     if (owned)
@@ -4575,10 +4575,6 @@ static void PrintMonHeight(u16 height, u8 left, u8 top)
         buffer[i++] = EXT_CTRL_CODE_BEGIN;
         buffer[i++] = EXT_CTRL_CODE_CLEAR_TO;
         i++;
-        buffer[i++] = CHAR_SPACE;
-        buffer[i++] = CHAR_SPACE;
-        buffer[i++] = CHAR_SPACE;
-        buffer[i++] = CHAR_SPACE;
         buffer[i++] = CHAR_SPACE;
 
         result = (height / 1000);
@@ -4680,10 +4676,6 @@ static void PrintMonWeight(u16 weight, u8 left, u8 top)
         buffer_metric[i++] = EXT_CTRL_CODE_BEGIN;
         buffer_metric[i++] = EXT_CTRL_CODE_CLEAR_TO;
         i++;
-        buffer_metric[i++] = CHAR_SPACE;
-        buffer_metric[i++] = CHAR_SPACE;
-        buffer_metric[i++] = CHAR_SPACE;
-        buffer_metric[i++] = CHAR_SPACE;
         buffer_metric[i++] = CHAR_SPACE;
 
         result = (weight / 1000);
