@@ -3,1798 +3,1798 @@ static const u8 sDummyDesc[] = _(
 
 // Pokeballs
 static const u8 sMasterBallDesc[] = _(
-    "The best BALL that\n"
-    "catches a POKéMON\n"
-    "without fail.");
+    "La mejor BALL:\n"
+    "captura Pokémon\n"
+    "sin fallar.");
 
 static const u8 sUltraBallDesc[] = _(
-    "A better BALL with\n"
-    "a higher catch rate\n"
-    "than a GREAT BALL.");
+    "BALL mejor, con\n"
+    "más éxito que la\n"
+    "SUPER BALL.");
 
 static const u8 sGreatBallDesc[] = _(
-    "A good BALL with a\n"
-    "higher catch rate\n"
-    "than a POKé BALL.");
+    "Buena BALL, con\n"
+    "más éxito que la\n"
+    "POKé BALL.");
 
 static const u8 sPokeBallDesc[] = _(
-    "A tool used for\n"
-    "catching wild\n"
-    "POKéMON.");
+    "Sirve para\n"
+    "capturar Pokémon\n"
+    "salvajes.");
 
 static const u8 sSafariBallDesc[] = _(
-    "A special BALL that\n"
-    "is used only in the\n"
-    "SAFARI ZONE.");
+    "BALL especial,\n"
+    "solo para la\n"
+    "ZONA SAFARI.");
 
 static const u8 sNetBallDesc[] = _(
-    "A BALL that works\n"
-    "well on WATER- and\n"
-    "BUG-type POKéMON.");
+    "Funciona bien con\n"
+    "Pokémon de tipo\n"
+    "AGUA y BICHO.");
 
 static const u8 sDiveBallDesc[] = _(
-    "A BALL that works\n"
-    "better on POKéMON\n"
-    "on the ocean floor.");
+    "Funciona mejor con\n"
+    "Pokémon del fondo\n"
+    "del océano.");
 
 static const u8 sNestBallDesc[] = _(
-    "A BALL that works\n"
-    "better on weaker\n"
-    "POKéMON.");
+    "Funciona mejor\n"
+    "con Pokémon\n"
+    "débiles.");
 
 static const u8 sRepeatBallDesc[] = _(
-    "A BALL that works\n"
-    "better on POKéMON\n"
-    "caught before.");
+    "Funciona mejor con\n"
+    "Pokémon ya\n"
+    "capturados.");
 
 static const u8 sTimerBallDesc[] = _(
-    "A BALL that gains\n"
-    "power in battles\n"
-    "taking many turns.");
+    "Gana fuerza en\n"
+    "combates de\n"
+    "muchos turnos.");
 
 static const u8 sLuxuryBallDesc[] = _(
-    "A cozy BALL that\n"
-    "makes POKéMON\n"
-    "more friendly.");
+    "BALL acogedora:\n"
+    "hace más amistoso\n"
+    "al Pokémon.");
 
 static const u8 sPremierBallDesc[] = _(
-    "A rare BALL made\n"
-    "in commemoration\n"
-    "of some event.");
+    "BALL rara, creada\n"
+    "para conmemorar\n"
+    "un acontecimiento.");
 
 
 //gsc balls
 static const u8 sLoveBallDesc[] = _(
-    "A BALL that works\n"
-    "well on FAIRY and\n"
-    "PSYCHIC POKéMON.");
+    "Funciona bien con\n"
+    "Pokémon HADA y\n"
+    "PSÍQUICO.");
 
 static const u8 sLureBallDesc[] = _(
-    "A BALL that works\n"
-    "well on WATER and\n"
-    "DRAGON POKéMON.");
+    "Funciona bien con\n"
+    "Pokémon AGUA y\n"
+    "DRAGÓN.");
 
 static const u8 sFriendBallDesc[] = _(
-    "A BALL that works\n"
-    "well on BUG and\n"
-    "GRASS POKéMON.");
+    "Funciona bien con\n"
+    "Pokémon BICHO y\n"
+    "PLANTA.");
 
 static const u8 sHeavyBallDesc[] = _(
-    "Works well on\n"
-    "ROCK, GROUND and\n"
-    "STEEL POKéMON.");
+    "Funciona bien con\n"
+    "Pokémon ROCA,\n"
+    "TIERRA y ACERO.");
 
 static const u8 sMoonBallDesc[] = _(
-    "Works well on\n"
-    "DARK, GHOST and\n"
-    "POISON POKéMON.");
+    "Funciona bien con\n"
+    "Pokémon SINIESTRO,\n"
+    "FANTASMA y VENENO.");
 
 static const u8 sLevelBallDesc[] = _(
-    "Works well on\n"
-    "NORMAL, FLYING\n"
-    "and ICE POKéMON.");
+    "Funciona bien con\n"
+    "Pokémon NORMAL,\n"
+    "VOLADOR e HIELO.");
 
 static const u8 sFastBallDesc[] = _(
-    "Works well on\n"
-    "ELECTRIC, FIGHTING\n"
-    "and FIRE POKéMON.");
+    "Funciona bien con\n"
+    "Pokémon ELÉCTRICO,\n"
+    "LUCHA y FUEGO.");
 
 static const u8 sGSBallDesc[] = _(
-    "A mysterious ball.\n"
-    "Maybe KURT can\n"
-    "identify it.");
+    "Una ball misteriosa.\n"
+    "Quizá CÉSAR sepa\n"
+    "qué es.");
 
 
 // Medicine
 static const u8 sPotionDesc[] = _(
-    "Restores the HP of\n"
-    "a POKéMON by\n"
-    "20 points.");
+    "Restaura los PS\n"
+    "de un Pokémon\n"
+    "en 20 puntos.");
 
 static const u8 sAntidoteDesc[] = _(
-    "Heals a poisoned\n"
-    "POKéMON.");
+    "Cura a un Pokémon\n"
+    "envenenado.");
 
 static const u8 sBurnHealDesc[] = _(
-    "Heals POKéMON\n"
-    "of a burn.");
+    "Cura las quemaduras\n"
+    "de un Pokémon.");
 
 static const u8 sIceHealDesc[] = _(
-    "Defrosts a frozen\n"
-    "POKéMON.");
+    "Descongela a un\n"
+    "Pokémon.");
 
 static const u8 sAwakeningDesc[] = _(
-    "Awakens a sleeping\n"
-    "POKéMON.");
+    "Despierta a un\n"
+    "Pokémon dormido.");
 
 static const u8 sParalyzeHealDesc[] = _(
-    "Heals a paralyzed\n"
-    "POKéMON.");
+    "Cura a un Pokémon\n"
+    "paralizado.");
 
 static const u8 sFullRestoreDesc[] = _(
-    "Fully restores the\n"
-    "HP and status of a\n"
-    "POKéMON.");
+    "Restaura todos los\n"
+    "PS y el estado de\n"
+    "un Pokémon.");
 
 static const u8 sMaxPotionDesc[] = _(
-    "Fully restores the\n"
-    "HP of a POKéMON.");
+    "Restaura todos los\n"
+    "PS de un Pokémon.");
 
 static const u8 sHyperPotionDesc[] = _(
-    "Restores the HP of\n"
-    "a POKéMON by\n"
-    "200 points.");
+    "Restaura los PS\n"
+    "de un Pokémon\n"
+    "en 200 puntos.");
 
 static const u8 sSuperPotionDesc[] = _(
-    "Restores the HP of\n"
-    "a POKéMON by\n"
-    "50 points.");
+    "Restaura los PS\n"
+    "de un Pokémon\n"
+    "en 50 puntos.");
 
 static const u8 sFullHealDesc[] = _(
-    "Heals all the\n"
-    "status problems of\n"
-    "one POKéMON.");
+    "Cura todos los\n"
+    "problemas de estado\n"
+    "de un Pokémon.");
 
 static const u8 sReviveDesc[] = _(
-    "Revives a fainted\n"
-    "POKéMON with half\n"
-    "its HP.");
+    "Reanima a un\n"
+    "Pokémon debilitado\n"
+    "con la mitad de PS.");
 
 static const u8 sMaxReviveDesc[] = _(
-    "Revives a fainted\n"
-    "POKéMON with all\n"
-    "its HP.");
+    "Reanima a un\n"
+    "Pokémon debilitado\n"
+    "con todos los PS.");
 
 static const u8 sFreshWaterDesc[] = _(
-    "A mineral water\n"
-    "that restores HP\n"
-    "by 50 points.");
+    "Agua mineral que\n"
+    "restaura los PS\n"
+    "en 50 puntos.");
 
 static const u8 sSodaPopDesc[] = _(
-    "A fizzy soda drink\n"
-    "that restores HP\n"
-    "by 60 points.");
+    "Refresco con gas\n"
+    "que restaura PS\n"
+    "en 60 puntos.");
 
 static const u8 sLemonadeDesc[] = _(
-    "A very sweet drink\n"
-    "that restores HP\n"
-    "by 80 points.");
+    "Bebida muy dulce\n"
+    "que restaura PS\n"
+    "en 80 puntos.");
 
 static const u8 sMoomooMilkDesc[] = _(
-    "A nutritious milk\n"
-    "that restores HP\n"
-    "by 100 points.");
+    "Leche nutritiva\n"
+    "que restaura PS\n"
+    "en 100 puntos.");
 
 static const u8 sEnergyPowderDesc[] = _(
-    "A bitter powder\n"
-    "that restores HP\n"
-    "by 50 points.");
+    "Polvo amargo que\n"
+    "restaura los PS\n"
+    "en 50 puntos.");
 
 static const u8 sEnergyRootDesc[] = _(
-    "A bitter root\n"
-    "that restores HP\n"
-    "by 200 points.");
+    "Raíz amarga que\n"
+    "restaura los PS\n"
+    "en 200 puntos.");
 
 static const u8 sHealPowderDesc[] = _(
-    "A bitter powder\n"
-    "that heals all\n"
-    "status problems.");
+    "Polvo amargo que\n"
+    "cura todos los\n"
+    "problemas de estado.");
 
 static const u8 sRevivalHerbDesc[] = _(
-    "A very bitter herb\n"
-    "that revives a\n"
-    "fainted POKéMON.");
+    "Hierba muy amarga\n"
+    "que reanima a un\n"
+    "Pokémon debilitado.");
 
 static const u8 sEtherDesc[] = _(
-    "Restores the PP\n"
-    "of a selected move\n"
-    "by 10.");
+    "Restaura 10 PP\n"
+    "del movimiento\n"
+    "elegido.");
 
 static const u8 sMaxEtherDesc[] = _(
-    "Fully restores the\n"
-    "PP of a selected\n"
-    "move.");
+    "Restaura todos los\n"
+    "PP del movimiento\n"
+    "elegido.");
 
 static const u8 sElixirDesc[] = _(
-    "Restores the PP\n"
-    "of all moves by 10.");
+    "Restaura 10 PP de\n"
+    "todos los movimientos.");
 
 static const u8 sMaxElixirDesc[] = _(
-    "Fully restores the\n"
-    "PP of a POKéMON's\n"
-    "moves.");
+    "Restaura todos los\n"
+    "PP de los movimientos\n"
+    "de un Pokémon.");
 
 static const u8 sLavaCookieDesc[] = _(
-    "A local specialty\n"
-    "that heals all\n"
-    "status problems.");
+    "Dulce típico que\n"
+    "cura todos los\n"
+    "problemas de estado.");
 
 static const u8 sBlueFluteDesc[] = _(
-    "A glass flute that\n"
-    "awakens sleeping\n"
-    "POKéMON.");
+    "Flauta de cristal\n"
+    "que despierta a los\n"
+    "Pokémon dormidos.");
 
 static const u8 sYellowFluteDesc[] = _(
-    "A glass flute that\n"
-    "snaps POKéMON\n"
-    "out of confusion.");
+    "Flauta de cristal\n"
+    "que cura la\n"
+    "confusión.");
 
 static const u8 sRedFluteDesc[] = _(
-    "A glass flute that\n"
-    "snaps POKéMON\n"
-    "out of attraction.");
+    "Flauta de cristal\n"
+    "que cura el\n"
+    "enamoramiento.");
 
 static const u8 sBlackFluteDesc[] = _(
-    "A glass flute that\n"
-    "keeps away wild\n"
-    "POKéMON.");
+    "Flauta de cristal\n"
+    "que aleja a los\n"
+    "Pokémon salvajes.");
 
 static const u8 sWhiteFluteDesc[] = _(
-    "A glass flute that\n"
-    "lures wild POKéMON.");
+    "Flauta de cristal que\n"
+    "atrae Pokémon salvajes.");
 
 static const u8 sBerryJuiceDesc[] = _(
-    "A 100% pure juice\n"
-    "that restores HP\n"
-    "by 20 points.");
+    "Zumo 100% natural\n"
+    "que restaura PS\n"
+    "en 20 puntos.");
 
 static const u8 sSacredAshDesc[] = _(
-    "Fully revives and\n"
-    "restores all\n"
-    "fainted POKéMON.");
+    "Reanima y restaura\n"
+    "por completo a los\n"
+    "Pokémon debilitados.");
 
 // Collectibles
 static const u8 sShoalSaltDesc[] = _(
-    "Salt obtained from\n"
-    "deep inside the\n"
-    "SHOAL CAVE.");
+    "Sal de lo más\n"
+    "profundo de la\n"
+    "CUEVA CARDUMEN.");
 
 static const u8 sShoalShellDesc[] = _(
-    "A seashell found\n"
-    "deep inside the\n"
-    "SHOAL CAVE.");
+    "Concha de lo más\n"
+    "profundo de la\n"
+    "CUEVA CARDUMEN.");
 
 static const u8 sRedShardDesc[] = _(
-    "A shard from an\n"
-    "ancient item. Can\n"
-    "be sold cheaply.");
+    "Parte de un objeto\n"
+    "antiguo. Se vende\n"
+    "a bajo precio.");
 
 static const u8 sBlueShardDesc[] = _(
-    "A shard from an\n"
-    "ancient item. Can\n"
-    "be sold cheaply.");
+    "Parte de un objeto\n"
+    "antiguo. Se vende\n"
+    "a bajo precio.");
 
 static const u8 sYellowShardDesc[] = _(
-    "A shard from an\n"
-    "ancient item. Can\n"
-    "be sold cheaply.");
+    "Parte de un objeto\n"
+    "antiguo. Se vende\n"
+    "a bajo precio.");
 
 static const u8 sGreenShardDesc[] = _(
-    "A shard from an\n"
-    "ancient item. Can\n"
-    "be sold cheaply.");
+    "Parte de un objeto\n"
+    "antiguo. Se vende\n"
+    "a bajo precio.");
 
 static const u8 sFertilizerDesc[] = _(
-    "Used to instantly\n"
-    "grow berry trees.\n"
-    "Has a funny smell.");
+    "Hace crecer bayas\n"
+    "al instante. Huele\n"
+    "un poco raro.");
 
 // Vitamins
 static const u8 sHPUpDesc[] = _(
-    "Raises the base HP\n"
-    "of one POKéMON.");
+    "Aumenta los PS de\n"
+    "base de un Pokémon.");
 
 static const u8 sProteinDesc[] = _(
-    "Raises the base\n"
-    "ATTACK stat of one\n"
-    "POKéMON.");
+    "Aumenta el ATAQUE\n"
+    "de base de un\n"
+    "Pokémon.");
 
 static const u8 sIronDesc[] = _(
-    "Raises the base\n"
-    "DEFENSE stat of\n"
-    "one POKéMON.");
+    "Aumenta la DEFENSA\n"
+    "de base de un\n"
+    "Pokémon.");
 
 static const u8 sCarbosDesc[] = _(
-    "Raises the base\n"
-    "SPEED stat of one\n"
-    "POKéMON.");
+    "Aumenta la VELOCIDAD\n"
+    "de base de un\n"
+    "Pokémon.");
 
 static const u8 sCalciumDesc[] = _(
-    "Raises the base\n"
-    "SP. ATK stat of one\n"
-    "POKéMON.");
+    "Aumenta el AT. ESP.\n"
+    "de base de un\n"
+    "Pokémon.");
 
 static const u8 sRareCandyDesc[] = _(
-    "Raises the level\n"
-    "of a POKéMON by\n"
-    "one.");
+    "Sube el nivel\n"
+    "de un Pokémon\n"
+    "en uno.");
 
 static const u8 sPPUpDesc[] = _(
-    "Raises the maximum\n"
-    "PP of a selected\n"
-    "move.");
+    "Aumenta los PP\n"
+    "máximos de un\n"
+    "movimiento.");
 
 static const u8 sZincDesc[] = _(
-    "Raises the base\n"
-    "SP. DEF stat of one\n"
-    "POKéMON.");
+    "Aumenta la DEF. ESP.\n"
+    "de base de un\n"
+    "Pokémon.");
 
 static const u8 sPPMaxDesc[] = _(
-    "Raises the PP of a\n"
-    "move to its maximum\n"
-    "points.");
+    "Lleva los PP de un\n"
+    "movimiento a su\n"
+    "máximo.");
 
 // Battle items
 static const u8 sGuardSpecDesc[] = _(
-    "Prevents stat\n"
-    "reduction when\n"
-    "used in battle.");
+    "Evita que bajen las\n"
+    "características en\n"
+    "combate.");
 
 static const u8 sDireHitDesc[] = _(
-    "Raises the\n"
-    "critical-hit ratio\n"
-    "during one battle.");
+    "Aumenta el índice\n"
+    "de golpe crítico\n"
+    "en un combate.");
 
 static const u8 sXAttackDesc[] = _(
-    "Raises the stat\n"
-    "ATTACK during one\n"
-    "battle.");
+    "Aumenta el\n"
+    "ATAQUE durante\n"
+    "un combate.");
 
 static const u8 sXDefendDesc[] = _(
-    "Raises the stat\n"
-    "DEFENSE during one\n"
-    "battle.");
+    "Aumenta la\n"
+    "DEFENSA durante\n"
+    "un combate.");
 
 static const u8 sXSpeedDesc[] = _(
-    "Raises the stat\n"
-    "SPEED during one\n"
-    "battle.");
+    "Aumenta la\n"
+    "VELOCIDAD durante\n"
+    "un combate.");
 
 static const u8 sXAccuracyDesc[] = _(
-    "Raises accuracy\n"
-    "of attack moves\n"
-    "during one battle.");
+    "Aumenta la precisión\n"
+    "de los ataques en\n"
+    "un combate.");
 
 static const u8 sXSpecialDesc[] = _(
-    "Raises the stat\n"
-    "SP. ATK during one\n"
-    "battle.");
+    "Aumenta el\n"
+    "AT. ESP. durante\n"
+    "un combate.");
 
 static const u8 sPokeDollDesc[] = _(
-    "Use to flee from\n"
-    "any battle with\n"
-    "a wild POKéMON.");
+    "Úsalo para huir\n"
+    "de un combate con\n"
+    "un Pokémon salvaje.");
 
 static const u8 sFluffyTailDesc[] = _(
-    "Use to flee from\n"
-    "any battle with\n"
-    "a wild POKéMON.");
+    "Úsala para huir\n"
+    "de un combate con\n"
+    "un Pokémon salvaje.");
 
 // Field items
 static const u8 sSuperRepelDesc[] = _(
-    "Repels weak wild\n"
-    "POKéMON for 200\n"
-    "steps.");
+    "Repele Pokémon\n"
+    "salvajes débiles\n"
+    "200 pasos.");
 
 static const u8 sMaxRepelDesc[] = _(
-    "Repels weak wild\n"
-    "POKéMON for 250\n"
-    "steps.");
+    "Repele Pokémon\n"
+    "salvajes débiles\n"
+    "250 pasos.");
 
 static const u8 sEscapeRopeDesc[] = _(
-    "Use to escape\n"
-    "instantly from a\n"
-    "cave or a dungeon.");
+    "Úsala para salir\n"
+    "al instante de una\n"
+    "cueva o mazmorra.");
 
 static const u8 sRepelDesc[] = _(
-    "Repels weak wild\n"
-    "POKéMON for 100\n"
-    "steps.");
+    "Repele Pokémon\n"
+    "salvajes débiles\n"
+    "100 pasos.");
 
 // Evolution stones
 static const u8 sSunStoneDesc[] = _(
-    "Makes certain\n"
-    "species of POKéMON\n"
-    "evolve.");
+    "Hace evolucionar a\n"
+    "ciertas especies de\n"
+    "Pokémon.");
 
 static const u8 sMoonStoneDesc[] = _(
-    "Makes certain\n"
-    "species of POKéMON\n"
-    "evolve.");
+    "Hace evolucionar a\n"
+    "ciertas especies de\n"
+    "Pokémon.");
 
 static const u8 sFireStoneDesc[] = _(
-    "Makes certain\n"
-    "species of POKéMON\n"
-    "evolve.");
+    "Hace evolucionar a\n"
+    "ciertas especies de\n"
+    "Pokémon.");
 
 static const u8 sThunderStoneDesc[] = _(
-    "Makes certain\n"
-    "species of POKéMON\n"
-    "evolve.");
+    "Hace evolucionar a\n"
+    "ciertas especies de\n"
+    "Pokémon.");
 
 static const u8 sWaterStoneDesc[] = _(
-    "Makes certain\n"
-    "species of POKéMON\n"
-    "evolve.");
+    "Hace evolucionar a\n"
+    "ciertas especies de\n"
+    "Pokémon.");
 
 static const u8 sLeafStoneDesc[] = _(
-    "Makes certain\n"
-    "species of POKéMON\n"
-    "evolve.");
+    "Hace evolucionar a\n"
+    "ciertas especies de\n"
+    "Pokémon.");
 
 // Valuable items
 static const u8 sTinyMushroomDesc[] = _(
-    "A plain mushroom\n"
-    "that would sell\n"
-    "at a cheap price.");
+    "Seta normal que\n"
+    "se vendería a\n"
+    "bajo precio.");
 
 static const u8 sBigMushroomDesc[] = _(
-    "A rare mushroom\n"
-    "that would sell at a\n"
-    "high price.");
+    "Seta rara que\n"
+    "se vendería a\n"
+    "buen precio.");
 
 static const u8 sPearlDesc[] = _(
-    "A pretty pearl\n"
-    "that would sell at a\n"
-    "cheap price.");
+    "Bonita perla que\n"
+    "se vendería a\n"
+    "bajo precio.");
 
 static const u8 sBigPearlDesc[] = _(
-    "A lovely large pearl\n"
-    "that would sell at a\n"
-    "high price.");
+    "Bonita perla grande\n"
+    "que se vende a\n"
+    "buen precio.");
 
 static const u8 sStardustDesc[] = _(
-    "Beautiful red sand.\n"
-    "Can be sold at a\n"
-    "high price.");
+    "Bonita arena roja.\n"
+    "Se vende a buen\n"
+    "precio.");
 
 static const u8 sStarPieceDesc[] = _(
-    "A red gem shard.\n"
-    "It would sell for a\n"
-    "very high price.");
+    "Trozo de gema roja.\n"
+    "Se vende a muy\n"
+    "buen precio.");
 
 static const u8 sNuggetDesc[] = _(
-    "A nugget of pure\n"
-    "gold. Can be sold at\n"
-    "a high price.");
+    "Pepita de oro puro.\n"
+    "Se vende a buen\n"
+    "precio.");
 
 static const u8 sBigNuggetDesc[] = _(
-    "Big nugget of pure\n"
-    "gold. Can be sold at\n"
-    "a very high price.");
+    "Gran pepita de oro\n"
+    "puro. Se vende a\n"
+    "muy buen precio.");
 
 static const u8 sHeartScaleDesc[] = _(
-    "A lovely scale.\n"
-    "It is coveted by\n"
-    "collectors.");
+    "Bonita escama.\n"
+    "Muy codiciada por\n"
+    "los coleccionistas.");
 
 // Mail
 static const u8 sOrangeMailDesc[] = _(
-    "A ZIGZAGOON-print\n"
-    "MAIL to be held by\n"
-    "a POKéMON.");
+    "Carta con ZIGZAGOON.\n"
+    "Debe llevarla un\n"
+    "Pokémon.");
 
 static const u8 sHarborMailDesc[] = _(
-    "A WINGULL-print\n"
-    "MAIL to be held by\n"
-    "a POKéMON.");
+    "Carta con WINGULL.\n"
+    "Debe llevarla un\n"
+    "Pokémon.");
 
 static const u8 sGlitterMailDesc[] = _(
-    "A PIKACHU-print\n"
-    "MAIL to be held by\n"
-    "a POKéMON.");
+    "Carta con PIKACHU.\n"
+    "Debe llevarla un\n"
+    "Pokémon.");
 
 static const u8 sMechMailDesc[] = _(
-    "A MAGNEMITE-print\n"
-    "MAIL to be held by\n"
-    "a POKéMON.");
+    "Carta con MAGNEMITE.\n"
+    "Debe llevarla un\n"
+    "Pokémon.");
 
 static const u8 sWoodMailDesc[] = _(
-    "A SLAKOTH-print\n"
-    "MAIL to be held by\n"
-    "a POKéMON.");
+    "Carta con SLAKOTH.\n"
+    "Debe llevarla un\n"
+    "Pokémon.");
 
 static const u8 sWaveMailDesc[] = _(
-    "A WAILMER-print\n"
-    "MAIL to be held by\n"
-    "a POKéMON.");
+    "Carta con WAILMER.\n"
+    "Debe llevarla un\n"
+    "Pokémon.");
 
 static const u8 sBeadMailDesc[] = _(
-    "MAIL featuring a\n"
-    "sketch of the\n"
-    "holding POKéMON.");
+    "Carta con un dibujo\n"
+    "del Pokémon que\n"
+    "la lleva.");
 
 static const u8 sShadowMailDesc[] = _(
-    "A DUSKULL-print\n"
-    "MAIL to be held by\n"
-    "a POKéMON.");
+    "Carta con DUSKULL.\n"
+    "Debe llevarla un\n"
+    "Pokémon.");
 
 static const u8 sTropicMailDesc[] = _(
-    "A BELLOSSOM-print\n"
-    "MAIL to be held by\n"
-    "a POKéMON.");
+    "Carta con BELLOSSOM.\n"
+    "Debe llevarla un\n"
+    "Pokémon.");
 
 static const u8 sDreamMailDesc[] = _(
-    "MAIL featuring a\n"
-    "sketch of the\n"
-    "holding POKéMON.");
+    "Carta con un dibujo\n"
+    "del Pokémon que\n"
+    "la lleva.");
 
 static const u8 sFabMailDesc[] = _(
-    "A gorgeous-print\n"
-    "MAIL to be held\n"
-    "by a POKéMON.");
+    "Carta preciosa.\n"
+    "Debe llevarla un\n"
+    "Pokémon.");
 
 static const u8 sRetroMailDesc[] = _(
-    "MAIL featuring the\n"
-    "drawings of three\n"
-    "POKéMON.");
+    "Carta con los\n"
+    "dibujos de tres\n"
+    "Pokémon.");
 
 // Berries
 static const u8 sCheriBerryDesc[] = _(
-    "A hold item that\n"
-    "heals paralysis\n"
-    "in battle.");
+    "Equipable: cura la\n"
+    "parálisis en\n"
+    "combate.");
 
 static const u8 sChestoBerryDesc[] = _(
-    "A hold item that\n"
-    "awakens POKéMON\n"
-    "in battle.");
+    "Equipable: despierta\n"
+    "al Pokémon en\n"
+    "combate.");
 
 static const u8 sPechaBerryDesc[] = _(
-    "A hold item that\n"
-    "heals poisoning\n"
-    "in battle.");
+    "Equipable: cura el\n"
+    "envenenamiento en\n"
+    "combate.");
 
 static const u8 sRawstBerryDesc[] = _(
-    "A hold item that\n"
-    "heals a burn in\n"
-    "battle.");
+    "Equipable: cura las\n"
+    "quemaduras en\n"
+    "combate.");
 
 static const u8 sAspearBerryDesc[] = _(
-    "A hold item that\n"
-    "defrosts POKéMON\n"
-    "in battle.");
+    "Equipable: descongela\n"
+    "al Pokémon en\n"
+    "combate.");
 
 static const u8 sLeppaBerryDesc[] = _(
-    "A hold item that\n"
-    "restores 10 PP in\n"
-    "battle.");
+    "Equipable: restaura\n"
+    "10 PP en\n"
+    "combate.");
 
 static const u8 sOranBerryDesc[] = _(
-    "A hold item that\n"
-    "restores 10 HP in\n"
-    "battle.");
+    "Equipable: restaura\n"
+    "10 PS en\n"
+    "combate.");
 
 static const u8 sPersimBerryDesc[] = _(
-    "A hold item that\n"
-    "heals confusion\n"
-    "in battle.");
+    "Equipable: cura la\n"
+    "confusión en\n"
+    "combate.");
 
 static const u8 sLumBerryDesc[] = _(
-    "A hold item that\n"
-    "heals any status\n"
-    "problem in battle.");
+    "Equipable: cura\n"
+    "cualquier estado\n"
+    "en combate.");
 
 static const u8 sSitrusBerryDesc[] = _(
-    "A hold item that\n"
-    "restores 25% HP in\n"
-    "battle.");
+    "Equipable: restaura\n"
+    "el 25% de PS en\n"
+    "combate.");
 
 static const u8 sSitrusBerryDesc_Old[] = _(
-    "A hold item that\n"
-    "restores 30 HP in\n"
-    "battle.");
+    "Equipable: restaura\n"
+    "30 PS en\n"
+    "combate.");
 
 static const u8 sFigyBerryDesc[] = _(
-    "A hold item that\n"
-    "restores HP but\n"
-    "may confuse.");
+    "Equipable: restaura\n"
+    "PS, pero puede\n"
+    "confundir.");
 
 static const u8 sWikiBerryDesc[] = _(
-    "A hold item that\n"
-    "restores HP but\n"
-    "may confuse.");
+    "Equipable: restaura\n"
+    "PS, pero puede\n"
+    "confundir.");
 
 static const u8 sMagoBerryDesc[] = _(
-    "A hold item that\n"
-    "restores HP but\n"
-    "may confuse.");
+    "Equipable: restaura\n"
+    "PS, pero puede\n"
+    "confundir.");
 
 static const u8 sAguavBerryDesc[] = _(
-    "A hold item that\n"
-    "restores HP but\n"
-    "may confuse.");
+    "Equipable: restaura\n"
+    "PS, pero puede\n"
+    "confundir.");
 
 static const u8 sIapapaBerryDesc[] = _(
-    "A hold item that\n"
-    "restores HP but\n"
-    "may confuse.");
+    "Equipable: restaura\n"
+    "PS, pero puede\n"
+    "confundir.");
 
 static const u8 sRazzBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow RAZZ.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá FRAMBU.");
 
 static const u8 sBlukBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow BLUK.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá ORAM.");
 
 static const u8 sNanabBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow NANAB.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá LATANO.");
 
 static const u8 sWepearBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow WEPEAR.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá PERAGU.");
 
 static const u8 sPinapBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow PINAP.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá PINIA.");
 
 static const u8 sPomegBerryDesc[] = _(
-    "Makes a POKéMON\n"
-    "friendly but lowers\n"
-    "base HP.");
+    "Hace amistoso al\n"
+    "Pokémon, pero baja\n"
+    "sus PS de base.");
 
 static const u8 sKelpsyBerryDesc[] = _(
-    "Makes a POKéMON\n"
-    "friendly but lowers\n"
-    "base ATTACK.");
+    "Hace amistoso al\n"
+    "Pokémon, pero baja\n"
+    "su ATAQUE de base.");
 
 static const u8 sQualotBerryDesc[] = _(
-    "Makes a POKéMON\n"
-    "friendly but lowers\n"
-    "base DEFENSE.");
+    "Hace amistoso al\n"
+    "Pokémon, pero baja\n"
+    "su DEFENSA de base.");
 
 static const u8 sHondewBerryDesc[] = _(
-    "Makes a POKéMON\n"
-    "friendly but lowers\n"
-    "base SP. ATK.");
+    "Hace amistoso al\n"
+    "Pokémon, pero baja\n"
+    "su AT. ESP. de base.");
 
 static const u8 sGrepaBerryDesc[] = _(
-    "Makes a POKéMON\n"
-    "friendly but lowers\n"
-    "base SP. DEF.");
+    "Hace amistoso al\n"
+    "Pokémon, pero baja\n"
+    "su DEF. ESP. de base.");
 
 static const u8 sTamatoBerryDesc[] = _(
-    "Makes a POKéMON\n"
-    "friendly but lowers\n"
-    "base SPEED.");
+    "Hace amistoso al\n"
+    "Pokémon, pero baja\n"
+    "su VELOCIDAD de base.");
 
 static const u8 sCornnBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow CORNN.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá MAIS.");
 
 static const u8 sMagostBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow MAGOST.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá AOSTAN.");
 
 static const u8 sRabutaBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow RABUTA.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá RAUTAN.");
 
 static const u8 sNomelBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow NOMEL.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá MONLI.");
 
 static const u8 sSpelonBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow SPELON.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá WIKANO.");
 
 static const u8 sPamtreBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow PAMTRE.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá PLAMA.");
 
 static const u8 sWatmelBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow WATMEL.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá SAMBIA.");
 
 static const u8 sDurinBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow DURIN.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá RUDION.");
 
 static const u8 sBelueBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow BELUE.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá ANDANO.");
 
 static const u8 sLiechiBerryDesc[] = _(
-    "A hold item that\n"
-    "raises ATTACK in\n"
-    "a pinch.");
+    "Equipable: sube el\n"
+    "ATAQUE en un\n"
+    "apuro.");
 
 static const u8 sGanlonBerryDesc[] = _(
-    "A hold item that\n"
-    "raises DEFENSE in\n"
-    "a pinch.");
+    "Equipable: sube la\n"
+    "DEFENSA en un\n"
+    "apuro.");
 
 static const u8 sSalacBerryDesc[] = _(
-    "A hold item that\n"
-    "raises SPEED in\n"
-    "a pinch.");
+    "Equipable: sube la\n"
+    "VELOCIDAD en un\n"
+    "apuro.");
 
 static const u8 sPetayaBerryDesc[] = _(
-    "A hold item that\n"
-    "raises SP. ATK in\n"
-    "a pinch.");
+    "Equipable: sube el\n"
+    "AT. ESP. en un\n"
+    "apuro.");
 
 static const u8 sApicotBerryDesc[] = _(
-    "A hold item that\n"
-    "raises SP. DEF in\n"
-    "a pinch.");
+    "Equipable: sube la\n"
+    "DEF. ESP. en un\n"
+    "apuro.");
 
 static const u8 sLansatBerryDesc[] = _(
-    "A hold item that\n"
-    "ups the critical-\n"
-    "hit rate in a pinch.");
+    "Equipable: sube el\n"
+    "índice de crítico\n"
+    "en un apuro.");
 
 static const u8 sStarfBerryDesc[] = _(
-    "A hold item that\n"
-    "sharply boosts a\n"
-    "stat in a pinch.");
+    "Equipable: sube\n"
+    "mucho una caract.\n"
+    "en un apuro.");
 
 static const u8 sEnigmaBerryDesc[] = _(
-    "{POKEBLOCK} ingredient.\n"
-    "Plant in loamy soil\n"
-    "to grow a mystery.");
+    "{POKEBLOCK}: plántala\n"
+    "en tierra fértil\n"
+    "y saldrá un misterio.");
 
 // Hold items
 static const u8 sBrightPowderDesc[] = _(
-    "A hold item that\n"
-    "casts a glare to\n"
-    "reduce accuracy.");
+    "Equipable: deslumbra\n"
+    "y baja la precisión\n"
+    "del rival.");
 
 static const u8 sWhiteHerbDesc[] = _(
-    "A hold item that\n"
-    "restores any\n"
-    "lowered stat.");
+    "Equipable: restaura\n"
+    "una característica\n"
+    "reducida.");
 
 static const u8 sMachoBraceDesc[] = _(
-    "A hold item that\n"
-    "promotes growth,\n"
-    "but reduces SPEED.");
+    "Equipable: fomenta\n"
+    "el crecimiento,\n"
+    "pero baja VELOCIDAD.");
 
 static const u8 sExpShareDesc[] = _(
-    "Turning it on\n"
-    "gives all POKéMON\n"
-    "EXP. points.");
+    "Al activarlo, todos\n"
+    "los Pokémon ganan\n"
+    "puntos de EXP.");
 
 static const u8 sExpShareSmallDesc[] = _(
-    "A hold item that\n"
-    "gets EXP. points\n"
-    "from battles.");
+    "Equipable: obtiene\n"
+    "puntos de EXP. de\n"
+    "los combates.");
 
 static const u8 sQuickClawDesc[] = _(
-    "A hold item that\n"
-    "occasionally allows\n"
-    "the first strike.");
+    "Equipable: a veces\n"
+    "permite atacar\n"
+    "primero.");
 
 static const u8 sSootheBellDesc[] = _(
-    "A hold item that\n"
-    "calms spirits and\n"
-    "fosters friendship.");
+    "Equipable: calma\n"
+    "el espíritu y\n"
+    "fomenta la amistad.");
 
 static const u8 sMentalHerbDesc[] = _(
-    "A hold item that\n"
-    "snaps POKéMON out\n"
-    "of infatuation.");
+    "Equipable: saca al\n"
+    "Pokémon del\n"
+    "enamoramiento.");
 
 static const u8 sChoiceBandDesc[] = _(
-    "Raises a move's\n"
-    "power, but permits\n"
-    "only that move.");
+    "Sube la potencia de\n"
+    "un movimiento, pero\n"
+    "solo permite ese.");
 
 static const u8 sKingsRockDesc[] = _(
-    "Makes foe flinch.\n"
-    "Evolves SLOWPOKE\n"
-    "and POLIWHIRL.");
+    "Puede amedrentar.\n"
+    "Evoluciona SLOWPOKE\n"
+    "y POLIWHIRL.");
 
 static const u8 sSilverPowderDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "BUG-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques BICHO.");
 
 static const u8 sAmuletCoinDesc[] = _(
-    "Doubles money in\n"
-    "battle if the\n"
-    "holder takes part.");
+    "Duplica el dinero\n"
+    "si el portador\n"
+    "participa.");
 
 static const u8 sCleanseTagDesc[] = _(
-    "A hold item that\n"
-    "helps repel wild\n"
-    "POKéMON.");
+    "Equipable: ayuda a\n"
+    "repeler Pokémon\n"
+    "salvajes.");
 
 static const u8 sSoulDewDesc[] = _(
-    "Hold item: raises\n"
-    "SP. ATK & SP. DEF of\n"
-    "LATIOS & LATIAS.");
+    "Equipable: sube el\n"
+    "AT. ESP. y DEF. ESP.\n"
+    "de LATIOS y LATIAS.");
 
 static const u8 sDeepSeaToothDesc[] = _(
-    "A hold item that\n"
-    "raises the SP. ATK\n"
-    "of CLAMPERL.");
+    "Equipable: sube el\n"
+    "AT. ESP. de\n"
+    "CLAMPERL.");
 
 static const u8 sDeepSeaScaleDesc[] = _(
-    "A hold item that\n"
-    "raises the SP. DEF\n"
-    "of CLAMPERL.");
+    "Equipable: sube la\n"
+    "DEF. ESP. de\n"
+    "CLAMPERL.");
 
 static const u8 sSmokeBallDesc[] = _(
-    "A hold item that\n"
-    "assures fleeing\n"
-    "from wild POKéMON.");
+    "Equipable: asegura\n"
+    "la huida de\n"
+    "Pokémon salvajes.");
 
 static const u8 sEverstoneDesc[] = _(
-    "A wondrous hold\n"
-    "item that prevents\n"
-    "evolution.");
+    "Equipable prodigioso\n"
+    "que evita la\n"
+    "evolución.");
 
 static const u8 sFocusBandDesc[] = _(
-    "A hold item that\n"
-    "occasionally\n"
-    "prevents fainting.");
+    "Equipable: a veces\n"
+    "evita que se\n"
+    "debilite.");
 
 static const u8 sLuckyEggDesc[] = _(
-    "A hold item that\n"
-    "boosts EXP. points\n"
-    "earned in battle.");
+    "Equipable: aumenta\n"
+    "la EXP. ganada\n"
+    "en combate.");
 
 static const u8 sScopeLensDesc[] = _(
-    "A hold item that\n"
-    "improves the\n"
-    "critical-hit rate.");
+    "Equipable: mejora\n"
+    "el índice de\n"
+    "golpe crítico.");
 
 static const u8 sMetalCoatDesc[] = _(
-    "Boosts STEEL.\n"
-    "Evolves ONIX,\n"
-    "SCYTHER, MAGNETON.");
+    "Potencia ACERO.\n"
+    "Evoluciona ONIX,\n"
+    "SCYTHER y MAGNETON.");
 
 static const u8 sLeftoversDesc[] = _(
-    "A hold item that\n"
-    "gradually restores\n"
-    "HP in battle.");
+    "Equipable: restaura\n"
+    "PS poco a poco\n"
+    "en combate.");
 
 static const u8 sDragonScaleDesc[] = _(
-    "Evolves a\n"
-    "SEA-DRAGON\n"
-    "POKéMON.");
+    "Evoluciona a un\n"
+    "Pokémon dragón\n"
+    "marino.");
 
 static const u8 sLightBallDesc[] = _(
-    "A hold item that\n"
-    "raises the SP. ATK\n"
-    "of PIKACHU.");
+    "Equipable: sube el\n"
+    "AT. ESP. de\n"
+    "PIKACHU.");
 
 static const u8 sSoftSandDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "GROUND-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques TIERRA.");
 
 static const u8 sHardStoneDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "ROCK-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques ROCA.");
 
 static const u8 sMiracleSeedDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "GRASS-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques PLANTA.");
 
 static const u8 sBlackGlassesDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "DARK-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques SINIESTRO.");
 
 static const u8 sBlackBeltDesc[] = _(
-    "A hold item that\n"
-    "boosts FIGHTING-\n"
-    "type moves.");
+    "Equipable: potencia\n"
+    "los ataques de\n"
+    "tipo LUCHA.");
 
 static const u8 sMagnetDesc[] = _(
-    "A hold item that\n"
-    "boosts ELECTRIC-\n"
-    "type moves.");
+    "Equipable: potencia\n"
+    "los ataques de\n"
+    "tipo ELÉCTRICO.");
 
 static const u8 sFairyGemDesc[] = _(
-    "A hold item that\n"
-    "boosts FAIRY-\n"
-    "type moves.");
+    "Equipable: potencia\n"
+    "los ataques de\n"
+    "tipo HADA.");
 
 static const u8 sMysticWaterDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "WATER-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques AGUA.");
 
 static const u8 sSharpBeakDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "FLYING-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques VOLADOR.");
 
 static const u8 sPoisonBarbDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "POISON-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques VENENO.");
 
 static const u8 sNeverMeltIceDesc[] = _(
-    "Boosts ICE-type.\n"
-    "Evolves EEVEE.");
+    "Potencia HIELO.\n"
+    "Evoluciona a EEVEE.");
 
 static const u8 sSpellTagDesc[] = _(
-    "Boosts GHOST-type.\n"
-    "Evolves a mischi-\n"
-    "evous POKéMON.");
+    "Potencia FANTASMA.\n"
+    "Evoluciona a un\n"
+    "Pokémon travieso.");
 
 static const u8 sTwistedSpoonDesc[] = _(
-    "A hold item that\n"
-    "boosts PSYCHIC-\n"
-    "type moves.");
+    "Equipable: potencia\n"
+    "los ataques de\n"
+    "tipo PSÍQUICO.");
 
 static const u8 sCharcoalDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "FIRE-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques FUEGO.");
 
 static const u8 sDragonFangDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "DRAGON-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques DRAGÓN.");
 
 static const u8 sSilkScarfDesc[] = _(
-    "A hold item that\n"
-    "raises the power of\n"
-    "NORMAL-type moves.");
+    "Equipable: sube la\n"
+    "potencia de los\n"
+    "ataques NORMAL.");
 
 static const u8 sUpGradeDesc[] = _(
-    "A peculiar box made\n"
-    "by SILPH CO. Evolves\n"
-    "a computer POKéMON.");
+    "Caja peculiar de\n"
+    "SILPH S.A. Evoluciona\n"
+    "a un Pokémon PC.");
 
 static const u8 sShellBellDesc[] = _(
-    "A hold item that\n"
-    "restores HP upon\n"
-    "striking the foe.");
+    "Equipable: restaura\n"
+    "PS al golpear\n"
+    "al rival.");
 
 static const u8 sSeaIncenseDesc[] = _(
-    "A hold item that\n"
-    "slightly boosts\n"
-    "WATER-type moves.");
+    "Equipable: potencia\n"
+    "un poco los\n"
+    "ataques AGUA.");
 
 static const u8 sLaxIncenseDesc[] = _(
-    "A hold item that\n"
-    "slightly lowers the\n"
-    "foe's accuracy.");
+    "Equipable: baja un\n"
+    "poco la precisión\n"
+    "del rival.");
 
 static const u8 sLuckyPunchDesc[] = _(
-    "A hold item that\n"
-    "raises CHANSEY's\n"
-    "critical-hit rate.");
+    "Equipable: sube el\n"
+    "índice de crítico\n"
+    "de CHANSEY.");
 
 static const u8 sMetalPowderDesc[] = _(
-    "A hold item that\n"
-    "raises DITTO's\n"
-    "DEFENSE.");
+    "Equipable: sube\n"
+    "la DEFENSA de\n"
+    "DITTO.");
 
 static const u8 sThickClubDesc[] = _(
-    "A hold item that \n"
-    "raises CUBONE or\n"
-    "MAROWAK's ATTACK.");
+    "Equipable: sube el\n"
+    "ATAQUE de CUBONE\n"
+    "o MAROWAK.");
 
 static const u8 sStickDesc[] = _(
-    "A hold item that\n"
-    "raises FARFETCH'D's\n"
-    "critical-hit ratio.");
+    "Equipable: sube el\n"
+    "índice de crítico\n"
+    "de FARFETCH'D.");
 
 static const u8 sRedScarfDesc[] = _(
-    "A hold item that\n"
-    "raises COOL in\n"
-    "CONTESTS.");
+    "Equipable: sube el\n"
+    "CARISMA en los\n"
+    "CONCURSOS.");
 
 static const u8 sBlueScarfDesc[] = _(
-    "A hold item that\n"
-    "raises BEAUTY in\n"
-    "CONTESTS.");
+    "Equipable: sube la\n"
+    "BELLEZA en los\n"
+    "CONCURSOS.");
 
 static const u8 sPinkScarfDesc[] = _(
-    "A hold item that\n"
-    "raises CUTE in\n"
-    "CONTESTS.");
+    "Equipable: sube la\n"
+    "DULZURA en los\n"
+    "CONCURSOS.");
 
 static const u8 sGreenScarfDesc[] = _(
-    "A hold item that\n"
-    "raises SMART in\n"
-    "CONTESTS.");
+    "Equipable: sube el\n"
+    "INGENIO en los\n"
+    "CONCURSOS.");
 
 static const u8 sYellowScarfDesc[] = _(
-    "A hold item that\n"
-    "raises TOUGH in\n"
-    "CONTESTS.");
+    "Equipable: sube la\n"
+    "DUREZA en los\n"
+    "CONCURSOS.");
 
 // Key items
 static const u8 sMachBikeDesc[] = _(
-    "A bicycle. Press {R_BUTTON}\n"
-    "while stationary to\n"
-    "change gears.");
+    "Una bici. Pulsa {R_BUTTON}\n"
+    "parado para cambiar\n"
+    "de marcha.");
 
 static const u8 sCoinCaseDesc[] = _(
-    "A case that holds\n"
-    "up to 9,999 COINS.");
+    "Monedero para\n"
+    "hasta 9.999 FICHAS.");
 
 static const u8 sItemfinderDesc[] = _(
-    "A device that\n"
-    "signals an invisible\n"
-    "item by sound.");
+    "Aparato que señala\n"
+    "objetos invisibles\n"
+    "con un sonido.");
 
 static const u8 sRadioDesc[] = _(
-    "A shiny new radio\n"
-    "that plays music.");
+    "Radio nueva y brillante\n"
+    "que pone música.");
 
 static const u8 sOldRodDesc[] = _(
-    "Use by any body of\n"
-    "water to fish for\n"
-    "wild POKéMON.");
+    "Úsala junto al agua\n"
+    "para pescar Pokémon\n"
+    "salvajes.");
 
 static const u8 sGoodRodDesc[] = _(
-    "A decent fishing\n"
-    "rod for catching\n"
-    "wild POKéMON.");
+    "Buena caña para\n"
+    "pescar Pokémon\n"
+    "salvajes.");
 
 static const u8 sSuperRodDesc[] = _(
-    "The best fishing\n"
-    "rod for catching\n"
-    "wild POKéMON.");
+    "La mejor caña para\n"
+    "pescar Pokémon\n"
+    "salvajes.");
 
 static const u8 sSSTicketDesc[] = _(
-    "The ticket required\n"
-    "for sailing on a\n"
-    "ferry.");
+    "Ticket necesario\n"
+    "para viajar en\n"
+    "ferri.");
 
 static const u8 sContestPassDesc[] = _(
-    "The pass required\n"
-    "for entering\n"
-    "POKéMON CONTESTS.");
+    "Pase necesario para\n"
+    "entrar en los\n"
+    "CONCURSOS POKéMON.");
 
 static const u8 sWailmerPailDesc[] = _(
-    "A tool used for\n"
-    "watering BERRIES\n"
-    "and plants.");
+    "Sirve para regar\n"
+    "las BAYAS y las\n"
+    "plantas.");
 
 static const u8 sDevonGoodsDesc[] = _(
-    "A package that\n"
-    "contains DEVON's\n"
-    "machine parts.");
+    "Paquete con piezas\n"
+    "de maquinaria de\n"
+    "DEVON.");
 
 static const u8 sSootSackDesc[] = _(
-    "A sack used to\n"
-    "gather and hold\n"
-    "volcanic ash.");
+    "Saco para recoger\n"
+    "y guardar ceniza\n"
+    "volcánica.");
 
 static const u8 sBasementKeyDesc[] = _(
-    "The key for\n"
-    "GOLDENROD\n"
-    "UNDERGROUND.");
+    "La llave para el\n"
+    "TÚNEL de\n"
+    "CIUDAD TRIGAL.");
 
 static const u8 sAcroBikeDesc[] = _(
-    "A folding bicycle\n"
-    "capable of jumps\n"
-    "and wheelies.");
+    "Bici plegable para\n"
+    "saltar y hacer\n"
+    "caballitos.");
 
 static const u8 sPokeblockCaseDesc[] = _(
-    "A case for holding\n"
-    "{POKEBLOCK}S made with\n"
-    "a BERRY BLENDER.");
+    "Tubo para guardar\n"
+    "{POKEBLOCK}S hechos\n"
+    "con la LICUABAYAS.");
 
 static const u8 sLetterDesc[] = _(
-    "A letter to STEVEN\n"
-    "from the PRESIDENT\n"
-    "of the DEVON CORP.");
+    "Carta para MÁXIMO\n"
+    "del PRESIDENTE de\n"
+    "DEVON S.A.");
 
 static const u8 sEonTicketDesc[] = _(
-    "The ticket for a\n"
-    "ferry to a distant\n"
-    "southern island.");
+    "Ticket para el ferri\n"
+    "a una lejana isla\n"
+    "del sur.");
 
 static const u8 sRedOrbDesc[] = _(
-    "A red, glowing orb\n"
-    "said to contain an\n"
-    "ancient power.");
+    "Esfera roja brillante.\n"
+    "Dicen que guarda\n"
+    "un poder ancestral.");
 
 static const u8 sBlueOrbDesc[] = _(
-    "A blue, glowing orb\n"
-    "said to contain an\n"
-    "ancient power.");
+    "Esfera azul brillante.\n"
+    "Dicen que guarda\n"
+    "un poder ancestral.");
 
 static const u8 sScannerDesc[] = _(
-    "A device found\n"
-    "inside the\n"
-    "ABANDONED SHIP.");
+    "Aparato hallado\n"
+    "dentro de la NAO\n"
+    "ABANDONADA.");
 
 static const u8 sGoGogglesDesc[] = _(
-    "Nifty goggles that\n"
-    "protect eyes from\n"
-    "desert sandstorms.");
+    "Gafas que protegen\n"
+    "los ojos de las\n"
+    "tormentas de arena.");
 
 static const u8 sMeteoriteDesc[] = _(
-    "A meteorite found\n"
-    "at METEOR FALLS.");
+    "Meteorito hallado en\n"
+    "la CASCADA METEORO.");
 
 static const u8 sRoom1KeyDesc[] = _(
-    "A key that opens a\n"
-    "door inside the\n"
-    "ABANDONED SHIP.");
+    "Llave de una puerta\n"
+    "de la NAO\n"
+    "ABANDONADA.");
 
 static const u8 sRoom2KeyDesc[] = _(
-    "A key that opens a\n"
-    "door inside the\n"
-    "ABANDONED SHIP.");
+    "Llave de una puerta\n"
+    "de la NAO\n"
+    "ABANDONADA.");
 
 static const u8 sRoom4KeyDesc[] = _(
-    "A key that opens a\n"
-    "door inside the\n"
-    "ABANDONED SHIP.");
+    "Llave de una puerta\n"
+    "de la NAO\n"
+    "ABANDONADA.");
 
 static const u8 sRoom6KeyDesc[] = _(
-    "A key that opens a\n"
-    "door inside the\n"
-    "ABANDONED SHIP.");
+    "Llave de una puerta\n"
+    "de la NAO\n"
+    "ABANDONADA.");
 
 static const u8 sStorageKeyDesc[] = _(
-    "The key to the\n"
-    "storage inside the\n"
-    "ABANDONED SHIP.");
+    "Llave del almacén\n"
+    "de la NAO\n"
+    "ABANDONADA.");
 
 static const u8 sRootFossilDesc[] = _(
-    "A fossil of an\n"
-    "ancient, seafloor-\n"
-    "dwelling POKéMON.");
+    "Fósil de un Pokémon\n"
+    "ancestral del fondo\n"
+    "marino.");
 
 static const u8 sClawFossilDesc[] = _(
-    "A fossil of an\n"
-    "ancient, seafloor-\n"
-    "dwelling POKéMON.");
+    "Fósil de un Pokémon\n"
+    "ancestral del fondo\n"
+    "marino.");
 
 static const u8 sDevonScopeDesc[] = _(
-    "A device by DEVON\n"
-    "that signals any\n"
-    "unseeable POKéMON.");
+    "Aparato de DEVON\n"
+    "que señala Pokémon\n"
+    "invisibles.");
 
 //HnS JOHTO ITEMS START
 
 static const u8 sClearBellDesc[] = _(
-    "Old fashioned bell\n"
-    "that makes a\n"
-    "gentle ringing.");
+    "Campana antigua\n"
+    "que emite un\n"
+    "suave tintineo.");
 
 static const u8 sLostItemDesc[] = _(
-    "The POKéDOLL lost\n"
-    "by the copycat.");
+    "El POKéMUÑECO que\n"
+    "perdió la Copiona.");
 
 static const u8 sMachinePartDesc[] = _(
-    "Important machine\n"
-    "part stolen from\n"
-    "the POWER PLANT.");
+    "Pieza importante\n"
+    "robada de la\n"
+    "CENTRAL ENERGÍA.");
 
 static const u8 sMysteryEggDesc[] = _(
-    "Obtained from MR.\n"
-    "POKéMON. Who knows\n"
-    "what's inside?");
+    "Del SR. Pokémon.\n"
+    "¿Quién sabe qué\n"
+    "hay dentro?");
 
 static const u8 sPassDesc[] = _(
-    "A ticket for\n"
-    "riding the Magnet\n"
-    "Train.");
+    "Ticket para\n"
+    "montar en el\n"
+    "Magnetotrén.");
 
 static const u8 sRainbowWingDesc[] = _(
-    "A mystical\n"
-    "rainbow feather\n"
-    "that sparkles.");
+    "Pluma arcoíris\n"
+    "mística que\n"
+    "brilla.");
 
 static const u8 sRedScaleDesc[] = _(
-    "A scale from the\n"
-    "red GYARADOS.\n"
-    "It glows red.");
+    "Escama del\n"
+    "GYARADOS rojo.\n"
+    "Brilla roja.");
 
 static const u8 sSecretPotionDesc[] = _(
-    "A fantastic\n"
-    "medicine from the\n"
-    "Cianwood pharmacy.");
+    "Medicina fantástica\n"
+    "de la farmacia de\n"
+    "CIUDAD ORQUÍDEA.");
 
 static const u8 sSilverWingDesc[] = _(
-    "A strange silvery\n"
-    "feather that\n"
-    "sparkles.");
+    "Extraña pluma\n"
+    "plateada que\n"
+    "brilla.");
 
 static const u8 sRageCandyBarDesc[] = _(
-    "A famous candy in\n"
-    "Mahogany Town.");
+    "Caramelo famoso de\n"
+    "PUEBLO CAOBA.");
 
 static const u8 sTidalBellDesc[] = _(
-    "Old-fashioned bell\n"
-    "with a gentle,\n"
-    "soothing sound.");
+    "Campana antigua de\n"
+    "sonido suave y\n"
+    "relajante.");
 
 
 
 // TMs/HMs
 static const u8 sTM01Desc[] = _(
-    "Powerful, but makes\n"
-    "the user flinch if\n"
-    "hit by the foe.");
+    "Potente, pero si le\n"
+    "golpean, el usuario\n"
+    "se desconcentra.");
 
 static const u8 sTM02Desc[] = _(
-    "Hooks and slashes\n"
-    "the foe with long,\n"
-    "sharp claws.");
+    "Engancha y corta\n"
+    "al rival con garras\n"
+    "largas y afiladas.");
 
 static const u8 sTM03Desc[] = _(
-    "Generates an\n"
-    "ultrasonic wave\n"
-    "that may confuse.");
+    "Genera una onda\n"
+    "ultrasónica que\n"
+    "puede confundir.");
 
 static const u8 sTM04Desc[] = _(
-    "Raises SP. ATK and\n"
-    "SP. DEF by focusing\n"
-    "the mind.");
+    "Sube AT. ESP. y\n"
+    "DEF. ESP. al\n"
+    "concentrarse.");
 
 static const u8 sTM05Desc[] = _(
-    "A savage roar that\n"
-    "makes the foe flee \n"
-    "to end the battle.");
+    "Rugido feroz que\n"
+    "ahuyenta al rival\n"
+    "y acaba el combate.");
 
 static const u8 sTM06Desc[] = _(
-    "Poisons the foe\n"
-    "with a toxin that\n"
-    "gradually worsens.");
+    "Envenena al rival\n"
+    "con una toxina que\n"
+    "empeora poco a poco.");
 
 static const u8 sTM07Desc[] = _(
-    "Creates a hailstorm\n"
-    "that damages all\n"
-    "types except ICE.");
+    "Crea granizo que\n"
+    "daña a todos salvo\n"
+    "a los de tipo HIELO.");
 
 static const u8 sTM08Desc[] = _(
-    "Bulks up the body\n"
-    "to boost both\n"
-    "ATTACK & DEFENSE.");
+    "Fortalece el cuerpo\n"
+    "y sube ATAQUE y\n"
+    "DEFENSA.");
 
 static const u8 sTM09Desc[] = _(
-    "Shoots 2 to 5 seeds\n"
-    "in a row to strike\n"
-    "the foe.");
+    "Dispara de 2 a 5\n"
+    "semillas seguidas\n"
+    "al rival.");
 
 static const u8 sTM10Desc[] = _(
-    "The attack power\n"
-    "varies among\n"
-    "different POKéMON.");
+    "La potencia varía\n"
+    "según el Pokémon\n"
+    "que lo use.");
 
 static const u8 sTM11Desc[] = _(
-    "Raises the power of\n"
-    "FIRE-type moves\n"
-    "for 5 turns.");
+    "Sube la potencia de\n"
+    "los ataques FUEGO\n"
+    "5 turnos.");
 
 static const u8 sTM12Desc[] = _(
-    "Enrages the foe so\n"
-    "it can only use\n"
-    "attack moves.");
+    "Enfurece al rival:\n"
+    "solo puede usar\n"
+    "ataques.");
 
 static const u8 sTM13Desc[] = _(
-    "Fires an icy cold\n"
-    "beam that may\n"
-    "freeze the foe.");
+    "Rayo helado que\n"
+    "puede congelar\n"
+    "al rival.");
 
 static const u8 sTM14Desc[] = _(
-    "A brutal snow-and-\n"
-    "wind attack that\n"
-    "may freeze the foe.");
+    "Ataque brutal de\n"
+    "nieve y viento que\n"
+    "puede congelar.");
 
 static const u8 sTM15Desc[] = _(
-    "Powerful, but needs\n"
-    "recharging the\n"
-    "next turn.");
+    "Potente, pero debe\n"
+    "recargarse al\n"
+    "turno siguiente.");
 
 static const u8 sTM16Desc[] = _(
-    "Creates a wall of\n"
-    "light that lowers\n"
-    "SP. ATK damage.");
+    "Crea un muro de\n"
+    "luz que reduce el\n"
+    "daño especial.");
 
 static const u8 sTM17Desc[] = _(
-    "Negates all damage,\n"
-    "but may fail if used\n"
-    "in succession.");
+    "Anula todo daño,\n"
+    "pero puede fallar\n"
+    "si se repite.");
 
 static const u8 sTM18Desc[] = _(
-    "Raises the power of\n"
-    "WATER-type moves\n"
-    "for 5 turns.");
+    "Sube la potencia de\n"
+    "los ataques AGUA\n"
+    "5 turnos.");
 
 static const u8 sTM19Desc[] = _(
-    "Recovers half the\n"
-    "HP of the damage \n"
-    "this move inflicts.");
+    "Recupera la mitad\n"
+    "del daño que\n"
+    "causa.");
 
 static const u8 sTM20Desc[] = _(
-    "Prevents status\n"
-    "abnormality with a\n"
-    "mystical power.");
+    "Evita problemas de\n"
+    "estado con un\n"
+    "poder místico.");
 
 static const u8 sTM21Desc[] = _(
-    "The less the user\n"
-    "likes you, the more\n"
-    "powerful this move.");
+    "Cuanto menos te\n"
+    "quiera, más potente\n"
+    "es este ataque.");
 
 static const u8 sTM22Desc[] = _(
-    "Absorbs sunlight in\n"
-    "the 1st turn, then\n"
-    "attacks next turn.");
+    "Absorbe luz el 1er\n"
+    "turno y ataca al\n"
+    "siguiente.");
 
 static const u8 sTM23Desc[] = _(
-    "Slams the foe with\n"
-    "a hard tail. It may\n"
-    "lower DEFENSE.");
+    "Golpea con una cola\n"
+    "dura. Puede bajar\n"
+    "la DEFENSA.");
 
 static const u8 sTM24Desc[] = _(
-    "A powerful electric\n"
-    "attack that may\n"
-    "cause paralysis.");
+    "Potente ataque\n"
+    "eléctrico que puede\n"
+    "paralizar.");
 
 static const u8 sTM25Desc[] = _(
-    "Strikes the foe\n"
-    "with a thunderbolt.\n"
-    "It may paralyze.");
+    "Golpea al rival con\n"
+    "un rayo. Puede\n"
+    "paralizarlo.");
 
 static const u8 sTM26Desc[] = _(
-    "Causes a quake\n"
-    "that has no effect\n"
-    "on flying foes.");
+    "Provoca un terremoto\n"
+    "sin efecto en\n"
+    "rivales voladores.");
 
 static const u8 sTM27Desc[] = _(
-    "The more the user\n"
-    "likes you, the more\n"
-    "powerful this move.");
+    "Cuanto más te\n"
+    "quiera, más potente\n"
+    "es este ataque.");
 
 static const u8 sTM28Desc[] = _(
-    "Digs underground\n"
-    "the 1st turn, then\n"
-    "strikes next turn.");
+    "Excava el 1er turno\n"
+    "y golpea al\n"
+    "siguiente.");
 
 static const u8 sTM29Desc[] = _(
-    "A powerful psychic\n"
-    "attack that may\n"
-    "lower SP. DEF.");
+    "Potente ataque\n"
+    "psíquico que puede\n"
+    "bajar la DEF. ESP.");
 
 static const u8 sTM30Desc[] = _(
-    "Hurls a dark lump\n"
-    "at the foe. It may\n"
-    "lower SP. DEF.");
+    "Lanza una masa\n"
+    "oscura. Puede bajar\n"
+    "la DEF. ESP.");
 
 static const u8 sTM31Desc[] = _(
-    "Destroys barriers\n"
-    "like LIGHT SCREEN\n"
-    "and causes damage.");
+    "Destruye barreras\n"
+    "como PANTALLA LUZ\n"
+    "y causa daño.");
 
 static const u8 sTM32Desc[] = _(
-    "Creates illusory\n"
-    "copies to enhance\n"
-    "elusiveness.");
+    "Crea copias ilusorias\n"
+    "para ser más\n"
+    "escurridizo.");
 
 static const u8 sTM33Desc[] = _(
-    "Creates a wall of\n"
-    "light that weakens\n"
-    "physical attacks.");
+    "Crea un muro de\n"
+    "luz que debilita\n"
+    "ataques físicos.");
 
 static const u8 sTM34Desc[] = _(
-    "Zaps the foe with a\n"
-    "jolt of electricity\n"
-    "that never misses.");
+    "Sacude al rival con\n"
+    "electricidad que\n"
+    "nunca falla.");
 
 static const u8 sTM35Desc[] = _(
-    "Looses a stream of\n"
-    "fire that may burn\n"
-    "the foe.");
+    "Lanza una ráfaga\n"
+    "de fuego que puede\n"
+    "quemar.");
 
 static const u8 sTM36Desc[] = _(
-    "Hurls sludge at the\n"
-    "foe. It may poison\n"
-    "the foe.");
+    "Lanza lodo al\n"
+    "rival. Puede\n"
+    "envenenarlo.");
 
 static const u8 sTM37Desc[] = _(
-    "Causes a sandstorm\n"
-    "that hits the foe\n"
-    "over several turns.");
+    "Crea una tormenta\n"
+    "de arena que daña\n"
+    "varios turnos.");
 
 static const u8 sTM38Desc[] = _(
-    "A powerful fire\n"
-    "attack that may\n"
-    "burn the foe.");
+    "Potente ataque de\n"
+    "fuego que puede\n"
+    "quemar al rival.");
 
 static const u8 sTM39Desc[] = _(
-    "Stops the foe from\n"
-    "moving with rocks.\n"
-    "May lower SPEED.");
+    "Impide moverse con\n"
+    "rocas. Puede bajar\n"
+    "la VELOCIDAD.");
 
 static const u8 sTM40Desc[] = _(
-    "An extremely fast\n"
-    "attack that can't\n"
-    "be avoided.");
+    "Ataque rapidísimo\n"
+    "que no se puede\n"
+    "evitar.");
 
 static const u8 sTM41Desc[] = _(
-    "Prevents the foe\n"
-    "from using the same\n"
-    "move in a row.");
+    "Impide que el rival\n"
+    "repita el mismo\n"
+    "movimiento.");
 
 static const u8 sTM42Desc[] = _(
-    "Raises ATTACK when\n"
-    "poisoned, burned,\n"
-    "or paralyzed.");
+    "Sube el ATAQUE si\n"
+    "está envenenado,\n"
+    "quemado o paralizado.");
 
 static const u8 sTM43Desc[] = _(
-    "Adds an effect to\n"
-    "attack depending\n"
-    "on the location.");
+    "Añade un efecto al\n"
+    "ataque según el\n"
+    "lugar.");
 
 static const u8 sTM44Desc[] = _(
-    "The user sleeps for\n"
-    "2 turns to restore\n"
-    "health and status.");
+    "Duerme 2 turnos\n"
+    "para restaurar PS\n"
+    "y estado.");
 
 static const u8 sTM45Desc[] = _(
-    "Makes it tough to\n"
-    "attack a foe of the\n"
-    "opposite gender.");
+    "Dificulta atacar a\n"
+    "un rival del sexo\n"
+    "opuesto.");
 
 static const u8 sTM46Desc[] = _(
-    "While attacking,\n"
-    "it may steal the\n"
-    "foe's held item.");
+    "Al atacar, puede\n"
+    "robar el objeto\n"
+    "del rival.");
 
 static const u8 sTM47Desc[] = _(
-    "Spreads hard-\n"
-    "edged wings and\n"
-    "slams into the foe.");
+    "Abre alas duras y\n"
+    "se lanza contra\n"
+    "el rival.");
 
 static const u8 sTM48Desc[] = _(
-    "Switches abilities\n"
-    "with the foe on the\n"
-    "turn this is used.");
+    "Intercambia las\n"
+    "habilidades con el\n"
+    "rival ese turno.");
 
 static const u8 sTM49Desc[] = _(
-    "Steals the effects\n"
-    "of the move the foe\n"
-    "is trying to use.");
+    "Roba los efectos\n"
+    "del movimiento que\n"
+    "iba a usar el rival.");
 
 static const u8 sTM50Desc[] = _(
-    "Enables full-power\n"
-    "attack, but sharply\n"
-    "lowers SP. ATK.");
+    "Ataque a plena\n"
+    "potencia, pero baja\n"
+    "mucho el AT. ESP.");
 
 
 static const u8 sHM01Desc[] = _(
-    "Attacks the foe\n"
-    "with sharp blades\n"
-    "or claws.");
+    "Ataca al rival con\n"
+    "cuchillas o garras\n"
+    "afiladas.");
 
 static const u8 sHM02Desc[] = _(
-    "Flies up on the\n"
-    "first turn, then\n"
-    "attacks next turn.");
+    "Vuela el primer\n"
+    "turno y ataca al\n"
+    "siguiente.");
 
 static const u8 sHM03Desc[] = _(
-    "Creates a huge\n"
-    "wave, then crashes\n"
-    "it down on the foe.");
+    "Crea una ola enorme\n"
+    "y la deja caer\n"
+    "sobre el rival.");
 
 static const u8 sHM04Desc[] = _(
-    "Builds enormous\n"
-    "power, then slams\n"
-    "the foe.");
+    "Acumula una fuerza\n"
+    "enorme y golpea\n"
+    "al rival.");
 
 static const u8 sHM05Desc[] = _(
-    "Looses a powerful\n"
-    "blast of light that\n"
-    "reduces accuracy.");
+    "Lanza un potente\n"
+    "destello que baja\n"
+    "la precisión.");
 
 static const u8 sHM06Desc[] = _(
-    "A rock-crushingly\n"
-    "tough attack that\n"
-    "may lower DEFENSE.");
+    "Ataque capaz de\n"
+    "romper rocas. Puede\n"
+    "bajar la DEFENSA.");
 
 static const u8 sHM07Desc[] = _(
-    "Attacks the foe\n"
-    "with enough power\n"
-    "to climb waterfalls.");
+    "Ataca con fuerza\n"
+    "para subir\n"
+    "cascadas.");
 
 static const u8 sHM08Desc[] = _(
-    "Traps and hurts the\n"
-    "foe in a whirlpool\n"
-    "for 2-5 turns.");
+    "Atrapa y daña al\n"
+    "rival en un remolino\n"
+    "de 2 a 5 turnos.");
 
 // FireRed/LeafGreen key items
 static const u8 sOaksParcelDesc[] = _(
-    "A parcel for PROF.\n"
-    "OAK from a POKéMON\n"
-    "MART's clerk.");
+    "Paquete para el\n"
+    "PROF. OAK de un\n"
+    "empleado de TIENDA.");
 
 static const u8 sPokeFluteDesc[] = _(
-    "A sweet-sounding\n"
-    "flute that awakens\n"
-    "POKéMON.");
+    "Flauta de dulce\n"
+    "sonido que despierta\n"
+    "a los Pokémon.");
 
 static const u8 sSecretKeyDesc[] = _(
-    "The key to the\n"
-    "CINNABAR ISLAND\n"
-    "GYM's entrance.");
+    "Llave de la entrada\n"
+    "del GIMNASIO de\n"
+    "ISLA CANELA.");
 
 static const u8 sBikeVoucherDesc[] = _(
-    "A voucher for\n"
-    "obtaining a bicycle\n"
-    "from the BIKE SHOP.");
+    "Vale para obtener\n"
+    "una bici en la\n"
+    "TIENDA DE BICIS.");
 
 static const u8 sGoldTeethDesc[] = _(
-    "Gold dentures lost\n"
-    "by the SAFARI\n"
-    "ZONE's WARDEN.");
+    "Dentadura de oro\n"
+    "perdida por el GUARDA\n"
+    "de la ZONA SAFARI.");
 
 static const u8 sOldAmberDesc[] = _(
-    "A stone containing\n"
-    "the genes of an\n"
-    "ancient POKéMON.");
+    "Piedra con genes de\n"
+    "un Pokémon\n"
+    "ancestral.");
 
 static const u8 sCardKeyDesc[] = _(
-    "A card-type door\n"
-    "key used in the\n"
-    "RADIO TOWER.");
+    "Llave tarjeta\n"
+    "usada en la\n"
+    "TORRE RADIO.");
 
 static const u8 sLiftKeyDesc[] = _(
-    "An elevator key\n"
-    "used in TEAM\n"
-    "ROCKET's HIDEOUT.");
+    "Llave de ascensor\n"
+    "de la GUARIDA del\n"
+    "TEAM ROCKET.");
 
 static const u8 sHelixFossilDesc[] = _(
-    "A piece of an\n"
-    "ancient marine\n"
-    "POKéMON's seashell.");
+    "Trozo de concha de\n"
+    "un Pokémon marino\n"
+    "ancestral.");
 
 static const u8 sDomeFossilDesc[] = _(
-    "A piece of an\n"
-    "ancient marine\n"
-    "POKéMON's shell.");
+    "Trozo de caparazón\n"
+    "de un Pokémon\n"
+    "marino ancestral.");
 
 static const u8 sSilphScopeDesc[] = _(
-    "SILPH CO's scope\n"
-    "makes unseeable\n"
-    "POKéMON visible.");
+    "El visor de SILPH\n"
+    "S.A. hace visibles\n"
+    "a Pokémon ocultos.");
 
 static const u8 sBicycleDesc[] = _(
-    "A folding bicycle\n"
-    "that is faster than\n"
-    "the RUNNING SHOES.");
+    "Bici plegable más\n"
+    "rápida que las\n"
+    "DEPORTIVAS.");
 
 static const u8 sTownMapDesc[] = _(
-    "Can be viewed\n"
-    "anytime. Shows your\n"
-    "present location.");
+    "Se puede ver cuando\n"
+    "quieras. Muestra tu\n"
+    "ubicación.");
 
 static const u8 sVSSeekerDesc[] = _(
-    "A rechargeable unit\n"
-    "that flags battle-\n"
-    "ready TRAINERS.");
+    "Aparato recargable\n"
+    "que señala\n"
+    "ENTRENADORES listos.");
 
 static const u8 sFameCheckerDesc[] = _(
-    "Stores information\n"
-    "on famous people\n"
-    "for instant recall.");
+    "Guarda datos de\n"
+    "gente famosa para\n"
+    "recordarlos al punto.");
 
 static const u8 sTMCaseDesc[] = _(
-    "A convenient case \n"
-    "that holds TMs and\n"
-    "HMs.");
+    "Caja práctica\n"
+    "que guarda las\n"
+    "MT y MO.");
 
 static const u8 sBerryPouchDesc[] = _(
-    "A convenient\n"
-    "container that\n"
-    "holds BERRIES.");
+    "Bolsa práctica\n"
+    "que guarda las\n"
+    "BAYAS.");
 
 static const u8 sTeachyTVDesc[] = _(
-    "A TV set tuned to\n"
-    "an advice program\n"
-    "for TRAINERS.");
+    "TV con un programa\n"
+    "de consejos para\n"
+    "ENTRENADORES.");
 
 static const u8 sTriPassDesc[] = _(
-    "A pass for ferries\n"
-    "between ONE, TWO,\n"
-    "and THREE ISLAND.");
+    "Pase de ferri entre\n"
+    "ISLA PRIMA, SECUNDA\n"
+    "y TERA.");
 
 static const u8 sRainbowPassDesc[] = _(
-    "For ferries serving\n"
-    "VERMILION and the\n"
-    "SEVII ISLANDS.");
+    "Para ferris entre\n"
+    "CIUDAD CARMÍN y las\n"
+    "ISLAS ARCHI7.");
 
 static const u8 sTeaDesc[] = _(
-    "A thirst-quenching\n"
-    "tea prepared by an\n"
-    "old lady.");
+    "Té que quita la sed,\n"
+    "preparado por una\n"
+    "anciana.");
 
 static const u8 sMysticTicketDesc[] = _(
-    "A ticket required\n"
-    "to board the ship\n"
-    "to NAVEL ROCK.");
+    "Ticket para embarcar\n"
+    "hacia la ROCA\n"
+    "OMBLIGO.");
 
 static const u8 sAuroraTicketDesc[] = _(
-    "A ticket required\n"
-    "to board the ship\n"
-    "to BIRTH ISLAND.");
+    "Ticket para embarcar\n"
+    "hacia la ISLA\n"
+    "ORIGEN.");
 
 static const u8 sPowderJarDesc[] = _(
-    "Stores BERRY\n"
-    "POWDER made using\n"
-    "a BERRY CRUSHER.");
+    "Guarda POLVO DE\n"
+    "BAYA del\n"
+    "MACHACABAYAS.");
 
 static const u8 sRubyDesc[] = _(
-    "An exquisite, red-\n"
-    "glowing gem that\n"
-    "symbolizes passion.");
+    "Gema roja brillante\n"
+    "y exquisita, símbolo\n"
+    "de la pasión.");
 
 static const u8 sSapphireDesc[] = _(
-    "A brilliant blue gem\n"
-    "that symbolizes\n"
-    "honesty.");
+    "Gema azul brillante,\n"
+    "símbolo de la\n"
+    "honestidad.");
 
 // Emerald-specific key items
 static const u8 sMagmaEmblemDesc[] = _(
-    "A medal-like item in\n"
-    "the same shape as\n"
-    "TEAM MAGMA's mark.");
+    "Medalla con la forma\n"
+    "del símbolo del\n"
+    "TEAM MAGMA.");
 
 static const u8 sOldSeaMapDesc[] = _(
-    "A faded sea chart\n"
-    "that shows the way\n"
-    "to a certain island.");
+    "Mapa marino ajado\n"
+    "que indica cómo\n"
+    "llegar a una isla.");
 //mints
 static const u8 sAdamantMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to ADAMANT.\n"
-    "+ATK, -SP.ATK");
+    "Imita el efecto de\n"
+    "naturaleza FIRME.\n"
+    "+ATQ, -AT. ESP.");
 
 static const u8 sBoldMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to BOLD.\n"
-    "+DEF, -ATK");
+    "Imita el efecto de\n"
+    "naturaleza OSADA.\n"
+    "+DEF, -ATQ");
 
 static const u8 sBraveMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to BRAVE.\n"
-    "+ATK, -SPD");
+    "Imita el efecto de\n"
+    "naturaleza AUDAZ.\n"
+    "+ATQ, -VEL");
 
 static const u8 sCalmMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to CALM.\n"
-    "+SP.DEF, -ATK");
+    "Imita el efecto de\n"
+    "naturaleza SERENA.\n"
+    "+DEF. ESP., -ATQ");
 
 static const u8 sCarefulMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to CAREFUL.\n"
-    "+SP.DEF, -SP.ATK");
+    "Imita el efecto de\n"
+    "naturaleza CAUTA.\n"
+    "+DEF. ESP., -AT. ESP.");
 
 static const u8 sGentleMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to GENTLE.\n"
-    "+SP.DEF, -DEF");
+    "Imita el efecto de\n"
+    "naturaleza AMABLE.\n"
+    "+DEF. ESP., -DEF");
 
 static const u8 sHastyMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to HASTY.\n"
-    "+SPD, -DEF");
+    "Imita el efecto de\n"
+    "naturaleza ACTIVA.\n"
+    "+VEL, -DEF");
 
 static const u8 sImpishMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to IMPISH.\n"
-    "+DEF, -SP.ATK");
+    "Imita el efecto de\n"
+    "naturaleza AGITADA.\n"
+    "+DEF, -AT. ESP.");
 
 static const u8 sJollyMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to JOLLY.\n"
-    "+SPD, -SP.ATK");
+    "Imita el efecto de\n"
+    "naturaleza ALEGRE.\n"
+    "+VEL, -AT. ESP.");
 
 static const u8 sLaxMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to LAX.\n"
-    "+DEF, -SP.DEF");
+    "Imita el efecto de\n"
+    "naturaleza FLOJA.\n"
+    "+DEF, -DEF. ESP.");
 
 static const u8 sLonelyMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to LONELY.\n"
-    "+ATK, -DEF");
+    "Imita el efecto de\n"
+    "naturaleza HURAÑA.\n"
+    "+ATQ, -DEF");
 
 static const u8 sMildMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to MILD.\n"
-    "+SP.ATK, -DEF");
+    "Imita el efecto de\n"
+    "naturaleza AFABLE.\n"
+    "+AT. ESP., -DEF");
 
 static const u8 sModestMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to MODEST.\n"
-    "+SP.ATK, -ATK");
+    "Imita el efecto de\n"
+    "naturaleza MODESTA.\n"
+    "+AT. ESP., -ATQ");
 
 static const u8 sNaiveMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to NAIVE.\n"
-    "+SPD, -SP.DEF");
+    "Imita el efecto de\n"
+    "naturaleza INGENUA.\n"
+    "+VEL, -DEF. ESP.");
 
 static const u8 sNaughtyMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to NAUGHTY.\n"
-    "+ATK, -SP.DEF");
+    "Imita el efecto de\n"
+    "naturaleza PÍCARA.\n"
+    "+ATQ, -DEF. ESP.");
 
 static const u8 sQuietMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to QUIET.\n"
-    "+SP.ATK, -SPD");
+    "Imita el efecto de\n"
+    "naturaleza MANSA.\n"
+    "+AT. ESP., -VEL");
 
 static const u8 sRashMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to RASH.\n"
-    "+SP.ATK, -SP.DEF");
+    "Imita el efecto de\n"
+    "naturaleza ALOCADA.\n"
+    "+AT. ESP., -DEF. ESP.");
 
 static const u8 sRelaxedMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to RELAXED.\n"
-    "+DEF, -SPD");
+    "Imita el efecto de\n"
+    "naturaleza PLÁCIDA.\n"
+    "+DEF, -VEL");
 
 static const u8 sSassyMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to SASSY.\n"
-    "+SP.DEF, -SPD");
+    "Imita el efecto de\n"
+    "naturaleza GROSERA.\n"
+    "+DEF. ESP., -VEL");
 
 static const u8 sSeriousMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to SERIOUS.\n"
-    "NEUTRAL STATS");
+    "Imita el efecto de\n"
+    "naturaleza SERIA.\n"
+    "SIN CAMBIOS");
 
 static const u8 sTimidMintDesc[] = _(
-    "Changes POKéMON\n"
-    "nature to TIMID.\n"
-    "+SPD, -ATK");
+    "Imita el efecto de\n"
+    "naturaleza MIEDOSA.\n"
+    "+VEL, -ATQ");
 
 static const u8 sInfiniteRepel[] = _(
-    "Repels POKéMON\n"
-    "until you\n"
-    "turn it off.");
+    "Repele Pokémon\n"
+    "hasta que lo\n"
+    "desactives.");
 
 static const u8 sInfiniteRareCandy[] = _(
-    "Gives 999 RARE\n"
-    "CANDIES for your\n"
-    "personal uses.");
+    "Da 999 CARAMELOS\n"
+    "RAROS para tu\n"
+    "uso personal.");
 
 static const u8 sHealingHeart[] = _(
-    "This soft heart\n"
-    "fully heals your\n"
-    "POKéMON party.");
+    "Corazón blando que\n"
+    "cura del todo a tu\n"
+    "equipo Pokémon.");

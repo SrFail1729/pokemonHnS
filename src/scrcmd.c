@@ -2782,7 +2782,7 @@ bool8 ScrCmd_givenamedmon(struct ScriptContext *ctx)
     u8 heldItem[2];
     u8 mailIndex = 0;
 
-    static const u8 sKenyaNickname[] = _("KENYA");
+    static const u8 sKenyaNickname[] = _("ESPI");
     static const u8 sKenyaOtName[]   = _("RUDY");
     static const u8 sShuckieNickname[] = _("SHUCKIE");
     static const u8 sShuckieOtName[]   = _("KIRK");
@@ -2923,7 +2923,7 @@ bool8 ScrCmd_removenamedmon(struct ScriptContext *ctx)
     u16 giftId = ScriptReadHalfword(ctx);
     const u8 *targetNickname;
 
-    static const u8 sKenyaNickname[]   = _("KENYA");
+    static const u8 sKenyaNickname[]   = _("ESPI");
     static const u8 sShuckieNickname[] = _("SHUCKIE");
 
     switch (giftId)

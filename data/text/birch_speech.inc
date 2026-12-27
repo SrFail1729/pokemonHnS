@@ -1,75 +1,75 @@
 gText_Birch_Welcome::
-	.string "Hi! Sorry to keep you waiting!\p"
-	.string "Welcome to the world of POKéMON!\p"
-	.string "My name is OAK.\p"
-	.string "People call me the POKéMON\n"
-	.string "PROFESSOR.\p"
+	.string "¡Hola! ¡Perdona la espera!\p"
+	.string "¡Bienvenido al mundo de los POKéMON!\p"
+	.string "Me llamo OAK.\p"
+	.string "La gente me llama el\n"
+	.string "PROFESOR POKéMON.\p"
 	.string "$"
 
 gText_Birch_Pokemon::
-	.string "This is what we call a “POKéMON.”\p"
+	.string "Esto es lo que llamamos un “POKéMON”.\p"
 	.string "\n"
 	.string "$"
 
 gText_Birch_MainSpeech::
-	.string "This world is widely inhabited by\n"
-	.string "creatures known as POKéMON.\p"
-	.string "People and POKéMON live together,\n"
-	.string "by supporting each other.\p"
-	.string "Some people play with POKéMON,\n"
-	.string "some battle with them. \p"
-	.string "But we don't know everything about\n"
-	.string "POKéMON yet. \p"
-	.string "There are still many mysteries\n"
-	.string "to solve. That's why I study\l"
-	.string "POKéMON every day.\p"
+	.string "Este mundo está habitado por\n"
+	.string "criaturas llamadas POKéMON.\p"
+	.string "Las personas y los POKéMON viven\n"
+	.string "juntos, ayudándose mutuamente.\p"
+	.string "Algunos juegan con los POKéMON,\n"
+	.string "otros combaten con ellos.\p"
+	.string "Pero aún no lo sabemos todo sobre\n"
+	.string "los POKéMON.\p"
+	.string "Aún quedan muchos misterios\n"
+	.string "por resolver. Por eso estudio a los\l"
+	.string "POKéMON cada día.\p"
 	.string "$"
 
 gText_Birch_AndYouAre::
-	.string "And you are?$"
+	.string "¿Y tú quién eres?$"
 
 gText_Birch_BoyOrGirl::
-	.string "Are you a boy?\n"
-	.string "Or are you a girl?$"
+	.string "¿Eres un chico?\n"
+	.string "¿O eres una chica?$"
 
 gText_Birch_Difficulty::
-	.string "Aha…\p"
-	.string "And… How do you think this\n"
-	.string "adventure is going to be?$"
+	.string "Ajá…\p"
+	.string "Y… ¿Cómo crees que será\n"
+	.string "esta aventura?$"
 
 gText_Birch_LockDifficulty::
-	.string "If you need to change the DIFFICULTY\n"
-	.string "you can open the OPTIONS MENU and\l"
-	.string "change it from there.\p"
-	.string "You can also lock it, if you want.\n"
-	.string "Do you want to lock the\l"
-	.string "chosen DIFFICULTY?\p"
-	.string "This cannot be changed later.$"
+	.string "Si necesitas cambiar la DIFICULTAD\n"
+	.string "abre el MENÚ DE OPCIONES y cámbiala\l"
+	.string "desde ahí.\p"
+	.string "También puedes bloquearla si quieres.\n"
+	.string "¿Quieres bloquear la\l"
+	.string "DIFICULTAD elegida?\p"
+	.string "Esto no se podrá cambiar después.$"
 
 gText_Birch_Challenge::
-	.string "Oh, is that so?\p"
-	.string "All right, with that clear…\n"
-	.string "Do you expect any CHALLENGES\l"
-	.string "in your journey?\p"
-	.string "And what's your name?$"
+	.string "¿Ah, sí?\p"
+	.string "Muy bien, aclarado eso…\n"
+	.string "¿Esperas DESAFÍOS\l"
+	.string "en tu viaje?\p"
+	.string "¿Y cómo te llamas?$"
 
 gText_Birch_WhatsYourName::
-	.string "Now, what did you say your name.\n"
-	.string "was?$"
+	.string "Ahora, ¿cómo dijiste que te\n"
+	.string "llamabas?$"
 
 gText_Birch_SoItsPlayer::
-	.string "Oh! So you're {PLAYER}{KUN}?$"
+	.string "¡Oh! ¿Así que eres {PLAYER}{KUN}?$"
 
 gText_Birch_YourePlayer::
-	.string "{PLAYER}{KUN}, are you ready?\p"
-	.string "Your very own adventure is about\n"
-	.string "to unfold.\p"
+	.string "{PLAYER}{KUN}, ¿estás listo?\p"
+	.string "Tu propia aventura está a punto\n"
+	.string "de comenzar.\p"
 	.string "$"
 
 gText_Birch_AreYouReady::
-	.string "You'll face fun times and tough\n"
-	.string "challenges.\p"
-	.string "A world of dreams and adventures\n"
-	.string "with POKéMON awaits! Let's go!\p"
-	.string "I'll be seeing you later!\p"
+	.string "Vivirás momentos divertidos y\n"
+	.string "desafíos difíciles.\p"
+	.string "¡Te espera un mundo de sueños y\n"
+	.string "aventuras con POKéMON! ¡Vamos!\p"
+	.string "¡Nos vemos luego!\p"
 	.string "$"

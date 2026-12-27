@@ -220,14 +220,14 @@ static const u8 sRegionMapSectionId_To_PopUpThemeIdMapping[] =
 
 };
 
-static const u8 sText_PyramidFloor1[] = _("PYRAMID FLOOR 1");
-static const u8 sText_PyramidFloor2[] = _("PYRAMID FLOOR 2");
-static const u8 sText_PyramidFloor3[] = _("PYRAMID FLOOR 3");
-static const u8 sText_PyramidFloor4[] = _("PYRAMID FLOOR 4");
-static const u8 sText_PyramidFloor5[] = _("PYRAMID FLOOR 5");
-static const u8 sText_PyramidFloor6[] = _("PYRAMID FLOOR 6");
-static const u8 sText_PyramidFloor7[] = _("PYRAMID FLOOR 7");
-static const u8 sText_Pyramid[] = _("PYRAMID");
+static const u8 sText_PyramidFloor1[] = _("PIRÁM. PLANTA 1");
+static const u8 sText_PyramidFloor2[] = _("PIRÁM. PLANTA 2");
+static const u8 sText_PyramidFloor3[] = _("PIRÁM. PLANTA 3");
+static const u8 sText_PyramidFloor4[] = _("PIRÁM. PLANTA 4");
+static const u8 sText_PyramidFloor5[] = _("PIRÁM. PLANTA 5");
+static const u8 sText_PyramidFloor6[] = _("PIRÁM. PLANTA 6");
+static const u8 sText_PyramidFloor7[] = _("PIRÁM. PLANTA 7");
+static const u8 sText_Pyramid[] = _("PIRÁMIDE");
 
 static const u8 * const sBattlePyramid_MapHeaderStrings[FRONTIER_STAGES_PER_CHALLENGE + 1] =
 {

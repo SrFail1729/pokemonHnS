@@ -1,136 +1,136 @@
 gBirchDexRatingText_GoFindMrPokemon::
-	.string "PROF.ELM: Ah, {PLAYER}{KUN}!\p"
-	.string "Have you found MR. POKéMON's\n"
-	.string "home yet? It is on ROUTE 30,\p"
-	.string "you can't miss it!$"
+	.string "PROF. ELM: ¡Ah, {PLAYER}{KUN}!\p"
+	.string "¿Has encontrado ya la casa del\n"
+	.string "SR. POKéMON? Está en la RUTA 30,\p"
+	.string "¡no tiene pérdida!$"
 
 gBirchDexRatingText_Robbery::
-	.string "PROF.ELM: {PLAYER}{KUN}!\p"
-	.string "Get here quick! Something\n"
-	.string "awful has happened!$"
+	.string "PROF. ELM: ¡{PLAYER}{KUN}!\p"
+	.string "¡Ven rápido! ¡Ha pasado algo\n"
+	.string "horrible!$"
 
 gBirchDexRatingText_AreYouCurious::
-	.string "PROF.ELM: Ah, {PLAYER}{KUN}!\p"
-	.string "Are you curious about how your\n"
-	.string "POKéDEX is coming along?$"
+	.string "PROF. ELM: ¡Ah, {PLAYER}{KUN}!\p"
+	.string "¿Tienes curiosidad por saber cómo\n"
+	.string "va tu POKéDEX?$"
 
 gBirchDexRatingText_Cancel::
-	.string "Hm? Oh, you haven't caught enough\n"
-	.string "POKéMON to make it worthwhile.$"
+	.string "¿Eh? Oh, aún no has capturado\n"
+	.string "POKéMON para que merezca la pena.$"
 
 gBirchDexRatingText_SoYouveSeenAndCaught::
-	.string "Hmhm…\p"
-	.string "So, you've seen {STR_VAR_1} POKéMON,\n"
-	.string "and you've caught {STR_VAR_2} POKéMON…$"
+	.string "Mmm…\p"
+	.string "Has visto {STR_VAR_1} POKéMON y\n"
+	.string "has capturado {STR_VAR_2} POKéMON…$"
 
 gBirchDexRatingText_LessThan10::
-	.string "Go into grassy areas more and look\n"
-	.string "for POKéMON more carefully.$"
+	.string "Ve más a zonas de hierba alta y\n"
+	.string "busca POKéMON con más cuidado.$"
 
 gBirchDexRatingText_LessThan20::
-	.string "I guess you're getting the hang\n"
-	.string "of it. But, it gets harder from here.$"
+	.string "Creo que le vas cogiendo el truco.\n"
+	.string "Pero a partir de aquí se complica.$"
 
 gBirchDexRatingText_LessThan30::
-	.string "Some POKéMON only appear in\n"
-	.string "certain areas.\l"
-	.string "You must be persistent.$"
+	.string "Algunos POKéMON solo aparecen en\n"
+	.string "ciertas zonas.\l"
+	.string "Debes ser constante.$"
 
 gBirchDexRatingText_LessThan40::
-	.string "Well, it could use more quantity,\n"
-	.string "but this is looking more like\l"
-	.string "a POKéDEX now.$"
+	.string "Bueno, le falta cantidad, pero\n"
+	.string "esto ya se parece más a una\l"
+	.string "POKéDEX.$"
 
 gBirchDexRatingText_LessThan50::
-	.string "This is coming along pretty good.\n"
-	.string "Keep up the effort.$"
+	.string "Esto va bastante bien.\n"
+	.string "Sigue esforzándote.$"
 
 gBirchDexRatingText_LessThan60::
-	.string "Are you using any RODS?\n"
-	.string "There are many POKéMON in the sea.$"
+	.string "¿Usas alguna CAÑA?\n"
+	.string "Hay muchos POKéMON en el mar.$"
 
 gBirchDexRatingText_LessThan70::
-	.string "Instead of just catching POKéMON,\n"
-	.string "how about making them evolve, too?$"
+	.string "En vez de solo capturar POKéMON,\n"
+	.string "¿por qué no los haces evolucionar?$"
 
 gBirchDexRatingText_LessThan80::
-	.string "This is going to be a fantastic\n"
-	.string "POKéDEX.\l"
-	.string "That's the feeling I'm getting.$"
+	.string "Esto va a ser una POKéDEX\n"
+	.string "fantástica.\l"
+	.string "Es la sensación que tengo.$"
 
 gBirchDexRatingText_LessThan90::
-	.string "You've collected this many…\n"
-	.string "Your talent is remarkable!$"
+	.string "Has reunido tantos…\n"
+	.string "¡Tu talento es increíble!$"
 
 gBirchDexRatingText_LessThan100::
-	.string "Have you visited the SAFARI ZONE?\p"
-	.string "I hear there are some POKéMON that\n"
-	.string "can only be caught there.$"
+	.string "¿Has visitado la ZONA SAFARI?\p"
+	.string "He oído que hay POKéMON que\n"
+	.string "solo se pueden capturar allí.$"
 
 gBirchDexRatingText_LessThan110::
-	.string "You've finally reached\n"
-	.string "the 100-kind mark.\p"
-	.string "This is an impressive POKéDEX!$"
+	.string "Por fin has llegado a\n"
+	.string "la marca de las 100 especies.\p"
+	.string "¡Es una POKéDEX impresionante!$"
 
 gBirchDexRatingText_LessThan120::
-	.string "There might be POKéMON that can be\n"
-	.string "found using ROCK SMASH.$"
+	.string "Puede que haya POKéMON que se\n"
+	.string "encuentren usando GOLPE ROCA.$"
 
 gBirchDexRatingText_LessThan130::
-	.string "I've heard of POKéMON that evolve\n"
-	.string "when they come to fully love their\l"
-	.string "TRAINERS.$"
+	.string "He oído que hay POKéMON que\n"
+	.string "evolucionan cuando llegan a querer\l"
+	.string "mucho a sus ENTRENADORES.$"
 
 gBirchDexRatingText_LessThan140::
-	.string "I've heard of POKéMON that evolve\n"
-	.string "when they come to fully love their\l"
-	.string "TRAINERS.$"
+	.string "He oído que hay POKéMON que\n"
+	.string "evolucionan cuando llegan a querer\l"
+	.string "mucho a sus ENTRENADORES.$"
 
 gBirchDexRatingText_LessThan150::
-	.string "I had no idea that there were so\n"
-	.string "many POKéMON species in the JOHTO\l"
-	.string "region.$"
+	.string "No sabía que hubiera tantas\n"
+	.string "especies de POKéMON en la región\l"
+	.string "de JOHTO.$"
 
 gBirchDexRatingText_LessThan160::
-	.string "On occasion, some POKéMON appear\n"
-	.string "in large numbers like outbreaks.\p"
-	.string "Don't miss opportunities like\n"
-	.string "those.$"
+	.string "A veces, algunos POKéMON aparecen\n"
+	.string "en gran número, como en enjambres.\p"
+	.string "No dejes pasar oportunidades\n"
+	.string "como esas.$"
 
 gBirchDexRatingText_LessThan170::
-	.string "One can get a very good idea about\n"
-	.string "the POKéMON of the JOHTO region\l"
-	.string "by looking through your POKéDEX.$"
+	.string "Uno se hace una idea muy buena de\n"
+	.string "los POKéMON de la región de JOHTO\l"
+	.string "mirando tu POKéDEX.$"
 
 gBirchDexRatingText_LessThan180::
-	.string "I would say you already qualify as\n"
-	.string "a POKéMON PROFESSOR, and a good\l"
-	.string "one, too!$"
+	.string "Diría que ya podrías ser un\n"
+	.string "PROFESOR POKéMON, ¡y de los\l"
+	.string "buenos!$"
 
 gBirchDexRatingText_LessThan190::
-	.string "With a POKéDEX this complete,\n"
-	.string "you're a real professional at this!$"
+	.string "¡Con una POKéDEX tan completa,\n"
+	.string "eres un auténtico profesional!$"
 
 gBirchDexRatingText_LessThan200::
-	.string "You're very close to completing\n"
-	.string "this POKéDEX.\l"
-	.string "I can feel it in my bones!$"
+	.string "Estás muy cerca de completar\n"
+	.string "esta POKéDEX.\l"
+	.string "¡Lo noto en los huesos!$"
 
 gBirchDexRatingText_DexCompleted::
-	.string "Congratulations!\n"
-	.string "Your POKéDEX is complete!$"
+	.string "¡Enhorabuena!\n"
+	.string "¡Tu POKéDEX está completa!$"
 
 gBirchDexRatingText_OnANationwideBasis::
-	.string "Hmhm…\n"
-	.string "On a nationwide basis…\p"
-	.string "You've seen {STR_VAR_1} POKéMON,\n"
-	.string "and you've caught {STR_VAR_2} POKéMON…$"
+	.string "Mmm…\n"
+	.string "A nivel nacional…\p"
+	.string "Has visto {STR_VAR_1} POKéMON y\n"
+	.string "has capturado {STR_VAR_2} POKéMON…$"
 
 gBirchDexRatingText_CaughtAllNational::
-	.string "Hmhm…\n"
-	.string "On a nationwide basis…\p"
-	.string "You've seen {STR_VAR_1} POKéMON,\n"
-	.string "and you've caught {STR_VAR_2} POKéMON…\p"
-	.string "That's incredible, {PLAYER}!\p"
-	.string "You've completed the NATIONAL\n"
-	.string "POKéDEX! Congratulations!$"
+	.string "Mmm…\n"
+	.string "A nivel nacional…\p"
+	.string "Has visto {STR_VAR_1} POKéMON y\n"
+	.string "has capturado {STR_VAR_2} POKéMON…\p"
+	.string "¡Es increíble, {PLAYER}!\p"
+	.string "¡Has completado la POKéDEX\n"
+	.string "NACIONAL! ¡Enhorabuena!$"
