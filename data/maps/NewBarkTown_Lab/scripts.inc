@@ -672,7 +672,7 @@ NewBarkTown_Lab_Text_ElmMissionFromMrPokemon:
 
 NewBarkTown_Lab_Text_ElmChooseAPokemon:
 	.string "Quiero que críes uno de los\n"
-	.string "POKéMON que hay en estas BALLS.\p"
+	.string "POKéMON que hay en estas Poké Balls.\p"
 	.string "Serás el primer compañero de\n"
 	.string "ese POKéMON, ¡{PLAYER}!\p"
 	.string "¡Venga, elige uno!$"
@@ -853,7 +853,7 @@ NewBarkTown_Lab_Text_ElmGiveMasterBall1:
 
 NewBarkTown_Lab_Text_ElmGiveMasterBall2:
 	.string "¡La MASTER BALL es la mejor!\p"
-	.string "¡Es la BALL definitiva! Atrapa\n"
+	.string "¡Es la Poké Ball definitiva! Atrapa\n"
 	.string "cualquier POKéMON sin fallar.\p"
 	.string "Solo se entrega a investigadores\n"
 	.string "POKéMON reconocidos.\p"
@@ -952,7 +952,7 @@ NewBarkTown_Lab_Text_AideGiveBalls:
 NewBarkTown_Lab_Text_AideExplainBalls:
 	.string "Para completar tu POKéDEX,\n"
 	.string "tienes que atrapar POKéMON.\p"
-	.string "Lanza POKé BALLS a los POKéMON\n"
+	.string "Lanza Poké Balls a los POKéMON\n"
 	.string "salvajes para atraparlos.$"
 
 NewBarkTown_Lab_Text_Officer1:

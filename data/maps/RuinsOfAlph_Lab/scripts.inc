@@ -616,12 +616,12 @@ RuinsOfAlph_Lab_Text_DeviceForTalkingToPokemon:
 
 RuinsOfAlph_Lab_Text_DevelopingNewBalls:
 	.string "Estoy desarrollando nuevos tipos\n"
-	.string "de POKé BALLS…\p"
+	.string "de Poké Balls…\p"
 	.string "Pero no he avanzado mucho…$"
 
 RuinsOfAlph_Lab_Text_WeFinallyMadeNewBalls:
 	.string "¡Por fin hicimos nuevos tipos\n"
-	.string "de POKé BALLS!\p"
+	.string "de Poké Balls!\p"
 	.string "La ACOPIO BALL facilita atrapar\n"
 	.string "POKéMON que ya atrapaste antes.\p"
 	.string "La TURNO BALL mejora cuanto más\n"

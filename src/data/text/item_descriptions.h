@@ -15,7 +15,7 @@ static const u8 sUltraBallDesc[] = _(
 static const u8 sGreatBallDesc[] = _(
     "Buena BALL, con\n"
     "más éxito que la\n"
-    "POKé BALL.");
+    "Poké Ball.");
 
 static const u8 sPokeBallDesc[] = _(
     "Sirve para\n"

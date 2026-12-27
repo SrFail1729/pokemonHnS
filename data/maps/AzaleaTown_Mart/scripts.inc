@@ -20,15 +20,15 @@ AzaleaTown_Mart_EventScriptBugCatcher::
 AzaleaMart_Text_CooltrainerM:
 	.string "¿Puedes comprar una\n"
 	.string "SUPER BALL? Yo solo puedo\n"
-	.string "comprar POKé BALLS.\p¡Oí que hay más objetos\n"
+	.string "comprar Poké Balls.\p¡Oí que hay más objetos\n"
 	.string "disponibles al ganar\n"
 	.string "lMEDALLAS de GIMNASIO!\p"
 	.string "Ojalá CÉSAR me hiciera\n"
-	.string "sus BALLS especiales.$"
+	.string "sus Poké Balls especiales.$"
 
 AzaleaMart_Text_BugCatcher:
 	.string "Una SUPER BALL atrapa mejor\n"
-	.string "que una POKé BALL.\p"
+	.string "que una Poké Ball.\p"
 	.string "Pero las de CÉSAR a veces\n"
 	.string "son mejores.$"
 

@@ -123,8 +123,8 @@ Route40_Text_StandingYoungster:
 	.string "debería irte nada mal.$"
 
 Route40_Text_Monica:
-	.string "Mónica: Encantada de conocerte.\n"
-	.string "Soy Mónica, de la familia semanal.\p"
+	.string "Luna: Encantada de conocerte.\n"
+	.string "Soy Luna, de los Hermanos Semanales.\p"
 	.string "¡Seguro que no adivinas mi día\n"
 	.string "favorito de la semana!$"
 
@@ -134,19 +134,19 @@ Route40_Text_MonicaGivesGift:
 	.string "¡tengo un regalo para ti!$"
 
 Route40_Text_MonicaGaveGift:
-	.string "Mónica: Es un objeto que sube\n"
+	.string "Luna: Es un objeto que sube\n"
 	.string "la potencia de tipo Volador.\p"
 	.string "Deberías equipárselo a un\n"
 	.string "POKéMON pájaro.$"
 
 Route40_Text_MonicaMonday:
-	.string "Mónica: Mis hermanos y\n"
+	.string "Luna: Mis hermanos y\n"
 	.string "hermanas están por todas partes.\p"
 	.string "¡A ver si los encuentras\n"
 	.string "a todos!$"
 
 Route40_Text_MonicaNotMonday:
-	.string "Mónica: Creo que hoy no\n"
+	.string "Luna: Creo que hoy no\n"
 	.string "es lunes. Qué pena…$"
 
 Route40_Text_MonicaNope:

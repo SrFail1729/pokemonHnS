@@ -111,10 +111,10 @@ GoldenrodCity_UndergroundTunnel_Movement_Kimono_Leave2:
 
 
 GoldenrodCity_UndergroundTunnel_Text_Kimono1:
-	.string "Miembros del Equipo Rocket con\n"
+	.string "Miembros del Team Rocket con\n"
 	.string "trajes negros han estado por aquí...\p"
 	.string "Me preguntaba qué pasaba.\n"
-	.string "¿Te enfrentaste al Equipo Rocket?\l"
+	.string "¿Te enfrentaste al Team Rocket?\l"
 	.string "¡Eres impresionante!\p"
 	.string "Quizá puedas hacer frente al\n"
 	.string "POKé... legendario$"

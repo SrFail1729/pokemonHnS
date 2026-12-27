@@ -795,7 +795,7 @@ IlexForest_Text_KurtCaughtCelebi:
 	.string "SANTUARIO eran reales.\p"
 	.string "Me siento inspirado por\n"
 	.string "lo que acabo de ver.\p¡Me motiva a hacer\n"
-	.string "mejores BALLS!\p¡Me voy!$"
+	.string "mejores Poké Balls!\p¡Me voy!$"
 
 IlexForest_Text_BugCatcherWayneSeen:
 	.string "¡No te acerques así\nsigilosamente!\p"

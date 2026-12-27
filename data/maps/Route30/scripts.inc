@@ -156,7 +156,7 @@ Route30_Text_BugCatcherDonBeaten:
 	.string "¡Argh! ¡Eres demasiado fuerte!$"
 
 Route30_Text_BugCatcherDonAfter:
-	.string "Me quedé sin POKé BALLS mientras\n"
+	.string "Me quedé sin Poké Balls mientras\n"
 	.string "atrapaba POKéMON.\p"
 	.string "Debí comprar más…$"
 
@@ -189,7 +189,7 @@ Route30_Text_TrainerTips:
 	.string "CONSEJOS PARA ENTRENADORES\p"
 	.string "¡Nada de robar los POKéMON\n"
 	.string "de otros!\p"
-	.string "Las POKé BALLS solo se lanzan\n"
+	.string "Las Poké Balls solo se lanzan\n"
 	.string "a POKéMON salvajes.$"
 
 Route30_Text_YoungsterJoeyGiveHPUp:

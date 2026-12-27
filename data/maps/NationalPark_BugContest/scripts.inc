@@ -196,7 +196,7 @@ NationalParkBugContest_Text_ContestantShaun:
 NationalParkBugContest_Text_Contestant6A:
 	.string "BARRY: Debilita primero a los\n"
 	.string "POKéMON bicho,\p"
-	.string "y luego lanza una BALL.$"
+	.string "y luego lanza una Poké Ball.$"
 
 NationalParkBugContest_Text_Contestant7A:
 	.string "CINDY: Me encantan los POKéMON\nbicho.\p"

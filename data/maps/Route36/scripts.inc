@@ -275,7 +275,7 @@ Route36_Text_SchoolboyAlanAfter:
 
 Route36_Text_MeetArthur:
 	.string "JOSUÉ: ¿Quién eres?\n"
-	.string "Soy JOSUÉ, de la FAMILIA SEMANAL.\p"
+	.string "Soy JOSUÉ, de los\nHERMANOS SEMANALES.\p"
 	.string "Si adivinas mi día favorito,\n"
 	.string "te daré una recompensa.$"
 

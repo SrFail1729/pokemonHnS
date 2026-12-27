@@ -364,7 +364,7 @@ AzaleaTown_Text_RivalAfter:
 	.string "Da igual quién o qué.\p"
 	.string "Voy a ser fuerte y acabar\n"
 	.string "con los débiles.\p"
-	.string "Eso incluye al EQUIPO ROCKET.\p"
+	.string "Eso incluye al TEAM ROCKET.\p"
 	.string "En grupo se hacen los duros.\p"
 	.string "Pero solos son débiles.\n"
 	.string "Los odio a todos.\p"
@@ -397,7 +397,7 @@ AzaleaTown_Text_GrampsAfter:
 
 AzaleaTown_Text_Teacher:
 	.string "¿Viniste a que CÉSAR te\n"
-	.string "haga BALLS?\p"
+	.string "haga Poké Balls?\p"
 	.string "Mucha gente hace eso.$"
 
 AzaleaTown_Text_Youngster:

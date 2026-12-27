@@ -351,7 +351,7 @@ AzaleaTown_KurtsHouse_EventScript_KurtGsBall3::
 	release
 	end
 KurtsHouse_Text_BallAnyway:
-	.string "En fin, ¿te hago unas BALLS?$"
+	.string "En fin, ¿te hago unas Poké Balls?$"
 
 AzaleaTown_KurtsHouse_EventScript_OakPhoto::
 	msgbox KurtsHouse_Text_OakPhoto, MSGBOX_SIGN
@@ -406,12 +406,12 @@ KurtsHouse_Text_KurtGetStarted:
 KurtsHouse_Text_KurtMakingBallsMustWait:
 	.string "¿Eh? ¿Quién eres?\p"
 	.string "{PLAYER}, ¿eh? ¿Quieres que\n"
-	.string "te haga BALLS?\p"
+	.string "te haga Poké Balls?\p"
 	.string "Lo siento, tendrá que esperar.\p"
-	.string "¿Conoces al EQUIPO ROCKET?\n"
+	.string "¿Conoces al TEAM ROCKET?\n"
 	.string "Ah, no te preocupes.\p"
 	.string "Te lo contaré igualmente.\p"
-	.string "El EQUIPO ROCKET es una banda\n"
+	.string "El TEAM ROCKET es una banda\n"
 	.string "malvada que usa POKéMON\n"
 	.string "para sus fechorías.\p"
 	.string "Se suponía que se disolvió\n"
@@ -427,27 +427,27 @@ KurtsHouse_Text_KurtHonoredToMakeBalls:
 	.string "Te portaste como un héroe\n"
 	.string "en el POZO.\p"
 	.string "¡Me gusta tu estilo!\p"
-	.string "Sería un honor hacer BALLS\n"
+	.string "Sería un honor hacer Poké Balls\n"
 	.string "para un entrenador como tú.\p"
 	.string "Esto es todo lo que tengo\n"
 	.string "ahora, pero tómalo.$"
 
 KurtsHouse_Text_KurtBallsFromApricorns:
-	.string "CÉSAR: Hago BALLS con BAYAS.\p"
+	.string "CÉSAR: Hago Poké Balls con BAYAS.\p"
 	.string "Recógelas de los árboles y\n"
 	.string "tráemelas en lotes de 5.\p"
-	.string "Haré BALLS con ellas.$"
+	.string "Haré Poké Balls con ellas.$"
 
 KurtsHouse_Text_KurtAskYouHaveAnApricorn:
 	.string "CÉSAR: ¿Tienes 5 BAYAS\npara mí?\p"
-	.string "¡Bien! Las convertiré en BALLS.$"
+	.string "¡Bien! Las convertiré\nen Poké Balls.$"
 
 KurtsHouse_Text_KurtThatsALetdown:
 	.string "CÉSAR: ¡No veo 5 {STR_VAR_1}!$"
 
 KurtsHouse_Text_KurtJustFinishedYourBall:
 	.string "CÉSAR: ¡Ah, {PLAYER}! \p"
-	.string "Acabo de terminar tu BALL.\n¡Aquí tienes!$"
+	.string "Acabo de terminar tu Poké Ball.\n¡Aquí tienes!$"
 
 KurtsHouse_Text_KurtTurnedOutGreat:
 	.string "CÉSAR: Quedó genial.\p"
@@ -456,7 +456,7 @@ KurtsHouse_Text_KurtTurnedOutGreat:
 KurtsHouse_Text_KurtWhatIsThat:
 	.string "¿Q-qué es eso?\p"
 	.string "Nunca había visto una.\p"
-	.string "Parece una POKé BALL, pero\n"
+	.string "Parece una Poké Ball, pero\n"
 	.string "parece otra cosa.\p"
 	.string "Déjame revisarla.$"
 
@@ -468,7 +468,7 @@ KurtsHouse_Text_KurtAhHaISee:
 
 KurtsHouse_Text_KurtThisBallStartedToShake:
 	.string "¡{PLAYER}!\p"
-	.string "Esta BALL empezó a temblar\n"
+	.string "Esta Poké Ball empezó a temblar\n"
 	.string "mientras la revisaba.\p"
 	.string "¡Debe de haber algo en esto!$"
 
@@ -489,17 +489,17 @@ KurtsHouse_Text_GranddaughterSlowpokeBack:
 
 KurtsHouse_Text_GranddaughterDad:
 	.string "Papá trabaja en SILPH, donde\n"
-	.string "estudia las POKé BALLS.\p"
+	.string "estudia las Poké Balls.\p"
 	.string "Tengo que quedarme en casa\n"
 	.string "con el abuelo y SLOWPOKE.$"
 
 KurtsHouse_Text_GranddaughterHelp:
 	.string "¡Ahora ayudo al abuelo!\p"
-	.string "¡Te haremos buenas BALLS,\n"
+	.string "¡Te haremos buenas Poké Balls,\n"
 	.string "así que espera, por favor!$"
 
 KurtsHouse_Text_GranddaughterFun:
-	.string "¡Es divertido hacer BALLS!$"
+	.string "¡Es divertido hacer Poké Balls!$"
 
 KurtsHouse_Text_GranddaughterSound:
 	.string "¿Ese ruido vino del\n"

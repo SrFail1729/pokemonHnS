@@ -329,7 +329,7 @@ OlivineCity_Text_LighthouseSign:
 
 OlivineCity_Text_BattleTowerSign:
 	.string "COLINA ENTRENADOR y\n"
-	.string "CARPAS DE COMBATE ADELANTE.\p"
+	.string "TIENDAS DE BATALLA ADELANTE.\p"
 	.string "¡Ya abiertas!$"
 
 OlivineCity_Text_Machoke:

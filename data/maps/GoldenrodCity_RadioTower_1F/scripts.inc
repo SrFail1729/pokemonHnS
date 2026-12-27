@@ -196,7 +196,7 @@ RadioTower1F_Text_QuizQuestion2:
 RadioTower1F_Text_QuizQuestion3:
     .string "¡En el blanco!\n"
     .string "Pregunta 3:\p"
-    .string "CÉSAR, el creador de POKé BALLS, ¿usa\n"
+    .string "CÉSAR, el creador de\nPoké Balls, ¿usa\l"
 	.string "BONGURIS como ingredientes?$"
 
 RadioTower1F_Text_QuizQuestion4:
@@ -245,7 +245,7 @@ RadioTower1F_Text_GruntM3Seen:
     .string "¡Por fin hemos tomado la\n"
     .string "TORRE RADIO!\p"
     .string "¡Ahora todos conocerán el\n"
-    .string "verdadero terror del EQUIPO ROCKET!\p"
+    .string "verdadero terror del TEAM ROCKET!\p"
     .string "¡Veréis lo temibles que somos!$"
 
 RadioTower1F_Text_GruntM3Beaten:

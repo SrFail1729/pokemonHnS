@@ -297,7 +297,7 @@ CherrygroveCity_Text_GuideGentPokecenter:
 
 CherrygroveCity_Text_GuideGentMart:
 	.string "Esto es una TIENDA POKéMON.\p"
-	.string "Venden BALLS para atrapar POKéMON\n"
+	.string "Venden Poké Balls para\natrapar POKéMON\l"
 	.string "salvajes y otros objetos útiles.$"
 
 CherrygroveCity_Text_GuideGentRoute30:

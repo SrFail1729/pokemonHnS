@@ -170,7 +170,7 @@ Route29_Text_OldMan2:
 Route29_Text_OldManExplanation:
 	.string "Si primero los debilitas, los\n"
 	.string "POKéMON son más fáciles de atrapar.\p"
-	.string "Luego, ¡lánzales una BALL de tu\n"
+	.string "Luego, ¡lánzales una Poké Ball de tu\n"
 	.string "mochila! Cualquiera sirve.\p"
 	.string "Si quieres saber más, ve a la\n"
 	.string "ACADEMIA POKéMON de CIUDAD MALVA.\p"
@@ -214,7 +214,7 @@ Route29_Text_Boy_WaitingForNight:
 Route29_Text_MeetTuscany:
 	.string "MARTA: Creo que es la primera\n"
 	.string "vez que nos vemos, ¿no?\p"
-	.string "Soy MARTA, de los HERMANOS SEMANALES.\p"
+	.string "Soy MARTA, de los\nHERMANOS SEMANALES.\p"
 	.string "Si adivinas mi día favorito,\n"
 	.string "te daré una recompensa.$"
 

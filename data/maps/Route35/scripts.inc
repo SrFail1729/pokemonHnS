@@ -122,7 +122,7 @@ Route35_Text_PicnickerKimAfter:
 	.string "preciosas. Las colecciono.$"
 
 Route35_Text_BirdKeeperBryanSeen:
-	.string "¿Qué tipo de BALLS usas?$"
+	.string "¿Qué tipo de Poké Balls usas?$"
 
 Route35_Text_BirdKeeperBryanBeaten:
 	.string "¡Ay! ¡No soy bastante rápido!$"
@@ -130,13 +130,13 @@ Route35_Text_BirdKeeperBryanBeaten:
 Route35_Text_BirdKeeperBryanAfter:
 	.string "Algunos POKéMON huyen enseguida.\p"
 	.string "Prueba a capturarlos con la\n"
-	.string "RAPID BALL de KURT.\p"
+	.string "RAPID BALL de CÉSAR.\p"
 	.string "Si encuentro una BAYA PERASI,\n"
-	.string "se la llevo a KURT.\p"
-	.string "La convierte en una BALL especial.$"
+	.string "se la llevo a CÉSAR.\p"
+	.string "La convierte en una\nPoké Ball especial.$"
 
 Route35_Text_JugglerIrwinSeen:
-	.string "¡Contempla mi destreza con BALLS!$"
+	.string "¡Contempla mi destreza\ncon Poké Balls!$"
 
 Route35_Text_JugglerIrwinBeaten:
 	.string "¡Uf! ¡Eso ha sido un calambrazo!$"

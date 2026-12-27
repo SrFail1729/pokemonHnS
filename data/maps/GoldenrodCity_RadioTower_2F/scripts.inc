@@ -131,7 +131,7 @@ GoldenrodCity_RadioTower_2F_Text_BlackBelt2:
 	.string "como antes.$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM4Seen:
-	.string "Hace tres años, el EQUIPO ROCKET\n"
+	.string "Hace tres años, el TEAM ROCKET\n"
 	.string "tuvo que disolverse.\p"
 	.string "¡Pero aquí estamos de vuelta!$"
 
@@ -143,7 +143,7 @@ GoldenrodCity_RadioTower_2F_Text_GruntM4After:
 	.string "planes de regreso!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM5Seen:
-	.string "¡Somos el EQUIPO ROCKET, los\n"
+	.string "¡Somos el TEAM ROCKET, los\n"
 	.string "explotadores de POKéMON!\p"
 	.string "¡Nos encanta ser malos! ¿Asustado?$"
 

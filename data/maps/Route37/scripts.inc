@@ -118,7 +118,7 @@ Route37_Text_PsychicGreg_After:
 
 Route37_Text_Sunny_Meet:
 	.string "DOMINGO: ¡Hola!\p"
-	.string "¡Soy DOMINGO, de la familia SEMANAL!\p"
+	.string "¡Soy DOMINGO, de los\nHERMANOS SEMANALES!\p"
 	.string "Si adivinas mi día favorito,\n"
 	.string "te daré una recompensa.$"
 

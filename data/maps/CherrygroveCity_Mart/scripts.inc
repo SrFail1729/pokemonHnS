@@ -50,11 +50,11 @@ Cherrygrove_Pokemart_Pokemart:
 	end
 
 Cherrygrove_Pokemart_Text_CooltrainerM:
-	.string "¡Se han quedado sin POKé BALLS!\p"
+	.string "¡Se han quedado sin Poké Balls!\p"
 	.string "¿Cuándo traerán más?$"
 
 Cherrygrove_Pokemart_Text_CooltrainerM_PokeBallsInStock:
-	.string "¡Hay POKé BALLS en stock!\n"
+	.string "¡Hay Poké Balls en stock!\n"
 	.string "¡Ahora podré atrapar POKéMON!$"
 
 Cherrygrove_Pokemart_Text_Youngster:

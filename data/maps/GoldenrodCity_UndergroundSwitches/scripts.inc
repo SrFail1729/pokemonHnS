@@ -489,7 +489,7 @@ GoldenrodUnderground_Text_SilverBefore:
     .string "¡Alto ahí!\p"
     .string "Te vi, así que te seguí.\p"
     .string "No quiero que te metas en medio\n"
-    .string "mientras acabo con el EQUIPO ROCKET.\p"
+    .string "mientras acabo con el TEAM ROCKET.\p"
     .string "…Un momento. Me venciste antes,\n"
     .string "¿verdad?\p"
     .string "Fue solo suerte.\p"
@@ -518,7 +518,7 @@ GoldenrodUnderground_Text_SilverAfter:
 
 GoldenrodUnderground_Text_SilverLoss:
     .string "Je. Este es mi poder real, flojo.\p"
-    .string "Acabaré con el EQUIPO ROCKET.\p"
+    .string "Acabaré con el TEAM ROCKET.\p"
     .string "Y aplastaré a ese LANCE\n"
     .string "bajo mis talones.$"
 
@@ -581,7 +581,7 @@ GoldenrodUnderground_Text_GruntM13Beaten:
 
 GoldenrodUnderground_Text_GruntM13After:
     .string "Debes de tener hielo en las venas\n"
-    .string "para desafiar al EQUIPO ROCKET.$"
+    .string "para desafiar al TEAM ROCKET.$"
 
 GoldenrodUnderground_Text_GruntF3Seen:
     .string "¿Estás perdido? No, no puede ser.\p"

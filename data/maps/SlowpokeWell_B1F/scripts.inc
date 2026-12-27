@@ -98,7 +98,7 @@ SlowpokeWell_B1F_Text_KurtIntro:
 
 SlowpokeWell_B1F_Text_KurtAfter:
 	.string "CÉSAR: ¡Bien hecho, {PLAYER}!\p"
-	.string "El EQUIPO ROCKET se ha ido.\p"
+	.string "El TEAM ROCKET se ha ido.\p"
 	.string "Mi espalda también está mejor.\n"
 	.string "Salgamos de aquí.$"
 
@@ -132,7 +132,7 @@ SlowpokeWell_B1F_Text_ProtonBeaten:
 	.string "¡pero espera a la próxima!$"
 
 SlowpokeWell_B1F_Text_ProtonAfter:
-	.string "Sí, el EQUIPO ROCKET se\n"
+	.string "Sí, el TEAM ROCKET se\n"
 	.string "disolvió hace tres años.\p"
 	.string "El jefe se escondió.\p"
 	.string "¡Pero seguimos con nuestras\n"
@@ -147,7 +147,7 @@ SlowpokeWell_B1F_Text_GruntM2Seen:
 	.string "¿Dejar de coger COLAS\n"
 	.string "SLOWPOKE?\p¡Estás loco!\n"
 	.string "Si te obedeciéramos, la fama\n"
-	.string "del EQUIPO ROCKET se\nlarruinaría!$"
+	.string "del TEAM ROCKET se\nlarruinaría!$"
 
 SlowpokeWell_B1F_Text_GruntM2Beaten:
 	.string "Ji…\n"

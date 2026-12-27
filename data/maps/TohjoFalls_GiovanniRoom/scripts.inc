@@ -191,7 +191,7 @@ TohjoFalls_Movement_GiovanniLeave:
 
 TohjoFalls_GiovanniRoom_Text_Radio:
 	.string "RADIO: ... ...\n"
-	.string "¡Ejem, somos el EQUIPO ROCKET!\l"
+	.string "¡Ejem, somos el TEAM ROCKET!\l"
 	.string "Tras tres años de preparación,\l"
 	.string "¡hemos resurgido de las cenizas!\l"
 	.string "¡GIOVANNI! ¿Nos oyes?\l"

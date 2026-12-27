@@ -143,7 +143,7 @@ VioletCity_PokeCenter_Text_GameboyKid:
 
 VioletCity_PokeCenter_Text_Gentleman:
 	.string "Fue hace unos tres años.\p"
-	.string "El EQUIPO ROCKET hacía\n"
+	.string "El TEAM ROCKET hacía\n"
 	.string "maldades con POKéMON.\p"
 	.string "Pero venció la justicia:\n"
 	.string "un niño acabó con ellos.$"

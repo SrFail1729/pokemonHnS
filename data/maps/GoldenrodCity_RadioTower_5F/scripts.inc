@@ -342,7 +342,7 @@ GoldenrodCity_RadioTower_5F_Text_ExecutiveF1Beaten:
 GoldenrodCity_RadioTower_5F_Text_ExecutiveF1After:
 	.string "¿Eres {PLAYER}, verdad?\p"
 	.string "Un mocoso como tú no apreciará\n"
-	.string "la grandeza del EQUIPO ROCKET.\p"
+	.string "la grandeza del TEAM ROCKET.\p"
 	.string "Es una pena. Admiro de verdad\n"
 	.string "tu poder.$"
 
@@ -366,7 +366,7 @@ GoldenrodCity_RadioTower_5F_Text_RocketBossAfter:
 	.string "Nuestros sueños se han desvanecido.\p"
 	.string "No estuve a la altura, al final.\p"
 	.string "Como GIOVANNI antes que yo, disolveré\n"
-	.string "el EQUIPO ROCKET hoy aquí.\p"
+	.string "el TEAM ROCKET hoy aquí.\p"
 	.string "Adiós.$"
 
 GoldenrodCity_RadioTower_5F_Text_DirectorThanks:

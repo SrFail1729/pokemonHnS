@@ -87,7 +87,7 @@ SafariZone_Text_TimesUp:
 	.string "Tu partida Safari ha terminado.$"
 
 SafariZone_Text_OutOfBalls:
-	.string "Te has quedado sin SAFARI BALLS.\n"
+	.string "Te has quedado sin Safari Balls.\n"
 	.string "Tu partida Safari ha terminado.$"
 
 SafariZone_Text_PlacePokeblockOnFeeder:
@@ -123,10 +123,10 @@ Route121_SafariZoneGate_SafariZoneEntrance_Text_ComeInAndEnjoy:
 
 Route121_SafariZoneGate_SafariZoneEntrance_Text_FirstTimeInfo:
 	.string "Al entrar en la Zona Safari,\n"
-	.string "empiezas con 30 SAFARI BALLS\l"
+	.string "empiezas con 30 Safari Balls\l"
 	.string "para capturar POKéMON.\p"
 	.string "La partida Safari termina cuando\n"
-	.string "te quedas sin SAFARI BALLS o\l"
+	.string "te quedas sin Safari Balls o\l"
 	.string "cuando das 500 pasos.\p"
 	.string "¡Entra y disfruta de la Zona Safari!$"
 
@@ -147,10 +147,10 @@ Route121_SafariZoneGate_SafariZoneEntrance_Text_ThatWillBe500Please:
 	.string "Serán ¥500, por favor.$"
 
 Route121_SafariZoneGate_SafariZoneEntrance_Text_HereAreYourSafariBalls:
-	.string "Aquí tienes tus SAFARI BALLS.$"
+	.string "Aquí tienes tus Safari Balls.$"
 
 Route121_SafariZoneGate_SafariZoneEntrance_Text_Received30SafariBalls:
-	.string "{PLAYER} recibió 30 SAFARI BALLS.$"
+	.string "{PLAYER} recibió 30 Safari Balls.$"
 
 Route121_SafariZoneGate_SafariZoneEntrance_Text_PleaseEnjoyYourself:
 	.string "Te avisaremos cuando tu partida\n"
@@ -181,7 +181,7 @@ SafariZone_South_Text_EnjoyTheRestOfYourAdventure:
 
 SafariZone_South_Text_ExitEarlyThankYouForPlaying:
 	.string "Vale.\p"
-	.string "Me quedaré tus SAFARI BALLS\n"
+	.string "Me quedaré tus Safari Balls\n"
 	.string "restantes.\p"
 	.string "Gracias por jugar.\n"
 	.string "Esperamos verte de nuevo.$"
@@ -243,7 +243,7 @@ SafariZone_RestHouse_Text_Youngster:
 	.string "un buen número de POKéMON.\p"
 	.string "Puedes mejorar tus opciones de\n"
 	.string "captura acercándote a ellos\l"
-	.string "antes de tirar una SAFARI BALL.$"
+	.string "antes de tirar una Safari Ball.$"
 
 SafariZone_RestHouse_Text_PsychicM:
 	.string "Si usas {POKEBLOCK}S, los POKéMON\n"
@@ -285,7 +285,7 @@ SafariZone_Southeast_Text_RichBoy:
 	.string "de algún lugar que no es Hoenn.$"
 
 SafariZone_Northeast_Text_Boy:
-	.string "Solo me quedan un par de\nSAFARI BALLS.\p"
+	.string "Solo me quedan un par de\nSafari Balls.\p"
 	.string "Me está costando decidir qué\n"
 	.string "debería capturar.$"
 

@@ -49,7 +49,7 @@ const u8 DecorDesc_SMALL_CHAIR[] = _(
 const u8 DecorDesc_POKEMON_CHAIR[] = _(
     "Una silla pequeña\n"
         "con forma de\n"
-        "POKé BALL.");
+        "Poké Ball.");
 
 const u8 DecorDesc_HEAVY_CHAIR[] = _(
     "Una silla pequeña\n"
@@ -307,7 +307,7 @@ const u8 DecorDesc_SPIKES_MAT[] = _(
 
 const u8 DecorDesc_BALL_POSTER[] = _(
     "Un póster pequeño\n"
-        "con POKé BALLS\n"
+        "con Poké Balls\n"
         "dibujadas.");
 
 const u8 DecorDesc_GREEN_POSTER[] = _(

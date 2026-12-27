@@ -25,8 +25,8 @@ Route30_BerryHouse_Text_MonEatBerries:
 	.string "BAYAS.\p"
 	.string "Incluso pueden comer las BAYAS\n"
 	.string "que llevan en combate.\p"
-	.string "KURT, de PUEBLO AZALEA, también\n"
-	.string "hace BALLS con BAYAS.\p"
+	.string "CÉSAR, de PUEBLO AZALEA, también\n"
+	.string "hace Poké Balls con BAYAS.\p"
 	.string "Toma. ¡Compartiré una contigo!$"
 
 Route30_BerryHouse_Text_CheckTrees:

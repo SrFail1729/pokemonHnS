@@ -144,7 +144,7 @@ VioletCity_TrainerSchool_Text_GameboyKid1:
 
 VioletCity_TrainerSchool_Text_GameboyKid2:
 	.string "Las BAYAS de JOHTO sirven\n"
-	.string "para curar y hacer BALLS.\p"
+	.string "para curar y hacer Poké Balls.\p"
 	.string "Las de KANTO sirven para\n"
 	.string "reducir estadísticas.\p"
 	.string "El DOJO de KANTO ayuda a\n"
@@ -164,13 +164,13 @@ VioletCity_TrainerSchool_Text_Blackboard:
 
 VioletCity_TrainerSchool_Text_Notebook:
 	.string "Es el cuaderno de este niño…\p"
-	.string "Atrapa POKéMON con\nPOKé BALLS.\p"
+	.string "Atrapa POKéMON con\nPoké Balls.\p"
 	.string "Puedes llevar hasta seis\n"
 	.string "en tu equipo.\p¿Seguir leyendo?$"
 
 VioletCity_TrainerSchool_Text_Notebook1:
 	.string "Antes de lanzar una\n"
-	.string "POKé BALL, debilita al objetivo.\p"
+	.string "Poké Ball, debilita al objetivo.\p"
 	.string "Un POKéMON envenenado o\n"
 	.string "quemado es más fácil de\n"
 	.string "atrapar.\p¿Seguir leyendo?$"

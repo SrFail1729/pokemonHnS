@@ -218,26 +218,26 @@ BlackthornYoungsterText:
 	.string "de Ciudad Endrino.$"
 
 BlackthornCity_MeetSantosText:
-	.string "SANTOS: …\p"
-	.string "Soy SANTOS, de la familia semanal.\p"
+	.string "SABINO: …\p"
+	.string "Soy SABINO, de los\nHermanos Semanales.\p"
 	.string "Adivina.$"
 
 BlackthornCity_SantosGivesGiftText:
 	.string "Quédate esto…$"
 
 BlackthornCity_SantosGaveGiftText:
-	.string "SANTOS: …\p"
+	.string "SABINO: …\p"
 	.string "ETIQUETA HECHIZO…\p"
 	.string "Los movimientos de tipo Fantasma\nse vuelven más fuertes…\p"
 	.string "Te asustará…$"
 
 BlackthornCity_SantosSaturdayText:
-	.string "SANTOS: …\p"
+	.string "SABINO: …\p"
 	.string "Nos vemos otro sábado…\p"
 	.string "No tendré más regalos…$"
 
 BlackthornCity_SantosNopeText:
-	.string "SANTOS: No.$"
+	.string "SABINO: No.$"
 
 BlackthornCooltrainerF2Text:
 	.string "¡Vaya! ¿Viniste por la Ruta Helada?\p"

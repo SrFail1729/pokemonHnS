@@ -322,12 +322,12 @@ GoldenrodCity_Text_Youngster1:
 
 GoldenrodCity_Text_CooltrainerF1:
 	.string "¿Ese hombre de negro va disfrazado\n"
-	.string "de miembro del EQUIPO ROCKET?\p"
+	.string "de miembro del TEAM ROCKET?\p"
 	.string "¡Qué tonto!$"
 
 GoldenrodCity_Text_CooltrainerF1_Cleared:
 	.string "¿Ese hombre de negro era de verdad\n"
-	.string "del EQUIPO ROCKET? ¡No me lo creo!$"
+	.string "del TEAM ROCKET? ¡No me lo creo!$"
 
 GoldenrodCity_Text_CooltrainerF2:
 	.string "La TORRE RADIO de CIUDAD TRIGAL\n"
@@ -383,7 +383,7 @@ GoldenrodCity_Text_Rocket5:
 
 GoldenrodCity_Text_Rocket6:
 	.string "¡Ven y prueba el terror del\n"
-	.string "EQUIPO ROCKET!$"
+	.string "TEAM ROCKET!$"
 
 GoldenrodCity_Text_StationSign:
 	.string "ESTACIÓN DE CIUDAD TRIGAL$"

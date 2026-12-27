@@ -379,7 +379,7 @@ static const u8 sText_PkmnCuriousAboutX[] = _("¡{B_OPPONENT_MON1_NAME} siente c
 static const u8 sText_PkmnEnthralledByX[] = _("¡{B_OPPONENT_MON1_NAME} está embelesado\ncon {B_BUFF1}!");
 static const u8 sText_PkmnIgnoredX[] = _("¡{B_OPPONENT_MON1_NAME} ignoró por\ncompleto {B_BUFF1}!");
 static const u8 sText_ThrewPokeblockAtPkmn[] = _("¡{B_PLAYER_NAME} lanzó un\n{POKEBLOCK} a {B_OPPONENT_MON1_NAME}!");
-static const u8 sText_OutOfSafariBalls[] = _("{PLAY_SE SE_DING_DONG}LOCUTOR: ¡Te has quedado\nsin SAFARI BALLS! ¡Fin del juego!\p");
+static const u8 sText_OutOfSafariBalls[] = _("{PLAY_SE SE_DING_DONG}LOCUTOR: ¡Te has quedado\nsin Safari Balls! ¡Fin del juego!\p");
 static const u8 sText_OpponentMon1Appeared[] = _("¡Apareció {B_OPPONENT_MON1_NAME}!\p");
 static const u8 sText_WildPkmnAppeared[] = _("¡Apareció un {B_OPPONENT_MON1_NAME} salvaje!\n¿Huir? {L_BUTTON}+{R_BUTTON}+{A_BUTTON}\p");
 static const u8 sText_WildPkmnAppeared_B[] = _("¡Apareció un {B_OPPONENT_MON1_NAME} salvaje!\n¿Huir? Pulsa {B_BUTTON}.\p");
@@ -468,7 +468,7 @@ static const u8 sText_WallyUsedItem[] = _("¡BLASCO usó\n{B_LAST_ITEM}!");
 static const u8 sText_Trainer1UsedItem[] = _("¡{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\nusó {B_LAST_ITEM}!");
 static const u8 sText_TrainerBlockedBall[] = _("¡El ENTRENADOR bloqueó\nla BALL!");
 static const u8 sText_DontBeAThief[] = _("¡No seas ladrón!");
-static const u8 sText_ItDodgedBall[] = _("¡Esquivó la BALL lanzada!\n¡Este POKéMON no puede capturarse!");
+static const u8 sText_ItDodgedBall[] = _("¡Esquivó la Poké Ball lanzada!\n¡Este POKéMON no puede capturarse!");
 static const u8 sText_YouMissedPkmn[] = _("¡No acertaste al POKéMON!");
 static const u8 sText_PkmnBrokeFree[] = _("¡Oh, no!\n¡El POKéMON se liberó!");
 static const u8 sText_ItAppearedCaught[] = _("¡Vaya!\n¡Parecía capturado!");
@@ -501,7 +501,7 @@ static const u8 sText_PkmnsItemRestoredHPALittle[] = _("¡{B_SCR_ACTIVE_NAME_WIT
 static const u8 sText_ItemAllowsOnlyYMove[] = _("¡{B_LAST_ITEM} solo permite\nusar {B_CURRENT_MOVE}!\p");
 static const u8 sText_PkmnHungOnWithX[] = _("¡{B_DEF_NAME_WITH_PREFIX} aguantó\ngracias a {B_LAST_ITEM}!");
 const u8 gText_EmptyString3[] = _("");
-static const u8 sText_YouThrowABallNowRight[] = _("¿Ahora lanzas una BALL, no?\nYo… ¡Haré lo que pueda!");
+static const u8 sText_YouThrowABallNowRight[] = _("¿Ahora lanzas una Poké Ball, no?\nYo… ¡Haré lo que pueda!");
 static const u8 sText_PkmnDroppedItem[] = _("¡{B_OPPONENT_MON1_NAME} dejó caer\nsu {B_LAST_ITEM}!{WAIT_SE}\p");
 static const u8 sText_BagIsFull[] = _("¡{B_OPPONENT_MON1_NAME} dejó caer\n{B_LAST_ITEM}!{WAIT_SE}\p¡Pero tu mochila está llena!\p");
 
@@ -1321,7 +1321,7 @@ static const u8 * const sStatNamesTable2[] =
     sText_SpDef, sText_Defense, sText_Speed
 };
 
-const u8 gText_SafariBalls[] = _("{HIGHLIGHT DARK_GRAY}SAFARI BALLS");
+const u8 gText_SafariBalls[] = _("{HIGHLIGHT DARK_GRAY}Safari Balls");
 const u8 gText_SafariBallLeft[] = _("{HIGHLIGHT DARK_GRAY}Quedan: $" "{HIGHLIGHT DARK_GRAY}");
 const u8 gText_Sleep[] = _("sueño");
 const u8 gText_Poison[] = _("envenenamiento");

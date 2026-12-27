@@ -154,7 +154,7 @@ GoldenrodCity_RadioTower_3F_Text_SuperNerd:
 GoldenrodCity_RadioTower_3F_Text_GymGuideRockets:
 	.string "Para los entrenadores, los POKéMON\n"
 	.string "son sus queridos compañeros.\p"
-	.string "Es terrible cómo el EQUIPO ROCKET\n"
+	.string "Es terrible cómo el TEAM ROCKET\n"
 	.string "intenta controlar a los POKéMON.$"
 
 GoldenrodCity_RadioTower_3F_Text_GymGuide:
@@ -164,7 +164,7 @@ GoldenrodCity_RadioTower_3F_Text_GymGuide:
 	.string "por no parar!$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFPleaseSave:
-	.string "El jefe del EQUIPO ROCKET se ha\n"
+	.string "El jefe del TEAM ROCKET se ha\n"
 	.string "encerrado dentro.\p"
 	.string "Pero el DIRECTOR puede abrirlo.\p"
 	.string "Está en la quinta planta.\p"
@@ -187,7 +187,7 @@ GoldenrodCity_RadioTower_3F_Text_CooltrainerFMarvelous:
 GoldenrodCity_RadioTower_3F_Text_GruntM7Seen:
 	.string "He recibido órdenes estrictas.\p"
 	.string "Debo aplastar a quien desafíe al\n"
-	.string "EQUIPO ROCKET!$"
+	.string "TEAM ROCKET!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM7Beaten:
 	.string "¡¿Qué?!$"

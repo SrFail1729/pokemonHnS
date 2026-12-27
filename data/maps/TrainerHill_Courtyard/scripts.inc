@@ -72,7 +72,7 @@ BattleTowerOutsideYoungsterText:
 	.string "todo tipo ahí dentro!$"
 
 BattleTowerOutsideBeautyText:
-	.string "En las CARPAS DE COMBATE solo\n"
+	.string "En las TIENDAS DE BATALLA solo\n"
 	.string "puedes usar tres POKéMON.\p"
 	.string "Es muy difícil decidir qué\n"
 	.string "tres llevar al combate…$"
@@ -86,18 +86,18 @@ BattleTowerOutsideSignText:
 	.string "{UP_ARROW} ENTRADA COLINA ENTRENADOR\p"
 	.string "“¡Subid a lo alto, ENTRENADORES\n"
 	.string "de sangre caliente!”\p"
-	.string "{RIGHT_ARROW} CARPAS DE COMBATE.$"
+	.string "{RIGHT_ARROW} TIENDAS DE BATALLA.$"
 
 BattleTower_Battle_Tent_Text_Factory:
-	.string "CARPA DE COMBATE: FÁBRICA\n"
+	.string "TIENDA DE BATALLA: FÁBRICA\n"
 	.string "“¡El POKéMON definitivo!”$"
 
 BattleTower_Battle_Tent_Text_Palace:
-	.string "CARPA DE COMBATE: PALACIO\n"
+	.string "TIENDA DE BATALLA: PALACIO\n"
 	.string "“¡Deleita tus ojos con combates!”$"
 
 BattleTower_Battle_Tent_Text_Arena:
-	.string "CARPA DE COMBATE: ARENA\n"
+	.string "TIENDA DE BATALLA: ARENA\n"
 	.string "“¡Que vengan los mejores equipos!”$"
 
 BattleTowerOutsideText_Closed:

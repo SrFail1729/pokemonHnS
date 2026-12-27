@@ -312,7 +312,7 @@ ElmPhoneRadioTowerRocketTakeoverText:
 	.string "ROCKET.\p"
 	.string "{PLAYER}, ¿sabes algo\n"
 	.string "de eso?\p"
-	.string "Quizá el EQUIPO ROCKET ha vuelto.\n"
+	.string "Quizá el TEAM ROCKET ha vuelto.\n"
 	.string "No, no puede ser verdad.\p"
 	.string "Perdona por molestarte.\n"
 	.string "¡Cuídate!$"

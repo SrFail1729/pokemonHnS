@@ -254,14 +254,14 @@ const u8 gText_OakTalk_Unown[] = _("MARY: ¿Has visitado las RUINAS\n" "ALFA? ¡
 
 const u8 gText_OakTalk_Snubbull[] = _("MARY: ¡Los vecinos de CIUDAD\n" "TRIGAL buscan por todas partes!\l" "OAK: ¡Un SNUBBULL se ha rebelado\l" "y está en fuga!\l" "Suele ser tímido y quisquilloso;\l" "visto cerca de la estación.\l" "MARY: Quizá busca el amor...\l" "¿o solo busca aventura?\l" "OAK: En cualquier caso, mantén\l" "los ojos abiertos... ¡y la correa!\l" "MARY: ¡SNUBBULL, vuelve a casa!\l" "¡Te echamos de menos!{PAUSE_UNTIL_PRESS}");
 
-const u8 gText_OakTalk_Slowpoke[] = _("MARY: ¡Grandes noticias desde\n" "PUEBLO AZALEA esta semana!\l" "OAK: ¡Los SLOWPOKE han vuelto a\l" "su pozo tras una crisis!\l" "El EQUIPO ROCKET les cortaba\l" "las colas. ¡Horrible!\l" "MARY: ¡Pero un valiente entrenador\l" "acabó con ellos!\l" "OAK: ¡Los SLOWPOKE ya están a\l" "salvo y duermen felices otra vez!\l" "MARY: ¡Se hizo justicia y volvió\l" "la hora de la siesta!{PAUSE_UNTIL_PRESS}");
+const u8 gText_OakTalk_Slowpoke[] = _("MARY: ¡Grandes noticias desde\n" "PUEBLO AZALEA esta semana!\l" "OAK: ¡Los SLOWPOKE han vuelto a\l" "su pozo tras una crisis!\l" "El TEAM ROCKET les cortaba\l" "las colas. ¡Horrible!\l" "MARY: ¡Pero un valiente entrenador\l" "acabó con ellos!\l" "OAK: ¡Los SLOWPOKE ya están a\l" "salvo y duermen felices otra vez!\l" "MARY: ¡Se hizo justicia y volvió\l" "la hora de la siesta!{PAUSE_UNTIL_PRESS}");
 
 const u8 gText_OakTalk_LavenderTower[] = _("MARY: ¡La torre de PUEBLO\n" "LAVANDA ha cambiado de tono!\l" "OAK: ¡La antigua torre fantasma\l" "ahora es una EMISORA DE RADIO!\l" "Algunos vecinos dicen que aún\l" "da... escalofríos.\l" "MARY: ¡Juro que vi un GASTLY\l" "cerca de la cabina del micrófono!\l" "OAK: Quizá sea estática... o\l" "¡espectros!\l" "MARY: En cualquier caso, ¡buena\l" "música! Probablemente. ¡Ay!{PAUSE_UNTIL_PRESS}");
 
 const u8 gText_OakTalk_TentacruelWhirl[] = _("MARY: ¡Noticias raras desde las\n" "ISLAS REMOLINO hoy!\l" "OAK: ¡Se ha visto a TENTACRUEL\l" "rodeando entradas de cuevas!\l" "¡Son enormes y casi actúan\l" "como dueños del territorio!\l" "MARY: Dicen que bloquean el paso\l" "sin llegar a atacar...\l" "OAK: Como si guardaran algo\l" "bajo las olas, en lo profundo.\l" "MARY: ¿Qué esconden?\l" "¿O qué protegen?{PAUSE_UNTIL_PRESS}");
 
 
-const u8 gText_RocketRadio[] = _("... ... Ejem, ¡somos el\nEQUIPO ROCKET!\lTras tres años de preparación,\l¡hemos resurgido de las cenizas!\l¡GIOVANNI! ¿Nos oyes?\l¡Lo conseguimos!\l¿Dónde está nuestro jefe?\l¿Nos estará escuchando?{PAUSE_UNTIL_PRESS}");
+const u8 gText_RocketRadio[] = _("... ... Ejem, ¡somos el\nTEAM ROCKET!\lTras tres años de preparación,\l¡hemos resurgido de las cenizas!\l¡GIOVANNI! ¿Nos oyes?\l¡Lo conseguimos!\l¿Dónde está nuestro jefe?\l¿Nos estará escuchando?{PAUSE_UNTIL_PRESS}");
 const u8 gText_RadioNoSignal[] = _("Aquí no hay señal; prueba\nen otro sitio.{PAUSE_UNTIL_PRESS}");
 const u8 gText_UnownMessage[] = _("??????????????????????????????????\l??????????????????????????????????\l??????????????????????????????????\l??????????????????????????????????{PAUSE_UNTIL_PRESS}");
 const u8 gText_RadioKantoPokeFlute[] = _("RADIO POKé FLAUTA.{PAUSE_UNTIL_PRESS}");
@@ -1640,7 +1640,7 @@ const u8 gText_MenuOption[] = _("OPCIONES");
 const u8 gText_MenuExit[] = _("SALIR");
 const u8 gText_MenuRetire[] = _("RETIRARSE");
 const u8 gText_MenuRest[] = _("DESCANSAR");
-const u8 gText_SafariBallStock[] = _("SAFARI BALLS\nQuedan: {STR_VAR_1}");
+const u8 gText_SafariBallStock[] = _("Safari Balls\nQuedan: {STR_VAR_1}");
 const u8 gText_BattlePyramidFloor[] = _("Pirámide Batalla\n{STR_VAR_1}");
 const u8 gText_Floor0[] = _("Planta 0");
 const u8 gText_Floor1[] = _("Planta 1");

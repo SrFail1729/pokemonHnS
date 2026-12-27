@@ -216,16 +216,16 @@ Route35NationalParkGate_Text_OfficerGiveParkBalls:
 	.string "La EXP. que gane tu POKéMON en\n"
 	.string "el concurso se revertirá al\l"
 	.string "salir.\p"
-	.string "Aquí tienes las SAFARI BALLS\n"
+	.string "Aquí tienes las Competi Balls\n"
 	.string "para el Concurso.$"
 
 Route35NationalParkGate_Text_ReceivedParkBalls:
-	.string "¡{PLAYER} recibió SAFARI BALLS!$"
+	.string "¡{PLAYER} recibió Competi Balls!$"
 
 Route35NationalParkGate_Text_OfficerExplainRules:
 	.string "Quien consiga el POKéMON bicho\n"
 	.string "más fuerte será el ganador.\p"
-	.string "Si te quedas sin SAFARI BALLS,\n"
+	.string "Si te quedas sin Competi Balls,\n"
 	.string "se acabó.\p"
 	.string "Puedes capturar hasta 5 POKéMON.\n"
 	.string "Solo se conservará el último,\l"

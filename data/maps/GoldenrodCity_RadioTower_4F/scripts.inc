@@ -96,7 +96,7 @@ GoldenrodCity_RadioTower_4F4_Text_Proton_Seen:
 	.string "¡Ten cuidado!\p"
 	.string "Pero como parece que lo deseas, te\n"
 	.string "enseñaré toda la ira de un\l"
-	.string "COMANDANTE del EQUIPO ROCKET!$"
+	.string "COMANDANTE del TEAM ROCKET!$"
 
 GoldenrodCity_RadioTower_4F4_Text_Proton_Beaten:
 	.string "Uf...$"
@@ -104,7 +104,7 @@ GoldenrodCity_RadioTower_4F4_Text_Proton_Beaten:
 GoldenrodCity_RadioTower_4F4_Text_Proton_After:
 	.string "PROTON: Puede que hayas ganado esta\n"
 	.string "vez... Pero solo has hecho que\p"
-	.string "la ira del EQUIPO ROCKET crezca.$"
+	.string "la ira del TEAM ROCKET crezca.$"
 
 GoldenrodCity_RadioTower_4F4_Text_Fisher:
 	.string "Escuché la radio cuando estaba\n"
@@ -144,7 +144,7 @@ GoldenrodCity_RadioTower_4F4_Text_GruntM10After:
 
 GoldenrodCity_RadioTower_4F4_Text_ExecutiveM2Seen:
 	.string "¡Alto! ¡Me conocen como la fortaleza\n"
-	.string "del EQUIPO ROCKET!\p"
+	.string "del TEAM ROCKET!\p"
 	.string "¡No darás un paso más!$"
 
 GoldenrodCity_RadioTower_4F4_Text_ExecutiveM2Beaten:
@@ -179,7 +179,7 @@ GoldenrodCity_RadioTower_4F4_Text_ScientistRichBeaten:
 
 GoldenrodCity_RadioTower_4F4_Text_ScientistRichAfter:
 	.string "¿De verdad crees que puedes detener\n"
-	.string "al EQUIPO ROCKET?$"
+	.string "al TEAM ROCKET?$"
 
 GoldenrodCity_RadioTower_4F4_Text_ProductionSign:
 	.string "PLANTA 4 PRODUCCIÓN$"

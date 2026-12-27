@@ -48,9 +48,9 @@ AzaleaPokecenter_Text_FishingGuru:
 	.string "30 POKéMON por CAJA.$"
 
 AzaleaPokecenter_Text_PokefanF:
-	.string "¿Conoces las BAYAS?\p"
-	.string "Ábrelas, vacíalas y ponles\n"
+	.string "¿Conoces los BONGURIS?\p"
+	.string "Ábrelos, vacíalos y ponles\n"
 	.string "un dispositivo especial.\p"
 	.string "Luego puedes atrapar\nPOKéMON con ellas.\p"
-	.string "Antes de las POKé BALLS,\n"
-	.string "todos usaban BAYAS.$"
+	.string "Antes de las Poké Balls,\n"
+	.string "todos usaban BONGURIS.$"

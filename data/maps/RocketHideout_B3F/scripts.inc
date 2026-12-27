@@ -287,7 +287,7 @@ RocketHideout_B3F_Text_B3FLockedDoorOpenSesame:
 RocketHideout_B3F_Text_Rival:
     .string "…\p"
     .string "¿No te dije que iba a\n"
-    .string "destruir al EQUIPO ROCKET?\p"
+    .string "destruir al TEAM ROCKET?\p"
     .string "…Dime, ¿quién era el tipo de la\n"
     .string "capa que usaba Pokémon dragón?\p"
     .string "Mis Pokémon no fueron rival.\p"
@@ -584,7 +584,7 @@ RocketHideout_B3F_Text_PetrelDisbelief:
 
 RocketHideout_B3F_Text_PetrelReveal:
     .string "PETREL: ¡Soy un ejecutivo del\n"
-    .string "Equipo Rocket!\p"
+    .string "Team Rocket!\p"
     .string "Debes de intentar colarte en\n"
     .string "la sala del transmisor de radio.\p"
     .string "Bueno, eso no va a pasar.\n"
@@ -603,7 +603,7 @@ RocketHideout_B3F_Text_PetrelBeaten:
     .string "GIOVANNI, perdóname…$"
 
 RocketHideout_B3F_Text_PetrelAfterBattle:
-    .string "PETREL: Desde que el Equipo Rocket\n"
+    .string "PETREL: Desde que el Team Rocket\n"
     .string "se disolvió hace tres años, nuestro\l"
     .string "GIOVANNI está desaparecido.\p"
     .string "Pero estamos seguros de que espera\n"
@@ -672,7 +672,7 @@ RocketHideout_B3F_Text_GruntM28After:
 
 RocketHideout_B3F_Text_ScientistRossSeen:
     .string "Trabajé para SILPH, pero ahora\n"
-    .string "investigo para el EQUIPO ROCKET.\p"
+    .string "investigo para el TEAM ROCKET.\p"
     .string "Un niño entrometido como tú debe\n"
     .string "ser castigado.$"
 

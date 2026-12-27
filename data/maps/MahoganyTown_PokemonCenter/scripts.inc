@@ -21,7 +21,7 @@ MahoganyTown_PokemonCenter_EventScript_Girl::
 	end
 
 MahoganyTown_PokemonCenter_Text_PokefanM:
-    .string "¿Qué? ¿El EQUIPO ROCKET ha\n"
+    .string "¿Qué? ¿El TEAM ROCKET ha\n"
     .string "vuelto?\p"
     .string "Vi a unos hombres de negro en el\n"
     .string "LAGO DE LA FURIA…$"

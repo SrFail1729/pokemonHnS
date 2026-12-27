@@ -264,7 +264,7 @@ RocketHideout_B2F_Text_ArianaHoldIt:
 RocketHideout_B2F_Text_ArianaChallenge:
     .string "ATENEA: No dejaremos que un mocoso\n"
     .string "como tú haga lo que quiera siempre.\p"
-    .string "Dañará el orgullo del Equipo Rocket\n"
+    .string "Dañará el orgullo del Team Rocket\n"
     .string "una y otra vez. Lo irá reduciendo,\l"
     .string "ya ves.\p"
     .string "...Así que es hora de acabar contigo.\n"
@@ -279,7 +279,7 @@ RocketHideout_B2F_Text_LanceInterrupt:
     .string "LANCE: ¡Alto!\n"
     .string "¿Un combate de dos contra uno?\p"
     .string "¡Eso es muy injusto!\n"
-    .string "Típico del Equipo Rocket, tan\l"
+    .string "Típico del Team Rocket, tan\l"
     .string "ruin.\p"
     .string "¡Dejadme unirme al combate!$"
 
@@ -288,7 +288,7 @@ RocketHideout_B2F_Text_ArianaOutraged:
     .string "¿Dónde está tu dignidad?\p"
     .string "Como jefa provisional por GIOVANNI,\n"
     .string "¡te enseñaré lo malo que es meterte\l"
-    .string "con el Equipo Rocket!$"
+    .string "con el Team Rocket!$"
 
 RocketHideout_B2F_Text_LanceChooseMons:
     .string "LANCE: ¡Rápido, {PLAYER}, elige\n"
@@ -609,7 +609,7 @@ RocketHideout_B2F_Text_GruntLoss:
 RocketHideout_B2F_Text_ArianaLoss:
     .string "Tsk, eres muy fuerte.\n"
     .string "Es una pena.\p"
-    .string "Si te unieras al Equipo Rocket,\n"
+    .string "Si te unieras al Team Rocket,\n"
     .string "podrías llegar a ejecutivo.$"
 
 RocketHideout_Text_ArianaRetreat:
@@ -620,7 +620,7 @@ RocketHideout_Text_ArianaRetreat:
     .string "esta guarida.\p"
     .string "Tenemos planes mucho mayores.\n"
     .string "Pronto apreciarás el verdadero poder\l"
-    .string "del Equipo Rocket.\p"
+    .string "del Team Rocket.\p"
     .string "Disfruta mientras puedas...\n"
     .string "Ji, ji, ji...$"
 

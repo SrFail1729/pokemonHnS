@@ -138,7 +138,7 @@ EcruteakCity_Text_Silver3:
 	.string "Tú has venido por la misma\n"
 	.string "razón, ¿verdad?\p"
 	.string "¡No te creas mucho por haber\n"
-	.string "vencido al EQUIPO ROCKET!\p"
+	.string "vencido al TEAM ROCKET!\p"
 	.string "Estas CHICAS KIMONO son\n"
 	.string "increíblemente fuertes.\p"
 	.string "A ver si puedes vencerlas tú.\p"

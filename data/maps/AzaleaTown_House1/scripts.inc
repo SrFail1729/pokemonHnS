@@ -93,7 +93,7 @@ CharcoalKiln_Text_Boss3:
 	.string "¿Dónde estará ese vago?$"
 
 CharcoalKiln_Text_Boss4:
-	.string "¿Ahuyentaste al EQUIPO ROCKET\n"
+	.string "¿Ahuyentaste al TEAM ROCKET\n"
 	.string "y fuiste solo al ENCINAR?\p"
 	.string "¡Eso es tener agallas!\n"
 	.string "Me gusta. Ven a entrenar\ncon nosotros.$"

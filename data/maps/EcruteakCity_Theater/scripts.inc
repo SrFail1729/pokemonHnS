@@ -411,7 +411,7 @@ EcruteakCity_Theater_Movement_SurfGuy2:
 
 EcruteakCity_Theater_Text_SurfGuyRocket:
 	.string "¿Qué le pasa a ese recluta del\n"
-	.string "Equipo Rocket, molestando\l"
+	.string "Team Rocket, molestando\l"
 	.string "a esa CHICA KIMONO?\p"
 	.string "Eres entrenador, ¿verdad?\n"
 	.string "¡Por favor, ayúdala!$"
@@ -1001,8 +1001,8 @@ EcruteakCity_Theater_Text_NaokoSeen:
 	.string "en el ENCINAR.\p"
 	.string "Soy NAOKO; no se me da bien\n"
 	.string "orientarme.\p"
-	.string "Te vi vencer al Equipo Rocket\n"
-	.string "cuando KURT estaba en apuros en\l"
+	.string "Te vi vencer al Team Rocket\n"
+	.string "cuando CÉSAR estaba en apuros en\l"
 	.string "el POZO SLOWPOKE.\p"
 	.string "¡Déjame retarte a ti y a tus\n"
 	.string "POKéMON!$"

@@ -198,7 +198,7 @@ const u8 gKrabbyPokedexText[] = _("Los KRABBY viven en agujeros excavados\nen la
 
 const u8 gKinglerPokedexText[] = _("Agita su enorme garra en el aire\npara comunicarse con otros. Pero\ncomo la garra es tan pesada, este\nPOKéMON se cansa rápidamente.");
 
-const u8 gVoltorbPokedexText[] = _("Tiene un parecido asombroso e inexplicable\ncon una POKé BALL. Como explota al\nmenor golpe, incluso los ENTRENADORES\nveteranos lo tratan con cautela.");
+const u8 gVoltorbPokedexText[] = _("Tiene un parecido asombroso e inexplicable\ncon una Poké Ball. Como explota al\nmenor golpe, incluso los ENTRENADORES\nveteranos lo tratan con cautela.");
 
 const u8 gElectrodePokedexText[] = _("Aparecen en gran número en centrales\neléctricas. Como se alimentan de\nelectricidad, causan apagones enormes\ny caóticos en las ciudades cercanas.");
 

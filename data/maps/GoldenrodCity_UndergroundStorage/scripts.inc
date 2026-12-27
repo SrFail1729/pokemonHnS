@@ -56,7 +56,7 @@ RadioTowerBasement_Text_GruntM24Beaten:
     .string "Se deshicieron de mí…$"
 
 RadioTowerBasement_Text_GruntM24After:
-    .string "El EQUIPO ROCKET seguirá adelante,\n"
+    .string "El TEAM ROCKET seguirá adelante,\n"
     .string "esperando el regreso de GIOVANNI.\p"
     .string "Haremos lo que haga falta.$"
 
@@ -78,7 +78,7 @@ RadioTowerBasement_Text_GruntM15Seen:
 
 RadioTowerBasement_Text_GruntM15Beaten:
     .string "¡Ji, ji, ji! ¡Eres buenísimo!\p"
-    .string "Esto del EQUIPO ROCKET es solo\n"
+    .string "Esto del TEAM ROCKET es solo\n"
     .string "un trabajo, pero hiere a otros.\p"
     .string "Se acabó, me marcho.\p"
     .string "Muchas gracias. ¡Lo siento, GIOVANNI!$"
@@ -93,7 +93,7 @@ RadioTowerBasement_Text_DirectorIntro:
     .string "¡Gracias!\p"
     .string "¡La TORRE RADIO!\p"
     .string "¿Qué está pasando allí?\p"
-    .string "¿La ha tomado el EQUIPO ROCKET?\p"
+    .string "¿La ha tomado el TEAM ROCKET?\p"
     .string "Toma. Quédate esta LLAVE MAGNÉTICA.$"
 
 RadioTowerBasement_Text_DirectorCardKey:

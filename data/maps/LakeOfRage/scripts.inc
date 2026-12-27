@@ -412,7 +412,7 @@ LakeOfRage_EventScript_WesleyCompleted::
 
 LakeOfRage_Text_MeetWesley:
     .string "MIGUEL: Bueno, ¿cómo estás?\p"
-    .string "¡Soy de la familia Semanal!\n"
+    .string "¡Soy de los Hermanos Semanales!\n"
 	.string "¿Adivinas mi día favorito?$"
 
 LakeOfRage_Text_WesleyGivesGift:

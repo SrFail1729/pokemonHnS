@@ -99,7 +99,7 @@ Route43_Text_FisherMarvinBeaten:
     .string "Perdí, pero me siento mejor.$"
 
 Route43_Text_FisherMarvinAfter:
-    .string "La CEBO BALL de KURT es la mejor\n"
+    .string "La CEBO BALL de CÉSAR es la mejor\n"
     .string "para atrapar Pokémon pescados.\p"
     .string "Es mucho más eficaz que una\n"
     .string "ULTRA BALL.$"
