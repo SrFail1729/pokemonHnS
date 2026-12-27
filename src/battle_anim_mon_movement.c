@@ -1046,3 +1046,221 @@ static void AnimTask_ShakeTargetBasedOnMovePowerOrDmg_Step(u8 taskId)
         }
     }
 }
+
+// Primitiva de contacto (graficas v1, paso 3): el cuerpo viaja hasta el
+// objetivo, como manda la descripcion oficial de los movimientos de
+// contacto (Placaje embiste, Aranazo acerca y zarpa, Mordisco acerca y
+// muerde, patada salta en arco). Gramatica Gen 4/5 adaptada a GBA:
+// anticipacion agachandose hacia atras, embestida con easing hasta el
+// borde del objetivo (no encima), escala de perspectiva segun el lado,
+// hitstop con squash de ambos, rebote y vuelta con easing. La sombra
+// de contacto sigue sola: el fondo rico la ancla a la linea de suelo
+// segun la x del sprite. No usar en proyectiles/rayos/ondas: esos se
+// quedan en su sitio y viaja el efecto.
+// arg 0: variante (0 embestida, 1 zarpazo alto, 2 mordisco frontal,
+//        3 doble patada en arco con dos contactos)
+// Linea de tiempo (frames desde el primer Step): anticipacion 0-7,
+// embestida 8-19, contacto/hitstop 20-22, rebote 23-28, vuelta 29-42.
+// La variante 3 repite contacto en 35-37 y vuelve en 44-57. Los
+// scripts ponen el impacto (hitsplat, shake, flash, sonido) con
+// delay 21 (y 36 en el segundo golpe) tras createvisualtask.
+#define CONTACT_VARIANT data[0]
+#define CONTACT_T data[1]
+#define CONTACT_ATK data[2]
+#define CONTACT_TGT data[3]
+#define CONTACT_DX data[4]
+#define CONTACT_DY data[5]
+#define CONTACT_ANTX data[6]
+#define CONTACT_ANTY data[7]
+#define CONTACT_PERSP data[8]
+#define CONTACT_HAS_TGT data[9]
+#define CONTACT_STARTX data[10]
+#define CONTACT_STARTY data[11]
+#define CONTACT_RECX data[12]
+#define CONTACT_RECY data[13]
+
+static s32 ContactEaseIn(s32 p) { return (p * p) / 256; }
+static s32 ContactEaseOut(s32 p)
+{
+    s32 q = 256 - p;
+    return 256 - (q * q * q) / 65536;
+}
+static s32 ContactLerp(s32 from, s32 to, s32 p)
+{
+    return from + ((to - from) * p) / 256;
+}
+
+static void AnimTask_ContactLunge_Step(u8 taskId)
+{
+    struct Task *task = &gTasks[taskId];
+    struct Sprite *atk = &gSprites[task->CONTACT_ATK];
+    s32 t = task->CONTACT_T;
+    s32 x2, y2, scaleX, scaleY, persp;
+    s32 total = (task->CONTACT_VARIANT == 3) ? 58 : 43;
+
+    if (t < 8)
+    {
+        s32 p = ContactEaseOut((t + 1) * 256 / 8);
+        x2 = ContactLerp(task->CONTACT_STARTX, task->CONTACT_ANTX, p);
+        y2 = ContactLerp(task->CONTACT_STARTY, task->CONTACT_ANTY, p);
+        persp = 256;
+        scaleX = 256 + (20 * p) / 256;
+        scaleY = 256 - (20 * p) / 256;
+    }
+    else if (t < 20 || (task->CONTACT_VARIANT == 3 && t >= 29 && t < 35))
+    {
+        s32 from = (t < 20) ? 8 : 29;
+        s32 dur = (t < 20) ? 12 : 6;
+        s32 p = ContactEaseIn((t - from + 1) * 256 / dur);
+        s32 fromX = (t < 20) ? task->CONTACT_ANTX : task->CONTACT_RECX;
+        s32 fromY = (t < 20) ? task->CONTACT_ANTY : task->CONTACT_RECY;
+        x2 = ContactLerp(fromX, task->CONTACT_DX, p);
+        y2 = ContactLerp(fromY, task->CONTACT_DY, p);
+        if (task->CONTACT_VARIANT == 3)
+            y2 -= Sin((t - from + 1) * 128 / dur, 16);
+        persp = ContactLerp(256, task->CONTACT_PERSP, p);
+        // Estiramiento en la direccion del viaje a mitad de embestida.
+        scaleX = 256 + Sin((t - from + 1) * 128 / dur, 14);
+        scaleY = 256 - Sin((t - from + 1) * 128 / dur, 10);
+    }
+    else if (t < 23 || (task->CONTACT_VARIANT == 3 && t >= 35 && t < 38))
+    {
+        // Hitstop: todo quieto en el contacto, squash de impacto.
+        x2 = task->CONTACT_DX;
+        y2 = task->CONTACT_DY;
+        persp = task->CONTACT_PERSP;
+        scaleX = 236;
+        scaleY = 276;
+        if (task->CONTACT_HAS_TGT)
+            SetSpriteRotScale(task->CONTACT_TGT, 0x10000 / 282, 0x10000 / 230, 0);
+    }
+    else if (t < 29 || (task->CONTACT_VARIANT == 3 && t >= 38 && t < 44))
+    {
+        s32 from = (t < 29) ? 23 : 38;
+        s32 p = ContactEaseOut((t - from + 1) * 256 / 6);
+        x2 = ContactLerp(task->CONTACT_DX, task->CONTACT_RECX, p);
+        y2 = ContactLerp(task->CONTACT_DY, task->CONTACT_RECY, p);
+        persp = task->CONTACT_PERSP;
+        scaleX = ContactLerp(236, 256, p);
+        scaleY = ContactLerp(276, 256, p);
+        if (task->CONTACT_HAS_TGT)
+            SetSpriteRotScale(task->CONTACT_TGT,
+                              0x10000 / ContactLerp(282, 256, p),
+                              0x10000 / ContactLerp(230, 256, p), 0);
+    }
+    else
+    {
+        s32 from = (task->CONTACT_VARIANT == 3) ? 44 : 29;
+        s32 p = ContactEaseOut((t - from + 1) * 256 / 14);
+        x2 = ContactLerp(task->CONTACT_RECX, task->CONTACT_STARTX, p);
+        y2 = ContactLerp(task->CONTACT_RECY, task->CONTACT_STARTY, p);
+        if (task->CONTACT_VARIANT == 3)
+            y2 -= Sin((t - from + 1) * 128 / 14, 8);
+        persp = ContactLerp(task->CONTACT_PERSP, 256, p);
+        scaleX = 256;
+        scaleY = 256;
+    }
+
+    atk->x2 = x2;
+    atk->y2 = y2;
+    SetSpriteRotScale(task->CONTACT_ATK,
+                      0x10000 / (scaleX * persp / 256),
+                      0x10000 / (scaleY * persp / 256), 0);
+
+    task->CONTACT_T++;
+    if (task->CONTACT_T >= total)
+    {
+        atk->x2 = task->CONTACT_STARTX;
+        atk->y2 = task->CONTACT_STARTY;
+        ResetSpriteRotScale(task->CONTACT_ATK);
+        if (task->CONTACT_HAS_TGT)
+            ResetSpriteRotScale(task->CONTACT_TGT);
+        DestroyAnimVisualTask(taskId);
+    }
+}
+
+void AnimTask_ContactLunge(u8 taskId)
+{
+    struct Task *task = &gTasks[taskId];
+    u8 atkId = GetAnimBattlerSpriteId(ANIM_ATTACKER);
+    u8 tgtId = GetAnimBattlerSpriteId(ANIM_TARGET);
+    s32 dx, dy, dist, dirSign;
+
+    if (atkId == SPRITE_NONE)
+    {
+        DestroyAnimVisualTask(taskId);
+        return;
+    }
+    task->CONTACT_VARIANT = gBattleAnimArgs[0];
+    task->CONTACT_T = 0;
+    task->CONTACT_ATK = atkId;
+    task->CONTACT_TGT = tgtId;
+    task->CONTACT_STARTX = gSprites[atkId].x2;
+    task->CONTACT_STARTY = gSprites[atkId].y2;
+    dirSign = (GetBattlerSide(gBattleAnimAttacker) == B_SIDE_PLAYER) ? 1 : -1;
+
+    // En concursos o sin objetivo visible no hay plataforma rival a la
+    // que viajar: embestida corta hacia delante y vuelta.
+    task->CONTACT_HAS_TGT = !IsContest() && tgtId != SPRITE_NONE && tgtId != atkId
+        && IsBattlerSpritePresent(gBattleAnimTarget);
+    if (task->CONTACT_HAS_TGT)
+    {
+        dx = (gSprites[tgtId].x + gSprites[tgtId].x2) - (gSprites[atkId].x + gSprites[atkId].x2);
+        dy = (gSprites[tgtId].y + gSprites[tgtId].y2) - (gSprites[atkId].y + gSprites[atkId].y2);
+        dist = Sqrt(dx * dx + dy * dy);
+        if (dist < 48)
+        {
+            // Ya pegados (dobles cercanos): golpe corto sin viaje largo.
+            task->CONTACT_DX = task->CONTACT_STARTX + dx / 3;
+            task->CONTACT_DY = task->CONTACT_STARTY + dy / 3;
+            task->CONTACT_PERSP = 256;
+        }
+        else
+        {
+            // Parar a 40 px del centro rival: contacto visual sin taparlo.
+            task->CONTACT_DX = task->CONTACT_STARTX + dx - (dx * 40) / dist;
+            task->CONTACT_DY = task->CONTACT_STARTY + dy - (dy * 40) / dist;
+            if (GetBattlerSide(gBattleAnimAttacker) == B_SIDE_PLAYER
+                && GetBattlerSide(gBattleAnimTarget) != B_SIDE_PLAYER)
+                task->CONTACT_PERSP = 215; // se aleja: mas pequeno
+            else if (GetBattlerSide(gBattleAnimAttacker) != B_SIDE_PLAYER
+                     && GetBattlerSide(gBattleAnimTarget) == B_SIDE_PLAYER)
+                task->CONTACT_PERSP = 292; // se acerca: mas grande
+            else
+                task->CONTACT_PERSP = 256;
+        }
+        PrepareBattlerSpriteForRotScale(tgtId, ST_OAM_OBJ_NORMAL);
+    }
+    else
+    {
+        task->CONTACT_DX = task->CONTACT_STARTX + dirSign * 36;
+        task->CONTACT_DY = task->CONTACT_STARTY - 6;
+        task->CONTACT_PERSP = 256;
+    }
+    // Angulo de llegada segun la descripcion: zarpazo alto, patada baja.
+    if (task->CONTACT_VARIANT == 1)
+        task->CONTACT_DY -= 6;
+    else if (task->CONTACT_VARIANT == 3)
+        task->CONTACT_DY += 4;
+    else if (task->CONTACT_VARIANT == 0)
+        task->CONTACT_DY += 2;
+
+    task->CONTACT_ANTX = task->CONTACT_STARTX - dirSign * 6;
+    task->CONTACT_ANTY = task->CONTACT_STARTY + 2;
+    // Rebote: 12 px de vuelta desde el contacto hacia su plataforma.
+    dx = task->CONTACT_DX - task->CONTACT_STARTX;
+    dy = task->CONTACT_DY - task->CONTACT_STARTY;
+    dist = Sqrt(dx * dx + dy * dy);
+    if (dist > 12)
+    {
+        task->CONTACT_RECX = task->CONTACT_DX - (dx * 12) / dist;
+        task->CONTACT_RECY = task->CONTACT_DY - (dy * 12) / dist;
+    }
+    else
+    {
+        task->CONTACT_RECX = task->CONTACT_STARTX;
+        task->CONTACT_RECY = task->CONTACT_STARTY;
+    }
+    PrepareBattlerSpriteForRotScale(atkId, ST_OAM_OBJ_NORMAL);
+    task->func = AnimTask_ContactLunge_Step;
+}
