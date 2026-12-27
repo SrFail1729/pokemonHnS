@@ -257,10 +257,10 @@ Route104_Text_GinaPostBattle:
 	.string "We have to train lots more!$"
 
 Route104_Text_GinaNotEnoughMons:
-	.string "Oh? Only one POKéMON?\n"
-	.string "Then, we don't battle with you.\p"
-	.string "If there's only one POKéMON, it will\n"
-	.string "be lonesome. That's not nice.$"
+	.string "¿Eh? ¿Solo un POKéMON? Entonces no\n"
+	.string "combatimos contigo.\p"
+	.string "Si solo hay un POKéMON, se sentirá\n"
+	.string "solo. Eso no está bien.$"
 
 Route104_Text_MiaIntro:
 	.string "MIA: We are twins, so we battle\n"

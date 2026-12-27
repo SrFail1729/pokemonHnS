@@ -109,62 +109,67 @@ gTVBravoTrainerText08::
 	.string "Introducing the TRAINER's {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerLobby_Text_InterviewRequest::
-	.string "Hello! You're the TRAINER who just had\n"
-	.string "a battle, right?\p"
-	.string "I'm gathering interviews with TRAINERS\n"
-	.string "all over the place.\p"
-	.string "May I get a few words from you about\n"
-	.string "your impressions on battling?$"
+	.string "¡Hola! Eres el ENTRENADOR que\n"
+	.string "acaba de tener un combate,\l"
+	.string "¿verdad?\p"
+	.string "Estoy reuniendo entrevistas con\n"
+	.string "ENTRENADORES por todas partes.\p"
+	.string "¿Puedo obtener unas palabras tuyas\n"
+	.string "sobre tus impresiones al combatir?$"
 
 BattleFrontier_BattleTowerLobby_Text_HowDidBattleTowerTurnOut::
-	.string "You will? Really?\n"
-	.string "Thank you!\l"
-	.string "Then, uh…\p"
-	.string "How did things turn out in\n"
-	.string "the BATTLE TOWER today?\p"
-	.string "Were you satisfied with the battle?\n"
-	.string "Or are you unhappy?$"
+	.string "¿Lo harás? ¿De verdad? ¡Gracias!\n"
+	.string "Entonces, eh…\p"
+	.string "¿Cómo salieron las cosas en la\n"
+	.string "TORRE BATALLA hoy?\p"
+	.string "¿Quedaste satisfecho con el\n"
+	.string "combate? ¿O estás descontento?$"
 
 BattleFrontier_BattleTowerLobby_Text_SorryWeDisturbedYou::
-	.string "Oh…\n"
-	.string "Sorry we disturbed you.\p"
-	.string "Please give us an interview the next\n"
-	.string "time you visit the BATTLE TOWER.$"
+	.string "Oh… Perdona que te hayamos\n"
+	.string "molestado.\p"
+	.string "Danos una entrevista la próxima\n"
+	.string "vez que visites la TORRE BATALLA,\l"
+	.string "por favor.$"
 
 BattleFrontier_BattleTowerLobby_Text_ObviousYouHadGreatBattle::
-	.string "Well, of course!\p"
-	.string "That unmistakable look of satisfaction\n"
-	.string "on your face…\p"
-	.string "It's obvious that you've had a great\n"
-	.string "battle.$"
+	.string "¡Bueno, por supuesto!\p"
+	.string "Esa inconfundible mirada de\n"
+	.string "satisfacción en tu cara…\p"
+	.string "Es obvio que has tenido un gran\n"
+	.string "combate.$"
 
 BattleFrontier_BattleTowerLobby_Text_DifficultToMakeBattleTurnOutAsPlanned::
-	.string "Oh, I see…\p"
-	.string "Well, it certainly is difficult to make a\n"
-	.string "battle turn out exactly as planned.$"
+	.string "Oh, ya veo…\p"
+	.string "Bueno, ciertamente es difícil\n"
+	.string "hacer que un combate salga\l"
+	.string "exactamente como se planeó.$"
 
 BattleFrontier_BattleTowerLobby_Text_DescribeYourBattle::
-	.string "Oh, oh, may I ask one more question?\p"
-	.string "If you were to describe your\n"
-	.string "impressions about this battle with\l"
-	.string "one saying, what would it be?$"
+	.string "Oh, oh, ¿puedo hacer una pregunta\n"
+	.string "más?\p"
+	.string "Si tuvieras que describir tus\n"
+	.string "impresiones sobre este combate con\l"
+	.string "una frase, ¿cuál sería?$"
 
 BattleFrontier_BattleTowerLobby_Text_ThatsGreatLine::
-	.string "Oh, that is stunningly cool!\p"
-	.string "That's a great line!\n"
-	.string "I hope you'll do great next time, too.\p"
-	.string "I hope to see you again!$"
+	.string "¡Oh, eso es asombrosamente guay!\p"
+	.string "¡Es una gran frase! Espero que te\n"
+	.string "vaya genial la próxima vez\l"
+	.string "también.\p"
+	.string "¡Espero verte otra vez!$"
 
 BattleFrontier_BattleTowerLobby_Text_SilentType::
-	.string "Oh, I see…\p"
-	.string "Still, being the silent type is also\n"
-	.string "cool, isn't it?\p"
-	.string "I hope you'll give me the opportunity\n"
-	.string "to share your thoughts again!$"
+	.string "Oh, ya veo…\p"
+	.string "Aun así, ser del tipo silencioso\n"
+	.string "también es guay, ¿verdad?\p"
+	.string "¡Espero que me des la oportunidad\n"
+	.string "de compartir tus pensamientos otra\l"
+	.string "vez!$"
 
 BattleFrontier_BattleTowerLobby_Text_LookingForwardToNextBattle::
-	.string "I'll be looking forward to your\n"
-	.string "next battle!$"
+	.string "¡Estaré esperando tu próximo\n"
+	.string "combate!$"
 
 BravoTrainerBattleTower_Text_Intro::
 	.string "Yeah!\n"

@@ -2033,21 +2033,21 @@ MatchCall_Text_Mom2::
 	.string "was a big blow to his pride!$"
 
 MatchCall_Text_Mom3::
-	.string "MOM: {PLAYER}…\n"
-	.string "Don't worry about me or the house.\p"
-	.string "Wear those RUNNING SHOES until\n"
-	.string "they fall apart, honey!$"
+	.string "MAMÁ: {PLAYER}…\n"
+	.string "No te preocupes por mí ni por casa.\p"
+	.string "Usa esas DEPORTIVAS hasta que\n"
+	.string "se caigan a trozos, cariño!$"
 
 MatchCall_Text_Baoba1::
-	.string "BAOBA: {PLAYER}!\n"
-	.string "The SAFARI ZONE is nearly ready!\p"
-	.string "I'll call you first thing when\n"
-	.string "it's finished!$"
+	.string "BAOBA: ¡{PLAYER}!\n"
+	.string "¡La ZONA SAFARI casi está lista!\p"
+	.string "Te llamaré en cuanto esté\n"
+	.string "terminada!$"
 
 MatchCall_Text_Baoba2::
-	.string "BAOBA: {PLAYER}!\n"
-	.string "The SAFARI ZONE is open! Come\p"
-	.string "anytime!$"
+	.string "BAOBA: ¡{PLAYER}!\n"
+	.string "¡La ZONA SAFARI ya está abierta!\p"
+	.string "¡Ven cuando quieras!$"
 
 MatchCall_Text_Roxanne1::
 	.string "ROXANNE: Oh, hello, {PLAYER}!\p"
