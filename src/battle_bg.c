@@ -2011,6 +2011,46 @@ static const struct SpriteTemplate sRichShadowTemplates[2] =
     },
 };
 
+// Configuracion del fondo rico por terreno (paso 2). Indices de
+// paleta BG de la plataforma en cada fondo _2 (verificados renderizando
+// tiles+mapa+paleta), destino del charco de luz, tono oscuro con color
+// para la sombra y escala de la banda de foco segun el horizonte:
+// cueva/edificio ya son oscuros o planos arriba, banda mas suave.
+// El color base sale de la paleta cargada, asi que manana/crepusculo/
+// noche y el clima de paleta se respetan sin tabla por hora.
+struct RichBgConfig
+{
+    u8 poolIdx[2];      // 0xFF = sin charco (escenas especiales)
+    u16 poolTarget[2];
+    u8 poolAmount;      // /16 hacia el destino
+    u16 shadowDark;     // tono con color, nunca gris
+    u16 shadowBase;     // solo si poolIdx[0] == 0xFF
+    u8 bandScale;       // % de los niveles de banda de hierba
+};
+
+static const struct RichBgConfig sRichBgConfigs[] =
+{
+    [BATTLE_TERRAIN_GRASS]        = {{3, 13}, {RGB(29, 30, 14), RGB(30, 31, 18)}, 3, RGB(3, 10, 8), 0, 100},
+    [BATTLE_TERRAIN_LONG_GRASS]   = {{3, 13}, {RGB(29, 30, 14), RGB(30, 31, 18)}, 3, RGB(3, 10, 8), 0, 100},
+    [BATTLE_TERRAIN_SAND]         = {{8, 7},  {RGB(31, 29, 20), RGB(31, 28, 19)}, 2, RGB(16, 12, 7), 0, 75},
+    [BATTLE_TERRAIN_GRAY_CAVE]    = {{6, 7},  {RGB(24, 27, 31), RGB(26, 29, 31)}, 2, RGB(5, 6, 10), 0, 50},
+    [BATTLE_TERRAIN_WATER]        = {{7, 5},  {RGB(20, 30, 31), RGB(24, 31, 31)}, 2, RGB(2, 9, 14), 0, 75},
+    [BATTLE_TERRAIN_POND]         = {{8, 4},  {RGB(20, 30, 31), RGB(24, 31, 31)}, 2, RGB(2, 9, 12), 0, 75},
+    [BATTLE_TERRAIN_MOUNTAIN]     = {{8, 10}, {RGB(29, 27, 20), RGB(30, 28, 21)}, 2, RGB(8, 7, 10), 0, 75},
+    [BATTLE_TERRAIN_CAVE]         = {{6, 7},  {RGB(30, 24, 16), RGB(31, 26, 18)}, 2, RGB(7, 5, 9), 0, 50},
+    [BATTLE_TERRAIN_BUILDING]     = {{7, 8},  {RGB(31, 29, 24), RGB(31, 28, 23)}, 2, RGB(10, 8, 12), 0, 50},
+    [BATTLE_TERRAIN_PLAIN]        = {{8, 9},  {RGB(31, 28, 20), RGB(31, 27, 19)}, 2, RGB(9, 10, 6), 0, 50},
+    [BATTLE_TERRAIN_BLUE_BUILDING]= {{7, 8},  {RGB(28, 29, 31), RGB(27, 28, 31)}, 2, RGB(8, 8, 14), 0, 50},
+};
+
+// Gimnasios, lideres, legendarios y demas escenas especiales: sombra,
+// idle, deriva y banda suave, sin charco (indices de plataforma no
+// conocidos) y con base de sombra fija con tinte violeta.
+static const struct RichBgConfig sRichBgConfigGeneric =
+    {{0xFF, 0xFF}, {0, 0}, 0, RGB(7, 6, 11), RGB(19, 18, 23), 50};
+
+EWRAM_DATA static const struct RichBgConfig *sRichConfig = NULL;
+
 // data[0] scanline armado, data[1] temporizador,
 // data[2..3] sombras del jugador (posiciones izquierda/derecha),
 // data[4..5] colores originales de plataforma, data[6] paleta guardada,
@@ -2162,12 +2202,14 @@ static void RichUpdateShadows(struct Task *task)
     }
     // Color de plataforma del terreno (indice principal de su paleta);
     // si cambia (charco de luz aplicado, reshow), recolorear sombras.
-    platformColor = gPlttBufferUnfaded[BG_PLTT_ID(2) + 3];
+    platformColor = (sRichConfig->poolIdx[0] != 0xFF)
+        ? gPlttBufferUnfaded[BG_PLTT_ID(2) + sRichConfig->poolIdx[0]]
+        : sRichConfig->shadowBase;
     // Verificacion barata: si la RAM de paleta ya no tiene nuestro
     // nucleo (recarga tras reshow/fade), reponerla.
     if (sRichShadowPalNums[0] != 0xFF
         && gPlttBufferUnfaded[0x100 + sRichShadowPalNums[0] * 16 + 7]
-            != RichBlendToward(platformColor, RGB(3, 10, 8), 11))
+            != RichBlendToward(platformColor, sRichConfig->shadowDark, 11))
         paletteChanged = TRUE;
     if (paletteChanged || platformColor != sRichShadowPlatformColor)
     {
@@ -2181,7 +2223,7 @@ static void RichUpdateShadows(struct Task *task)
                 continue;
             for (j = 0; j < 3; j++)
             {
-                u16 color = RichBlendToward(platformColor, RGB(3, 10, 8), amounts[i][j]);
+                u16 color = RichBlendToward(platformColor, sRichConfig->shadowDark, amounts[i][j]);
                 gPlttBufferUnfaded[0x100 + sRichShadowPalNums[i] * 16 + 5 + j] = color;
                 gPlttBufferFaded[0x100 + sRichShadowPalNums[i] * 16 + 5 + j] = color;
             }
@@ -2324,20 +2366,27 @@ static void Task_BattleRichBg(u8 taskId)
         SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN);
         ScanlineEffect_SetParams(params);
         task->data[0] = 1;
-        // Charco de luz calida: los indices 3 y 13 son el interior y el
-        // brillo de ambas plataformas en tall_grass_2. Se calientan desde
-        // el color original guardado, sin componer en cada rearme y
-        // respetando la paleta de la hora (manana/noche).
-        if (!task->data[6])
+        // Charco de luz: indices de plataforma del terreno (tabla),
+        // calentados/aclarados desde el color original guardado, sin
+        // componer en cada rearme y respetando la paleta de la hora.
+        if (sRichConfig->poolIdx[0] != 0xFF)
         {
-            task->data[4] = gPlttBufferUnfaded[BG_PLTT_ID(2) + 3];
-            task->data[5] = gPlttBufferUnfaded[BG_PLTT_ID(2) + 13];
-            task->data[6] = 1;
+            s32 j;
+            if (!task->data[6])
+            {
+                task->data[4] = gPlttBufferUnfaded[BG_PLTT_ID(2) + sRichConfig->poolIdx[0]];
+                task->data[5] = gPlttBufferUnfaded[BG_PLTT_ID(2) + sRichConfig->poolIdx[1]];
+                task->data[6] = 1;
+            }
+            for (j = 0; j < 2; j++)
+            {
+                u16 idx = BG_PLTT_ID(2) + sRichConfig->poolIdx[j];
+                gPlttBufferUnfaded[idx] = RichBlendToward(task->data[4 + j],
+                                                          sRichConfig->poolTarget[j],
+                                                          sRichConfig->poolAmount);
+                gPlttBufferFaded[idx] = gPlttBufferUnfaded[idx];
+            }
         }
-        gPlttBufferUnfaded[BG_PLTT_ID(2) + 3] = RichBlendToward(task->data[4], RGB(29, 30, 14), 3);
-        gPlttBufferFaded[BG_PLTT_ID(2) + 3] = gPlttBufferUnfaded[BG_PLTT_ID(2) + 3];
-        gPlttBufferUnfaded[BG_PLTT_ID(2) + 13] = RichBlendToward(task->data[5], RGB(30, 31, 18), 3);
-        gPlttBufferFaded[BG_PLTT_ID(2) + 13] = gPlttBufferUnfaded[BG_PLTT_ID(2) + 13];
     }
 
     // Deriva de camara +-1 px cuantizada por cuartos (128 frames por
@@ -2387,11 +2436,18 @@ static void Task_BattleRichBg(u8 taskId)
 void StartBattleRichBg(void)
 {
     int i, buf, taskId;
-    if (gBattleTerrain != BATTLE_TERRAIN_GRASS
-        || gSaveBlock2Ptr->optionsNewBackgrounds != 1
+    if (gSaveBlock2Ptr->optionsNewBackgrounds != 1
+        || gBattleTerrain >= ARRAY_COUNT(sRichBgConfigs)
         || (gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_RECORDED_LINK
                                 | BATTLE_TYPE_SAFARI | BATTLE_TYPE_WALLY_TUTORIAL)))
         return;
+    // Escena normal: config de su terreno. Escenas especiales
+    // (gimnasio/lider/legendario/estadio): config generica sin charco.
+    if (GetCurrentMapBattleScene() == MAP_BATTLE_SCENE_NORMAL
+        && !(gBattleTypeFlags & (BATTLE_TYPE_HO_OH | BATTLE_TYPE_KYOGRE | BATTLE_TYPE_RAYQUAZA)))
+        sRichConfig = &sRichBgConfigs[gBattleTerrain];
+    else
+        sRichConfig = &sRichBgConfigGeneric;
     if (FindTaskIdByFunc(Task_BattleRichBg) != TASK_NONE)
         return;
     // Banda de foco cuantizada en pasos de 12 filas, sin degradado suave:
@@ -2414,7 +2470,7 @@ void StartBattleRichBg(void)
                 v = 1;
             else if (i >= 108 && i < 112)
                 v = 2;
-            gScanlineEffectRegBuffers[buf][i] = v;
+            gScanlineEffectRegBuffers[buf][i] = (v * sRichConfig->bandScale + 50) / 100;
         }
     }
     gBattleBgDriftX = 0;
