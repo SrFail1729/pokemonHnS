@@ -1937,52 +1937,78 @@ bool8 LoadChosenBattleElement(u8 caseId)
 // Sin primer plano silueta ni enfriado: leian HD-2D/indie, ajenos a
 // Pokemon (criterio de Ivan). Todo se duerme durante animaciones de
 // movimientos y fades, y se rearma despues y tras reshow.
-#define RICH_SHADOW_GFXTAG 55129
-#define RICH_SHADOW_PALTAG 55131 // 55039 colisiona con TAG_HEALTHBOX_PAL (0xD6FF)
+// Sombras de contacto (reparacion paso 1): elipse suave de 3 niveles
+// generada por codigo (64x32 afin doble), centrada bajo los pies e
+// integrada en la plataforma. El color se deriva del color real de la
+// plataforma (paleta BG del terreno, con su hora) oscurecido hacia un
+// tono con color propio del terreno: nunca gris ni casi negro. La
+// propia es mas ancha y suave (plataforma grande y baja, Gen 4); la
+// rival terrestre es menor; los voladores (elevacion de especie) la
+// tienen mas pequena y ligera cuanto mas alto vuelan, en vez de la
+// mancha suelta oscura anterior. La sombra sigue al Pokemon sobre la
+// linea de suelo entre plataformas (x del sprite, y y escala por
+// perspectiva), tambien durante animaciones de contacto.
+#define RICH_SHADOW_GFXTAG 55133
+#define RICH_SHADOW_PALTAG 55131
+#define RICH_SHADOW_FLY_PALTAG 55132
 
 s16 gBattleBgDriftX;
-static s16 sRichPlayerShadowIds[4];
+static s16 sRichShadowIds[MAX_BATTLERS_COUNT];
+static u8 sRichShadowGfx[0x400];
+static bool8 sRichShadowGfxReady;
+static u16 sRichShadowPlatformColor;
+static u8 sRichShadowPalNums[2];
 
-static const u16 sRichShadowPalette[] =
+static const u16 sRichShadowPaletteData[16] = {0};
+
+static const struct SpritePalette sRichShadowPalettes[2] =
 {
-    RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0),
-    RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0), RGB(5, 13, 10),
-    RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0),
-    RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0),
+    { .data = sRichShadowPaletteData, .tag = RICH_SHADOW_PALTAG },
+    { .data = sRichShadowPaletteData, .tag = RICH_SHADOW_FLY_PALTAG },
 };
 
-static const struct SpritePalette sRichShadowSpritePalette =
+static const struct SpriteSheet sRichShadowSheet =
 {
-    .data = sRichShadowPalette,
-    .tag = RICH_SHADOW_PALTAG,
+    .data = sRichShadowGfx, .size = 0x400, .tag = RICH_SHADOW_GFXTAG
 };
 
-static const struct OamData sRichPlayerShadowOamData =
+static const struct OamData sRichShadowOamData =
 {
     .y = 0,
-    .affineMode = ST_OAM_AFFINE_OFF,
+    .affineMode = ST_OAM_AFFINE_DOUBLE,
     .objMode = ST_OAM_OBJ_NORMAL,
     .mosaic = FALSE,
     .bpp = ST_OAM_4BPP,
-    .shape = SPRITE_SHAPE(32x8),
+    .shape = SPRITE_SHAPE(64x32),
     .x = 0,
     .matrixNum = 0,
-    .size = SPRITE_SIZE(32x8),
+    .size = SPRITE_SIZE(64x32),
     .tileNum = 0,
     .priority = 2,
     .paletteNum = 0,
     .affineParam = 0,
 };
 
-static const struct SpriteTemplate sRichPlayerShadowTemplate =
+static const struct SpriteTemplate sRichShadowTemplates[2] =
 {
-    .tileTag = RICH_SHADOW_GFXTAG,
-    .paletteTag = RICH_SHADOW_PALTAG,
-    .oam = &sRichPlayerShadowOamData,
-    .anims = gDummySpriteAnimTable,
-    .images = NULL,
-    .affineAnims = gDummySpriteAffineAnimTable,
-    .callback = SpriteCallbackDummy,
+    {
+        .tileTag = RICH_SHADOW_GFXTAG,
+        .paletteTag = RICH_SHADOW_PALTAG,
+        .oam = &sRichShadowOamData,
+        .anims = gDummySpriteAnimTable,
+        .images = NULL,
+        .affineAnims = gDummySpriteAffineAnimTable,
+        .callback = SpriteCallbackDummy,
+    },
+    {
+        .tileTag = RICH_SHADOW_GFXTAG,
+        .paletteTag = RICH_SHADOW_FLY_PALTAG,
+        .oam = &sRichShadowOamData,
+        .anims = gDummySpriteAnimTable,
+        .images = NULL,
+        .affineAnims = gDummySpriteAffineAnimTable,
+        .callback = SpriteCallbackDummy,
+    },
 };
 
 // data[0] scanline armado, data[1] temporizador,
@@ -2048,88 +2074,223 @@ static bool8 RichBattlerAtRest(u8 battlerId)
         && sprite->y == GetBattlerSpriteDefault_Y(battlerId);
 }
 
-static void RichUpdatePlayerShadows(struct Task *task)
+static void RichBuildShadowGfx(void)
 {
-    s32 pos;
-    u8 paletteNum = LoadSpritePalette(&sRichShadowSpritePalette);
-
-    // La sombra enemiga existente usa el mismo tag de paleta pero nadie
-    // la cargaba: cargarla aqui le da su color verde azulado (con color,
-    // nunca gris) y corrige su paletteNum.
-    if (paletteNum != 0xFF)
+    s32 x, y;
+    if (sRichShadowGfxReady)
+        return;
+    for (y = 0; y < 32; y++)
     {
-        s32 i;
-        for (i = 0; i < gBattlersCount; i++)
+        for (x = 0; x < 64; x++)
         {
-            u8 shadowId;
-            if (GetBattlerSide(i) == B_SIDE_PLAYER)
+            s32 nx = x * 2 - 63;
+            s32 ny = y * 2 - 31;
+            s32 d = (nx * nx * 100) / (56 * 56) + (ny * ny * 100) / (13 * 13);
+            u8 idx = (d <= 30) ? 7 : (d <= 62) ? 6 : (d <= 100) ? 5 : 0;
+            u8 *byte = &sRichShadowGfx[((y / 8) * 8 + (x / 8)) * 32 + (y % 8) * 4 + (x % 8) / 2];
+            if (x & 1)
+                *byte = (*byte & 0x0F) | (idx << 4);
+            else
+                *byte = (*byte & 0xF0) | idx;
+        }
+    }
+    sRichShadowGfxReady = TRUE;
+}
+
+// Punto de plataforma (centro de la elipse del fondo _2) de un battler
+// y del battler de enfrente en su misma calle, para la linea de suelo.
+static void RichPlatformPoint(u8 battlerId, bool8 opposite, s16 *outX, s16 *outY)
+{
+    u8 position = GetBattlerPosition(battlerId);
+    if (opposite)
+    {
+        if (!IsDoubleBattle())
+            position = (GetBattlerSide(battlerId) == B_SIDE_PLAYER)
+                ? B_POSITION_OPPONENT_LEFT : B_POSITION_PLAYER_LEFT;
+        else if (position == B_POSITION_PLAYER_LEFT)
+            position = B_POSITION_OPPONENT_RIGHT;
+        else if (position == B_POSITION_PLAYER_RIGHT)
+            position = B_POSITION_OPPONENT_LEFT;
+        else if (position == B_POSITION_OPPONENT_LEFT)
+            position = B_POSITION_PLAYER_RIGHT;
+        else
+            position = B_POSITION_PLAYER_LEFT;
+    }
+    // Coordenadas de sprite de esa posicion (tabla sBattlerCoords).
+    if (!IsDoubleBattle())
+    {
+        *outX = (position == B_POSITION_PLAYER_LEFT) ? 72 : 176;
+        *outY = (position == B_POSITION_PLAYER_LEFT) ? 105 : 70;
+    }
+    else
+    {
+        static const s16 xs[4] = {32, 200, 90, 152};
+        static const s16 ys[4] = {98, 66, 106, 58};
+        *outX = xs[position];
+        *outY = ys[position];
+    }
+}
+
+static void RichUpdateShadows(struct Task *task)
+{
+    s32 i;
+    u16 platformColor;
+    bool8 paletteChanged = FALSE;
+
+    RichBuildShadowGfx();
+    // Tras reshow (ResetSpriteData) hoja y paletas se liberan y la RAM
+    // de paletas se recarga: hay que recrear sprites y reponer colores,
+    // aunque LoadSpritePalette devuelva el mismo numero de antes.
+    if (GetSpriteTileStartByTag(RICH_SHADOW_GFXTAG) == 0xFFFF)
+    {
+        LoadSpriteSheet(&sRichShadowSheet);
+        paletteChanged = TRUE;
+        for (i = 0; i < MAX_BATTLERS_COUNT; i++)
+            sRichShadowIds[i] = -1;
+    }
+    for (i = 0; i < 2; i++)
+    {
+        u8 num;
+        if (IndexOfSpritePaletteTag(sRichShadowPalettes[i].tag) == 0xFF)
+            paletteChanged = TRUE;
+        num = LoadSpritePalette(&sRichShadowPalettes[i]);
+        if (num != 0xFF && num != sRichShadowPalNums[i])
+        {
+            sRichShadowPalNums[i] = num;
+            paletteChanged = TRUE;
+        }
+    }
+    // Color de plataforma del terreno (indice principal de su paleta);
+    // si cambia (charco de luz aplicado, reshow), recolorear sombras.
+    platformColor = gPlttBufferUnfaded[BG_PLTT_ID(2) + 3];
+    // Verificacion barata: si la RAM de paleta ya no tiene nuestro
+    // nucleo (recarga tras reshow/fade), reponerla.
+    if (sRichShadowPalNums[0] != 0xFF
+        && gPlttBufferUnfaded[0x100 + sRichShadowPalNums[0] * 16 + 7]
+            != RichBlendToward(platformColor, RGB(3, 10, 8), 11))
+        paletteChanged = TRUE;
+    if (paletteChanged || platformColor != sRichShadowPlatformColor)
+    {
+        // Terrestre: nucleo marcado pero con color; volador: mas ligera.
+        static const u8 amounts[2][3] = {{5, 8, 11}, {3, 5, 7}};
+        sRichShadowPlatformColor = platformColor;
+        for (i = 0; i < 2; i++)
+        {
+            s32 j;
+            if (sRichShadowPalNums[i] == 0xFF)
                 continue;
-            shadowId = gBattleSpritesDataPtr->healthBoxesData[i].shadowSpriteId;
-            if (shadowId < MAX_SPRITES && gSprites[shadowId].inUse
-                && gSprites[shadowId].template != NULL
-                && gSprites[shadowId].template->tileTag == RICH_SHADOW_GFXTAG)
+            for (j = 0; j < 3; j++)
             {
-                gSprites[shadowId].oam.paletteNum = paletteNum;
-                // Prioridad 3 queda tras BG3; 2 la pone sobre el terreno
-                // y tras el Pokemon por subprioridad.
-                gSprites[shadowId].oam.priority = 2;
-                // Gen 4: sombra siempre, tambien con elevacion 0. El
-                // propio callback la oculta en animaciones/Sustituto.
-                if (IsBattlerSpritePresent(i))
-                    gSprites[shadowId].callback = SpriteCB_EnemyShadow;
+                u16 color = RichBlendToward(platformColor, RGB(3, 10, 8), amounts[i][j]);
+                gPlttBufferUnfaded[0x100 + sRichShadowPalNums[i] * 16 + 5 + j] = color;
+                gPlttBufferFaded[0x100 + sRichShadowPalNums[i] * 16 + 5 + j] = color;
             }
         }
     }
 
-    for (pos = 0; pos < 2; pos++)
+    // La sombra enemiga original (elipse solida oscura tras BG3) queda
+    // sustituida por la nuestra en todos los battlers.
+    for (i = 0; i < gBattlersCount; i++)
     {
-        u8 battlerId = GetBattlerAtPosition(pos == 0 ? B_POSITION_PLAYER_LEFT : B_POSITION_PLAYER_RIGHT);
-        s32 part;
-        if (battlerId >= gBattlersCount)
+        u8 origId;
+        if (GetBattlerSide(i) == B_SIDE_PLAYER)
             continue;
-        // Dos mitades sin afin (la matriz afin de la sombra se perdia):
-        // sombra ancha de plataforma propia, mas grande y baja (Gen 4).
-        for (part = 0; part < 2; part++)
+        origId = gBattleSpritesDataPtr->healthBoxesData[i].shadowSpriteId;
+        if (origId < MAX_SPRITES && gSprites[origId].inUse
+            && gSprites[origId].template != &sRichShadowTemplates[0]
+            && gSprites[origId].template != &sRichShadowTemplates[1])
         {
-            s16 shadowId = sRichPlayerShadowIds[pos * 2 + part];
-            struct Sprite *shadow;
-            struct Sprite *mon;
-            s16 offsetX = (part == 0) ? -14 : 14;
-
-            if (shadowId < 0 || shadowId >= MAX_SPRITES
-                || !gSprites[shadowId].inUse
-                || gSprites[shadowId].template != &sRichPlayerShadowTemplate
-                || gSprites[shadowId].data[0] != battlerId)
-            {
-                // Primera vez o tras reshow (ResetSpriteData): recrear
-                // solo si la hoja de la sombra sigue cargada.
-                if (GetSpriteTileStartByTag(RICH_SHADOW_GFXTAG) == 0xFFFF)
-                {
-                    sRichPlayerShadowIds[pos * 2 + part] = -1;
-                    continue;
-                }
-                shadowId = CreateSprite(&sRichPlayerShadowTemplate,
-                                        GetBattlerSpriteCoord(battlerId, BATTLER_COORD_X) + offsetX,
-                                        GetBattlerSpriteCoord(battlerId, BATTLER_COORD_Y) + 26,
-                                        0xC8);
-                if (shadowId >= MAX_SPRITES)
-                {
-                    sRichPlayerShadowIds[pos * 2 + part] = -1;
-                    continue;
-                }
-                sRichPlayerShadowIds[pos * 2 + part] = shadowId;
-                gSprites[shadowId].data[0] = battlerId;
-            }
-            shadow = &gSprites[shadowId];
-            mon = &gSprites[gBattlerSpriteIds[battlerId]];
-            shadow->x = mon->x + offsetX;
-            shadow->x2 = mon->x2;
-            shadow->y = GetBattlerSpriteCoord(battlerId, BATTLER_COORD_Y) + 26;
-            shadow->y2 = 0;
-            shadow->invisible = !mon->inUse || mon->invisible
-                || !IsBattlerSpritePresent(battlerId)
-                || gBattleSpritesDataPtr->battlerData[battlerId].behindSubstitute;
+            gSprites[origId].callback = SpriteCallbackDummy;
+            gSprites[origId].invisible = TRUE;
         }
+    }
+
+    for (i = 0; i < gBattlersCount; i++)
+    {
+        struct Sprite *mon = &gSprites[gBattlerSpriteIds[i]];
+        struct Sprite *shadow;
+        u16 species;
+        u8 elevation = 0;
+        bool8 flyer;
+        s16 ownX, ownY, oppX, oppY, monX, t, scaleX, scaleY, baseX, baseY, oppBaseX;
+
+        species = gBattleSpritesDataPtr->battlerData[i].transformSpecies;
+        if (species == SPECIES_NONE)
+            species = gBattleMons[i].species;
+        if (species < NUM_SPECIES)
+            elevation = gEnemyMonElevation[species];
+        flyer = elevation != 0;
+
+        if (sRichShadowIds[i] < 0 || sRichShadowIds[i] >= MAX_SPRITES
+            || !gSprites[sRichShadowIds[i]].inUse
+            || (gSprites[sRichShadowIds[i]].template != &sRichShadowTemplates[0]
+                && gSprites[sRichShadowIds[i]].template != &sRichShadowTemplates[1])
+            || gSprites[sRichShadowIds[i]].data[0] != i)
+        {
+            s16 id;
+            if (GetSpriteTileStartByTag(RICH_SHADOW_GFXTAG) == 0xFFFF)
+            {
+                sRichShadowIds[i] = -1;
+                continue;
+            }
+            RichPlatformPoint(i, FALSE, &ownX, &ownY);
+            id = CreateSprite(&sRichShadowTemplates[flyer ? 1 : 0], ownX, ownY, 0xC8);
+            if (id >= MAX_SPRITES)
+            {
+                sRichShadowIds[i] = -1;
+                continue;
+            }
+            sRichShadowIds[i] = id;
+            gSprites[id].data[0] = i;
+        }
+        shadow = &gSprites[sRichShadowIds[i]];
+        // Si cambia la elevacion (transformacion), cambiar de paleta.
+        shadow->oam.paletteNum = sRichShadowPalNums[flyer ? 1 : 0];
+
+        RichPlatformPoint(i, FALSE, &ownX, &ownY);
+        RichPlatformPoint(i, TRUE, &oppX, &oppY);
+        monX = mon->x + mon->x2;
+        // Avance sobre la linea de suelo, 0 en su plataforma, 256 enfrente.
+        t = (oppX != ownX) ? ((monX - ownX) * 256) / (oppX - ownX) : 0;
+        if (t < 0)
+            t = 0;
+        if (t > 256)
+            t = 256;
+
+        if (GetBattlerSide(i) == B_SIDE_PLAYER)
+        {
+            baseX = 320; baseY = 256; oppBaseX = 220;
+        }
+        else
+        {
+            baseX = 220; baseY = 200; oppBaseX = 320;
+        }
+        if (elevation >= 12)
+        {
+            baseX = baseX * 150 / 220;
+            baseY = baseY * 150 / 200;
+        }
+        else if (elevation >= 8)
+        {
+            baseX = baseX * 175 / 220;
+            baseY = baseY * 170 / 200;
+        }
+        else if (elevation >= 1)
+        {
+            baseX = baseX * 200 / 220;
+            baseY = baseY * 185 / 200;
+        }
+        scaleX = baseX + ((oppBaseX - baseX) * t) / 256;
+        scaleY = baseY + (((GetBattlerSide(i) == B_SIDE_PLAYER) ? 200 : 256) - baseY) * t / 256;
+        SetSpriteRotScale(sRichShadowIds[i], 0x10000 / scaleX, 0x10000 / scaleY, 0);
+
+        shadow->x = monX;
+        shadow->x2 = 0;
+        shadow->y = ownY + ((oppY - ownY) * t) / 256;
+        shadow->y2 = 0;
+        shadow->invisible = !mon->inUse || mon->invisible
+            || !IsBattlerSpritePresent(i)
+            || gBattleSpritesDataPtr->battlerData[i].behindSubstitute;
     }
 }
 
@@ -2145,7 +2306,7 @@ static void Task_BattleRichBg(u8 taskId)
         return;
     }
     // La sombra sigue al Pokemon incluso dormidos (animaciones incluidas).
-    RichUpdatePlayerShadows(task);
+    RichUpdateShadows(task);
     if (gAnimScriptActive || gPaletteFade.active)
     {
         RichDisarm(task);
@@ -2260,8 +2421,9 @@ void StartBattleRichBg(void)
     taskId = CreateTask(Task_BattleRichBg, 0);
     gTasks[taskId].data[2] = -1;
     gTasks[taskId].data[3] = -1;
-    sRichPlayerShadowIds[0] = -1;
-    sRichPlayerShadowIds[1] = -1;
-    sRichPlayerShadowIds[2] = -1;
-    sRichPlayerShadowIds[3] = -1;
+    for (i = 0; i < MAX_BATTLERS_COUNT; i++)
+        sRichShadowIds[i] = -1;
+    sRichShadowPalNums[0] = 0xFF;
+    sRichShadowPalNums[1] = 0xFF;
+    sRichShadowPlatformColor = 0;
 }
