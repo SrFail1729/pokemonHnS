@@ -149,79 +149,79 @@ Route25_BillsHouse_Test::
 	end
 
 Route25_BillsHouse_Text_GrandpaIntro:
-	.string "Hm? You know BILL? He's my\n"
-	.string "grandson.\p"
-	.string "He's in JOHTO. He does\n"
-	.string "something with PCs, so I'm\l"
-	.string "housesitting.$"
+	.string "¿Eh? ¿Conoces a BILL? "
+	.string "Es mi\nnieto.\pEstá "
+	.string "en JOHTO. Hace algo "
+	.string "con\nlos PC, así que "
+	.string "yo le cuido\lla casa.$"
 
 Route25_BillsHouse_Text_Spinda:
-	.string "My grandson BILL told me about\n"
-	.string "a POKéMON that is covered in\l"
-	.string "a random pattern.$"
+	.string "Mi nieto BILL me habló "
+	.string "de un\nPOKéMON cubierto "
+	.string "de un dibujo\laleatorio.$"
 
 Route25_BillsHouse_Text_Roselia:
-	.string "Ah, my grandson mentioned a\n"
-	.string "green POKéMON that has flowers\l"
-	.string "growing from its wrists.$"
+	.string "Ah, mi nieto mencionó un "
+	.string "POKéMON\nverde al que le "
+	.string "crecen flores\lde las muñecas.$"
 
 Route25_BillsHouse_Text_Lotad:
-	.string "Do you know of a water POKéMON\n"
-	.string "that has a big lily pad on\l"
-	.string "its head?"
-	.string "I heard there are some at the\n"
-	.string "FUCHSIA SAFARI ZONE.\p"
-	.string "I would surely like to see it.$"
+	.string "¿Conoces a un POKéMON de agua "
+	.string "que\ntiene una gran hoja de "
+	.string "nenúfar\len la cabeza? He "
+	.string "oído que hay\nalgunos en la "
+	.string "ZONA SAFARI de\lCIUDAD "
+	.string "FUCSIA.\pMe gustaría mucho verlo.$"
 
 Route25_BillsHouse_Text_Growlithe:
-	.string "BILL told me about a POKéMON\n"
-	.string "that is\l"
-	.string "very loyal to its trainer.\p"
-	.string "It's supposed to ROAR well.$"
+	.string "BILL me habló de "
+	.string "un\nPOKéMON muy leal "
+	.string "a su\lentrenador.\pSe "
+	.string "supone que RUGUE muy bien.$"
 
 Route25_BillsHouse_Text_Pichu:
-	.string "Do you know that hugely popular\n"
-	.string "POKéMON?\p"
-	.string "The POKéMON that has a yellow\n"
-	.string "body and red cheeks.\p"
-	.string "I would love to see what it\n"
-	.string "looks like before it evolves$"
+	.string "¿Conoces a ese POKéMON "
+	.string "tan\npopular?\pEl POKéMON "
+	.string "de cuerpo amarillo "
+	.string "y\nmejillas rojas.\pMe "
+	.string "encantaría ver cómo es "
+	.string "antes\nde evolucionar.$"
 
 Route25_BillsHouse_Text_AskToSeeMon:
-	.string "If you have that POKéMON, may I\n"
-	.string "see it, please?$"
+	.string "Si tienes ese POKéMON, "
+	.string "¿puedo\nverlo, por favor?$"
 
 Route25_BillsHouse_Text_ExcitedToSee:
-	.string "You will show me? How good of\n"
-	.string "you!$"
+	.string "¿Me lo enseñarás? ¡Qué "
+	.string "amable\npor tu parte!$"
 
 Route25_BillsHouse_Text_YouDontHaveIt:
-	.string "You don't have it?\n"
-	.string "That's too bad…$"
+	.string "¿No lo tienes?\nQué "
+	.string "lástima…$"
 
 Route25_BillsHouse_Text_ShownPokemon:
-	.string "Ah, so that is {STR_VAR_1}?\p"
-	.string "Isn't it cute! That's so kind\n"
-	.string "of you.$"
+	.string "Ah, ¿así que ese es "
+	.string "{STR_VAR_1}?\p¡Qué mono! "
+	.string "Es muy amable por\ntu parte.$"
 
 Route25_BillsHouse_Text_Appreciation:
-	.string "Thanks!\p"
-	.string "This is a token of my\n"
-	.string "appreciation.$"
+	.string "¡Gracias!\pEsto es "
+	.string "una muestra de "
+	.string "mi\nagradecimiento.$"
 
 Route25_BillsHouse_Text_ComeAgain:
-	.string "Come visit again sometime.$"
+	.string "Ven a visitarme otra vez.$"
 
 Route25_BillsHouse_Text_ShownAll:
-	.string "Thanks for showing me so many\n"
-	.string "cute POKéMON.\p"
-	.string "I really enjoyed myself. I'm\n"
-	.string "glad\l"
-	.string "I've lived such a long life.$"
+	.string "Gracias por enseñarme "
+	.string "tantos\nPOKéMON tan "
+	.string "monos.\pMe lo he pasado "
+	.string "muy bien.\nMe alegro "
+	.string "de haber vivido\ltanto.$"
 
 Route25_BillsHouse_Text_WrongPokemon:
-	.string "Hm?\p"
-	.string "That's not the POKéMON that I\n"
-	.string "was told about.$"
+	.string "¿Eh?\pEse no es "
+	.string "el POKéMON del "
+	.string "que me\nhablaron.$"
 
 

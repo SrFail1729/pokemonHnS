@@ -42,34 +42,34 @@ PewterCity_Museum_1F_EventScript_Bones::
 	end
 
 PewterCity_Museum_1F_Text_Recptionist:
-	.string "Welcome!\p"
-	.string "Just to let you know, all the large\n"
-	.string "specimens have been taken to the\l"
-	.string "other museums for display.\p"
-	.string "So for now, admission is free of\n"
-	.string "charge!\p"
-	.string "Please go ahead.$"
+	.string "¡Bienvenido!\p"
+	.string "Para que lo sepas, los especímenes\n"
+	.string "grandes se llevaron a otros museos\l"
+	.string "para exponerlos.\p"
+	.string "Así que, por ahora, ¡la entrada es\n"
+	.string "gratuita!\p"
+	.string "Adelante, por favor.$"
 
 PewterCity_Museum_1F_Text_FossilWoman:
-	.string "You must be a strong trainer.\p"
-	.string "We don't have much use for the\n"
-	.string "fossils on the counter over there.\p"
-	.string "A strange man with silver hair\n"
-	.string "dropped a ton of them off here.\p"
-	.string "Go ahead and take them if you like.$"
+	.string "Debes de ser un entrenador fuerte.\p"
+	.string "No nos sirven de mucho los fósiles\n"
+	.string "del mostrador de ahí.\p"
+	.string "Un hombre extraño de pelo plateado\n"
+	.string "dejó aquí un montón de ellos.\p"
+	.string "Adelante, cógelos si quieres.$"
 
 PewterCity_Museum_1F_Text_FossilWomanAfter:
-	.string "We often share research with the\n"
-	.string "RUINS OF ALPH researchers.\p"
-	.string "We even share fossils with them\n"
-	.string "through the PC!$"
+	.string "A menudo compartimos investigaciones\n"
+	.string "con los de las RUINAS ALFA.\p"
+	.string "¡Incluso compartimos fósiles\n"
+	.string "a través del PC!$"
 
 PewterCity_Museum_1F_Text_Oldman:
-	.string "I should be grateful for my long\n"
-	.string "life.\p"
-	.string "Never did I think I would get to\n"
-	.string "see the bones of a dragon!$"
+	.string "Debería agradecer mi larga\n"
+	.string "vida.\p"
+	.string "¡Nunca pensé que llegaría a ver los\n"
+	.string "huesos de un dragón!$"
 
 PewterCity_Museum_1F_Text_Bones:
-	.string "Bones of an ancient dragon\n"
-	.string "POKéMON.$"
+	.string "Huesos de un antiguo POKéMON\n"
+	.string "dragón.$"

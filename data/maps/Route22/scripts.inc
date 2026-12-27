@@ -15,8 +15,8 @@ Route22_EventScript_Sign::
 	end
 
 Route22_Text_VictoryRoadEntranceSign:
-	.string "POKéMON LEAGUE\p"
-	.string "VICTORY ROAD ENTRANCE$"
+	.string "LIGA POKéMON\p"
+	.string "ENTRADA A LA CALLE VICTORIA$"
 
 Route22_EventScript_ResetActivation::
 	setvar VAR_TEMP_0, 0
@@ -286,61 +286,61 @@ Route22_Movement_CelebiPush:
 
 
 Route22_Text_Silver1:
-	.string "{RIVAL}: You told me...\n"
-	.string "you were the number one in the whole\l"
-	.string "world!\p"
-	.string "Are you gonna quit?\p"
-	.string "What are you going to do now?$"
+	.string "{RIVAL}: Me dijiste…\n"
+	.string "que eras el número uno de todo el\l"
+	.string "mundo.\p"
+	.string "¿Vas a rendirte?\p"
+	.string "¿Qué vas a hacer ahora?$"
 
 Route22_Text_Giovanni1:
 	.string "....................\p"
-	.string "GIOVANNI: One must acknowledge one's\n"
-	.string "defeat before he can move on...\p"
-	.string "I will go solo... for now...\p"
-	.string "So that one day I will form a\n"
-	.string "stronger organization!$"
+	.string "GIOVANNI: Uno debe reconocer su\n"
+	.string "derrota antes de poder avanzar…\p"
+	.string "Iré por mi cuenta… por ahora…\p"
+	.string "Para que algún día forme una\n"
+	.string "organización más fuerte.$"
 
 Route22_Text_Silver2:
-	.string "{RIVAL}: What aspect of you was\n"
-	.string "number one?\p"
-	.string "Gathering so many only to be\n"
-	.string "defeated by a mere child!$"
+	.string "{RIVAL}: ¿En qué eras tú el\n"
+	.string "número uno?\p"
+	.string "¡Reunir a tantos para que te venza\n"
+	.string "un simple niño!$"
 
 Route22_Text_Giovanni2:
-	.string "GIOVANNI: Putting together the\n"
-	.string "potential of many is how you\l"
-	.string "produce a huge power...\l"
-	.string "That's what an organization is...\l"
-	.string "That's the strength of organization\p"
-	.string "I failed... to make the best use of\n"
-	.string "my subordinates' potential...!\p"
-	.string "But you shall witness one day the\n"
-	.string "revival of me and my TEAM ROCKET!$"
+	.string "GIOVANNI: Juntar el\n"
+	.string "potencial de muchos es como se\l"
+	.string "produce un gran poder…\l"
+	.string "Eso es una organización…\l"
+	.string "Esa es la fuerza de la organización\p"
+	.string "Fallé… al no aprovechar al máximo el\n"
+	.string "potencial de mis subordinados…\p"
+	.string "¡Pero algún día presenciarás el\n"
+	.string "renacer mío y de mi TEAM ROCKET!$"
 
 Route22_Text_Silver3:
-	.string "{RIVAL}: I don't understand you!\p"
-	.string "You don't make any sense!$"
+	.string "{RIVAL}: ¡No te entiendo!\p"
+	.string "¡No tienes ningún sentido!$"
 
 Route22_Text_Giovanni3:
 	.string ".......................\p"
-	.string "GIOVANNI: One day you will\n"
-	.string "understand.$"
+	.string "GIOVANNI: Algún día lo\n"
+	.string "entenderás.$"
 
 Route22_Text_Silver4:
-	.string "{RIVAL}: I don't want to\n"
-	.string "Understand you!\p"
-	.string "I will never become someone like\n"
-	.string "you.\p"
-	.string "A coward when you're alone and\n"
-	.string "acting like a tyrant when you're\l"
-	.string "in front of other cowards!\p"
-	.string "I will become strong!\p"
-	.string "I will become a stronger man all\n"
-	.string "by myself!$"
+	.string "{RIVAL}: ¡No quiero\n"
+	.string "entenderte!\p"
+	.string "Nunca me convertiré en alguien como\n"
+	.string "tú.\p"
+	.string "Un cobarde cuando estás solo y\n"
+	.string "actuando como un tirano ante\l"
+	.string "otros cobardes.\p"
+	.string "¡Me haré fuerte!\p"
+	.string "¡Me haré un hombre más fuerte yo\n"
+	.string "solo!$"
 
 Route22_Text_Silver5:
-	.string "ALL BY MYSELF!$"
+	.string "¡YO SOLO!$"
 
 Route22_Text_Silver6:
-	.string "{RIVAL}: ... What are you staring at?$"
+	.string "{RIVAL}: … ¿Qué estás mirando?$"
 

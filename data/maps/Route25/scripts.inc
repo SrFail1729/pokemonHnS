@@ -32,12 +32,12 @@ Route25_EventScript_MistyRematch::
     end
 
 Route25_Text_Misty:
-    .string "MISTY: I love the sunset here!\n"
-	.string "It gives me the courage to go on,\l"
-	.string "you know?\p"
-	.string "Right!\p"
-	.string "If you're ready for a real splash,\n"
-	.string "meet me at the FIGHTING DOJO!$"
+    .string "MISTY: ¡Me encanta el "
+	.string "atardecer\naquí! Me da "
+	.string "fuerzas para "
+	.string "seguir,\l¿sabes?\p¡Bien!\pSi "
+	.string "estás listo para un "
+	.string "buen\nchapuzón, ¡ven al DOJO DE\lCOMBATE!$"
 
 Route25_EventScript_Dudley::
 	trainerbattle_single TRAINER_DUDLEY Route25_Text_SchoolboyDudleySeen, Route25_Text_SchoolboyDudleyBeaten
@@ -184,31 +184,31 @@ Route25_EventScript_SuicuneMerge::
 	end
 	
 Route25_Text_Eusine1:
-	.string "EUSINE: Puff, puff...\n"
-	.string "I am... no match for you.\p"
-	.string "...As I predicted.\n"
-	.string "..........................\l"
-	.string "... Go ahead.\p"
-	.string "Since I met you in the BURNED TOWER\n"
-	.string "at ECRUTEAK CITY, I've sort of\l"
-	.string "known that SUICUNE would choose\l"
-	.string "you.$"
+	.string "EUSINE: Uf, uf...\nNo "
+	.string "soy... rival para "
+	.string "ti.\p...Como "
+	.string "predije.\n..........................\l... "
+	.string "Adelante.\pDesde que "
+	.string "te conocí en la\nTORRE "
+	.string "QUEMADA de CIUDAD\lIRIS, "
+	.string "supe que SUICUNE "
+	.string "te\lelegiría a ti.$"
 
 Route25_Text_Eusine2:
-	.string "Take a look at it!\p"
-	.string "SUICUNE is waiting for you!\n"
-	.string "It has been waiting for a battle\l"
-	.string "with a worthy trainer to whom it\l"
-	.string "can entrust itself.$"
+	.string "¡Míralo!\p¡SUICUNE te "
+	.string "está esperando!\nHa estado "
+	.string "esperando combatir con\lun "
+	.string "entrenador digno al que "
+	.string "poder\lconfiarse.$"
 
 Route25_Text_Eusine3:
-	.string "{PLAYER}...\n"
-	.string "You two are truly amazing...\p"
-	.string "I have never seen a battle this\n"
-	.string "intense!\l"
-	.string "I have no regrets...\p"
-	.string "Farewell, SUICUNE!\n"
-	.string "Farewell... {PLAYER}!$"
+	.string "{PLAYER}...\nLos dos "
+	.string "sois realmente "
+	.string "increíbles...\p¡Nunca "
+	.string "había visto un combate\ntan "
+	.string "intenso!\lNo me arrepiento "
+	.string "de nada...\p¡Adiós, "
+	.string "SUICUNE!\n¡Adiós... {PLAYER}!$"
 
 Route25_EventScript_Eusine::
 	msgbox Route25_Text_Eusine2, MSGBOX_NPC
@@ -372,126 +372,126 @@ Route25_Movement_MistyWalkToPlayerLeft:
 	step_end
 
 Route25_Text_MistyDate:
-	.string "MISTY: Aww! Why did you have to\n"
-	.string "show up and bug us now?\p"
-	.string "Do you know what they call\n"
-	.string "people like you?\p"
-	.string "Pests! You heard me right,\n"
-	.string "pest!\p"
-	.string "…\p"
-	.string "…Oh? Those BADGES you have…\n"
-	.string "Are they JOHTO GYM BADGES?\p"
-	.string "If you have eight, you must be\n"
-	.string "good.\p"
-	.string "OK, then. Come to CERULEAN GYM.\p"
-	.string "I'll be happy to take you on.\p"
-	.string "I'm MISTY, the GYM LEADER in\n"
-	.string "CERULEAN.$"
+	.string "MISTY: ¡Oh! ¿Por qué tenías "
+	.string "que\naparecer y molestarnos "
+	.string "ahora?\p¿Sabes cómo llaman "
+	.string "a la gente\ncomo tú?\p¡Pesados! "
+	.string "¡Lo has oído "
+	.string "bien,\npesado!\p…\p…¿Oh? "
+	.string "Esas MEDALLAS que tienes…\n¿Son "
+	.string "de GIMNASIO de JOHTO?\pSi "
+	.string "tienes ocho, debes de "
+	.string "ser\nbueno.\pVale, entonces. "
+	.string "Ven al GIMNASIO\nCELESTE.\pEstaré "
+	.string "encantada de enfrentarme\na "
+	.string "ti.\pSoy MISTY, la LÍDER "
+	.string "DE GIMNASIO\nde CIUDAD "
+	.string "CELESTE.$"
 
 Route25_Text_SchoolboyDudleySeen:
-	.string "Beat the six of us trainers to\n"
-	.string "win a fabulous prize!\p"
-	.string "Think you've got what it takes?$"
+	.string "¡Gana a los seis entrenadores "
+	.string "y\nganarás un premio "
+	.string "fabuloso!\p¿Crees que podrás?$"
 
 Route25_Text_SchoolboyDudleyBeaten:
-	.string "Whoo! Good stuff.$"
+	.string "¡Guau! Buen trabajo.$"
 
 Route25_Text_SchoolboyDudleyAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Hice lo que pude.\nNo "
+	.string "me arrepiento de nada.$"
 
 Route25_Text_LassEllenSeen:
-	.string "I'm second.\n"
-	.string "Now it's serious!$"
+	.string "Soy la segunda.\n¡Ahora "
+	.string "va en serio!$"
 
 Route25_Text_LassEllenBeaten:
-	.string "How could I lose?$"
+	.string "¿Cómo he podido perder?$"
 
 Route25_Text_LassEllenAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Hice lo que pude.\nNo "
+	.string "me arrepiento de nada.$"
 
 Route25_Text_SchoolboyJoeSeen:
-	.string "Here's No. 3!\n"
-	.string "I won't be easy.$"
+	.string "¡Aquí está el nº 3!\nNo "
+	.string "te lo pondré fácil.$"
 
 Route25_Text_SchoolboyJoeBeaten:
-	.string "Ow! Stomped flat!$"
+	.string "¡Ay! ¡Aplastado!$"
 
 Route25_Text_SchoolboyJoeAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Hice lo que pude.\nNo "
+	.string "me arrepiento de nada.$"
 
 Route25_Text_LassLauraSeen:
-	.string "I'm No. 4!\n"
-	.string "Getting tired?$"
+	.string "¡Soy la nº 4!\n¿Te "
+	.string "estás cansando?$"
 
 Route25_Text_LassLauraBeaten:
-	.string "I lost too…$"
+	.string "Yo también he perdido…$"
 
 Route25_Text_LassLauraAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Hice lo que pude.\nNo "
+	.string "me arrepiento de nada.$"
 
 Route25_Text_CamperLloydSeen:
-	.string "OK! I'm No. 5.\n"
-	.string "I'll stomp you!$"
+	.string "Vale. Soy el nº "
+	.string "5.\n¡Te voy a aplastar!$"
 
 Route25_Text_CamperLloydBeaten:
-	.string "Whoa! Too much.$"
+	.string "¡Guau! Demasiado.$"
 
 Route25_Text_CamperLloydAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Hice lo que pude.\nNo "
+	.string "me arrepiento de nada.$"
 
 Route25_Text_LassShannonSeen:
-	.string "I'm the last in line, but I tell\n"
-	.string "you, I'm tough!$"
+	.string "¡Soy la última de la fila, "
+	.string "pero te\ndigo que soy dura!$"
 
 Route25_Text_LassShannonBeaten:
-	.string "You're kidding.$"
+	.string "Estás de broma.$"
 
 Route25_Text_LassShannonAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Hice lo que pude.\nNo "
+	.string "me arrepiento de nada.$"
 
 Route25_Text_SupernerdPatSeen:
-	.string "Mufufufu…\p"
-	.string "I have nothing to do with the\n"
-	.string "six-pack trainers.\p"
-	.string "I waited here to beat you when\n"
-	.string "you were tired out by all the\l"
-	.string "battles.$"
+	.string "Mufufufu…\pNo tengo nada "
+	.string "que ver con los\nentrenadores "
+	.string "del grupo de seis.\pEsperé "
+	.string "aquí para ganarte "
+	.string "cuando\nestuvieras cansado "
+	.string "de tantos\lcombates.$"
 
 Route25_Text_SupernerdPatBeaten:
-	.string "Aren't you tired at all?$"
+	.string "¿Es que no estás nada cansado?$"
 
 Route25_Text_SupernerdPatAfter:
-	.string "I'm sorry… I won't cheat\n"
-	.string "anymore…$"
+	.string "Lo siento… No volveré "
+	.string "a hacer\ntrampas…$"
 
 Route25_Text_CooltrainerKevinNugget:
-	.string "You took on one more battle than\n"
-	.string "you expected, but you won\l"
-	.string "anyway.\p"
-	.string "As promised, you win a prize.$"
+	.string "Has hecho un combate más "
+	.string "de lo\nque esperabas, pero "
+	.string "has ganado\ligual.\pComo "
+	.string "prometí, ganas un premio.$"
 
 Route25_Text_CooltrainerKevinSeen:
-	.string "But after seeing how you battle,\n"
-	.string "I want to see how I'll fare.\p"
-	.string "How about it? Let me take you\n"
-	.string "on.$"
+	.string "Pero al ver cómo "
+	.string "combates,\nquiero ver qué "
+	.string "tal lo hago yo.\p¿Qué te "
+	.string "parece? Déjame\nenfrentarme a ti.$"
 
 Route25_Text_CooltrainerKevinBeaten:
-	.string "I've never had a battle this\n"
-	.string "good!$"
+	.string "¡Nunca había tenido "
+	.string "un combate\ntan bueno!$"
 
 Route25_Text_CooltrainerKevinAfter:
-	.string "That was a great battle!\p"
-	.string "You and your POKéMON are truly\n"
-	.string "outstanding!$"
+	.string "¡Ha sido un combate "
+	.string "genial!\p¡Tú y tus POKéMON "
+	.string "sois realmente\nexcepcionales!$"
 
 Route25_Text_BillsHouseSign:
-	.string "SEA COTTAGE\n"
-	.string "BILL'S HOUSE$"
+	.string "CASA DE LA "
+	.string "PLAYA\nCASA DE BILL$"
 

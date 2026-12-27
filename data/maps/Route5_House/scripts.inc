@@ -19,16 +19,16 @@ Route5_House_EventScript_Woman::
 	end
 
 Route5_House_Text_Granny1:
-	.string "Eeyaaaah!\p"
-	.string "I sense a sinister shadow\n"
-	.string "hovering over you.\l"
-	.string "Take this to ward it off!$"
+	.string "¡Iyaaaaah!\pPercibo "
+	.string "una sombra siniestra\nsobre "
+	.string "ti.\l¡Toma esto para "
+	.string "ahuyentarla!$"
 
 Route5_House_Text_Granny2:
-	.string "You were in mortal danger, but\n"
-	.string "you're protected now.$"
+	.string "Estabas en peligro de muerte,\npero "
+	.string "ahora estás protegido.$"
 
 Route5_House_Text_Woman:
-	.string "My grandma is into warding off what\n"
-	.string "she believes to be evil spirits.\p"
-	.string "I'm sorry that she startled you.$"
+	.string "A mi abuela le gusta ahuyentar "
+	.string "lo\nque cree que son espíritus "
+	.string "malvados.\pSiento que te haya asustado.$"

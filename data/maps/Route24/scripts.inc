@@ -120,59 +120,59 @@ Route24_Movement_GruntLeave:
 	step_end
 
 Route24_Text_RocketSeen:
-	.string "Hey, kid! Me am a TEAM ROCKET\n"
-	.string "member kind of guy!\p"
-	.string "Come from another country, a\n"
-	.string "trainer number one, me!\p"
-	.string "Think I did, if stop the energy,\n"
-	.string "be big panic for here people!\p"
-	.string "Secret it is my mission, so tell\n"
-	.string "you I not!\p"
-	.string "But! If win you do versus me, a\n"
-	.string "man I be and mine secret to you\l"
-	.string "I tell.\p"
-	.string "Hey, kid! Battle begin we do!$"
+	.string "¡Eh, niño! ¡Yo ser un "
+	.string "miembro\ndel TEAM ROCKET!\p¡Venir "
+	.string "de otro país, yo\nentrenador "
+	.string "número uno!\p¡Pensar yo, si "
+	.string "parar la energía,\nhaber "
+	.string "gran pánico para la gente\lde "
+	.string "aquí!\p¡Secreta ser mi misión, "
+	.string "así que\nyo no decírtela!\p¡Pero! "
+	.string "Si tú ganar contra mí,\nyo "
+	.string "ser un hombre y mi secreto\la "
+	.string "ti decir.\p¡Eh, niño! ¡Combate "
+	.string "empezar!$"
 
 Route24_Text_RocketBeaten:
-	.string "Ayieeeh! No, no, no, believe it\n"
-	.string "I can't!\p"
-	.string "Strong very much be you! Match\n"
-	.string "I am not to you!$"
+	.string "¡Ayieeeh! ¡No, no, no, "
+	.string "yo no\npoder creerlo!\p¡Tú "
+	.string "ser muy fuerte! ¡Yo no "
+	.string "ser\nrival para ti!$"
 
 Route24_Text_RocketAfter:
-	.string "OK. Tell you mine secret will I?\n"
-	.string "MACHINE PART steal by me, hide it\l"
-	.string "I did in GYM of the CERULEAN.\p"
-	.string "Inside water put it I did. Look\n"
-	.string "for in water center of GYM at.\p"
-	.string "But you forget me not!\p"
-	.string "Beat you for sure will TEAM\n"
-	.string "ROCKET.\p"
-	.string "Come from JOHTO will they, mine\n"
-	.string "friends, yes. Will revenge they\l"
-	.string "are.$"
+	.string "Vale. ¿Yo decirte mi "
+	.string "secreto?\nMAQUINARIA robar "
+	.string "yo, esconderla\len el "
+	.string "GIMNASIO de CIUDAD "
+	.string "CELESTE.\pDentro del agua "
+	.string "ponerla yo.\nBuscar en el "
+	.string "centro del agua\ldel "
+	.string "GIMNASIO.\p¡Pero tú no "
+	.string "olvidarme!\p¡Seguro que "
+	.string "TEAM ROCKET ganarte!\p¡Venir "
+	.string "de JOHTO ellos, mis\namigos, sí. Vengarse ellos.$"
 
 Route24_Text_RocketDisappears:
-	.string "…\p"
-	.string "You say what? TEAM ROCKET bye-\n"
-	.string "bye a go-go? Broken it is says\l"
-	.string "you?\p"
-	.string "Oh, no! Should I do what now on\n"
-	.string "from, me?$"
+	.string "…\p¿Qué tú decir? "
+	.string "¿TEAM ROCKET\nadiós "
+	.string "a go-go? ¿Roto "
+	.string "estar,\ldices "
+	.string "tú?\p¡Oh, no! ¿Qué "
+	.string "deber hacer yo\nahora?$"
 
 
 
 Route24_Text_Woman:
-	.string "Isn't it a lovely view?$"
+	.string "¿A que es una vista preciosa?$"
 Route24_Text_Man:
-	.string "I could stay here all day.$"
+	.string "Podría quedarme aquí todo el día.$"
 
 Route24_Text_WomanRocket:
-	.string "Nobody pushes me!$"
+	.string "¡Nadie me empuja!$"
 Route24_Text_ManRocket:
-	.string "Nobody pushes my girlfriend!$"
+	.string "¡Nadie empuja a mi novia!$"
 
 Route24_Text_WomanAfterRocket:
-	.string "What was that all about?$"
+	.string "¿Qué ha sido todo eso?$"
 Route24_Text_ManAfterRocket:
-	.string "Was that a ROCKET?$"
+	.string "¿Eso era un ROCKET?$"

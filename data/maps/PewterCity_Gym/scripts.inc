@@ -37,65 +37,65 @@ PewterCity_Gym_EventScript_Brock_Defeated::
 
 
 PewterCity_Gym_Text_Brock_Intro:
-	.string "BROCK: Wow, it's not often that we get a\n"
-	.string "challenger from JOHTO.\p"
-	.string "I'm BROCK, the PEWTER GYM LEADER.\p"
-	.string "I'm an expert on ROCK-type POKéMON.\p"
-	.string "My POKéMON are impervious to most\n"
-	.string "physical attacks. You'll have a hard\l"
-	.string "time inflicting any damage.\p"
-	.string "Come on!$"
+	.string "BROCK: Vaya, no es frecuente que nos\n"
+	.string "llegue un aspirante de JOHTO.\p"
+	.string "Soy BROCK, LÍDER de este GIMNASIO.\p"
+	.string "Soy experto en POKéMON de tipo ROCA.\p"
+	.string "Mis POKéMON son inmunes a la mayoría\n"
+	.string "de los ataques físicos. Te costará\l"
+	.string "mucho infligirles daño.\p"
+	.string "¡Vamos!$"
 
 PewterCity_Gym_Text_Brock_WinLoss:
-	.string "BROCK: Your POKéMON's powerful attacks\n"
-	.string "overcame my rock-hard defense…\p"
-	.string "You're stronger than I expected…\p"
-	.string "Go ahead--take this BADGE.$"
+	.string "BROCK: Los potentes ataques de tus\n"
+	.string "POKéMON superaron mi defensa pétrea…\p"
+	.string "Eres más fuerte de lo que esperaba…\p"
+	.string "Adelante, toma esta MEDALLA.$"
 
 PewterCity_Gym_Text_ReceivedBoulderBadge:
-	.string "{PLAYER} received BOULDERBADGE.$"
+	.string "¡{PLAYER} recibió la MEDALLA ROCA!$"
 
 PewterCity_Gym_Text_Brock_BoulderBadge:
-	.string "BROCK: {PLAYER}, thanks. I enjoyed\n"
-	.string "battling you, even though I am a bit\l"
-	.string "upset.\p"
-	.string "That BOULDERBADGE will make your\n"
-	.string "POKéMON even more powerful.$"
+	.string "BROCK: {PLAYER}, gracias. Me gustó\n"
+	.string "combatir contigo, aunque estoy algo\l"
+	.string "molesto.\p"
+	.string "La MEDALLA ROCA hará que tus POKéMON\n"
+	.string "sean aún más poderosos.$"
 
 PewterCity_Gym_Text_Brock_FightDone:
-	.string "BROCK: The world is huge. There are\n"
-	.string "still many strong trainers like you.\p"
-	.string "Just wait and see. I'm going to become\n"
-	.string "a lot stronger too.$"
+	.string "BROCK: El mundo es enorme. Aún hay\n"
+	.string "muchos entrenadores fuertes como tú.\p"
+	.string "Espera y verás. Yo también me haré\n"
+	.string "mucho más fuerte.$"
 
 PewterCity_Gym_Text_CamperJerry_Seen:
-	.string "The trainers of this GYM use ROCK-type\n"
-	.string "POKéMON.\p"
-	.string "The ROCK-type has high DEFENSE.\p"
-	.string "Battles could end up going a long time.\n"
-	.string "Are you ready for this?$"
+	.string "Los entrenadores de aquí usan\n"
+	.string "POKéMON de tipo ROCA.\p"
+	.string "El tipo ROCA tiene mucha DEFENSA.\p"
+	.string "Los combates pueden alargarse mucho.\n"
+	.string "¿Estás listo para esto?$"
 
 PewterCity_Gym_Text_CamperJerry_Beaten:
-	.string "I have to win these battles…$"
+	.string "Tengo que ganar estos combates…$"
 
 PewterCity_Gym_Text_CamperJerry_AfterBattle:
-	.string "Hey, you! Trainer from JOHTO! BROCK is\n"
-	.string "tough. He'll punish you if you don't\l"
-	.string "take him seriously.$"
+	.string "¡Eh, tú! ¡Entrenador de JOHTO! BROCK\n"
+	.string "es duro. Te castigará si no te lo\l"
+	.string "tomas en serio.$"
 
 PewterCity_Gym_Text_Guide:
-	.string "Yo! CHAMP in making! You're really\n"
-	.string "rocking.\p"
-	.string "Are you battling the GYM LEADERS of\n"
-	.string "KANTO?\p"
-	.string "They're strong and dedicated people,\n"
-	.string "just like JOHTO's GYM LEADERS.$"
+	.string "¡Ey! ¡Campeón en ciernes! Lo estás\n"
+	.string "bordando.\p"
+	.string "¿Combates contra los LÍDERES de\n"
+	.string "de GIMNASIO de KANTO?\p"
+	.string "Son gente fuerte y entregada, igual\n"
+	.string "que los LÍDERES de JOHTO.$"
 
 PewterCity_Gym_Text_Guide_Win:
-	.string "Yo! CHAMP in making! That GYM didn't\n"
-	.string "give you much trouble.\p"
-	.string "The way you took charge was really\n"
-	.string "inspiring. I mean that seriously.$"
+	.string "¡Ey! ¡Campeón en ciernes! Ese\n"
+	.string "GIMNASIO no te dio problemas.\p"
+	.string "La forma en que tomaste el mando fue\n"
+	.string "inspiradora. Lo digo en serio.$"
 
 PewterCity_Gym_EventScript_GymGuy::
 	goto_if_set FLAG_DEFEATED_PEWTER_GYM, PewterCity_Gym_EventScript_GymGuyAfter
@@ -120,15 +120,15 @@ PewterCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 PewterCity_Gym_Text_GymStatue::
-    .string "PEWTER POKéMON GYM\n"
-    .string "LEADER: BROCK\p"
-	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+	.string "GIMNASIO POKéMON PLATEADA\n"
+	.string "LÍDER: BROCK\p"
+	.string "ENTRENADORES VENCEDORES:\n"
+	.string "AZUL, ROJO$"
 
 PewterCity_Gym_Text_GymStatuePlayerWon::
-    .string "PEWTER POKéMON GYM\n"
-    .string "LEADER: BROCK\p"
-    .string "WINNING TRAINERS:\n"
-	.string "BLUE, RED, {PLAYER}$"
+	.string "GIMNASIO POKéMON PLATEADA\n"
+	.string "LÍDER: BROCK\p"
+	.string "ENTRENADORES VENCEDORES:\n"
+	.string "AZUL, ROJO, {PLAYER}$"
 
 

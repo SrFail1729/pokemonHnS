@@ -87,36 +87,36 @@ MtMoon_Cave_Movement_SilverLeave:
 	step_end
 
 MtMoon_Cave_Text_Rival_Before:
-	.string "..................................\p"
-	.string "It's been a while, {PLAYER}.\p"
-	.string "…Since I lost to you, I thought about\n"
-	.string "what I was lacking with my POKéMON…\p"
-	.string "And we came up with an answer.\p"
-	.string "{PLAYER}, now we'll show you!$"
+	.string "..................................\pHa "
+	.string "pasado tiempo, {PLAYER}.\p…Desde que "
+	.string "perdí contra ti, he\npensado en lo "
+	.string "que les faltaba a\lmis POKéMON…\pY "
+	.string "hemos encontrado una respuesta.\p¡{PLAYER}, "
+	.string "ahora te lo\ndemostraremos!$"
 
 MtMoon_Cave_Text_Rival_Win:
-	.string "..................................\p"
-	.string "I thought I raised my POKéMON to be the\n"
-	.string "best they could be…\p"
-	.string "…But it still wasn't enough…$"
+	.string "..................................\pCreía "
+	.string "que había criado a mis\nPOKéMON "
+	.string "lo mejor posible…\p…Pero aún no "
+	.string "ha sido suficiente…$"
 
 MtMoon_Cave_Text_Rival_After:
-	.string "..................................\p"
-	.string "…You won, fair and square.\p"
-	.string "I admit it. But this isn't the end.\p"
-	.string "I'm going to be the greatest POKéMON\n"
-	.string "trainer ever.\p"
-	.string "Because these guys are behind me.\p"
-	.string "…Listen, {PLAYER}.\p"
-	.string "One of these days I'm going to prove\n"
-	.string "how good I am by beating you.$"
+	.string "..................................\p…Has "
+	.string "ganado limpiamente.\pLo admito. "
+	.string "Pero esto no es el fin.\pVoy "
+	.string "a ser el mejor entrenador\nPOKéMON "
+	.string "de todos.\pPorque estos chicos "
+	.string "me apoyan.\p…Escucha, "
+	.string "{PLAYER}.\pUn día de estos "
+	.string "demostraré lo\nbueno que soy "
+	.string "ganándote.$"
 
 MtMoon_Cave_Text_Rival_Loss:
-	.string "..................................\p"
-	.string "I've repaid my debt to you.\p"
-	.string "With my POKéMON, I'm going to beat the\n"
-	.string "CHAMPION and become the world's greatest\n"
-	.string "trainer.$"
+	.string "..................................\pTe "
+	.string "he devuelto la deuda.\pCon "
+	.string "mis POKéMON, voy a ganar "
+	.string "al\nCAMPEÓN y ser el mejor "
+	.string "entrenador\ldel mundo.$"
 
 MtMoon_Cave_Text_Sign:
-	.string "MT MOON SQUARE ->$"
+	.string "PLAZA DEL MONTE MOON ->$"

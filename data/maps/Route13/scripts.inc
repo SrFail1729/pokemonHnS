@@ -45,73 +45,73 @@ Route13_EventScript_DirectionsSign::
 	end
 
 Route13_Text_PokefanmAlexSeen:
-	.string "Bow down before my regal POKéMON!$"
+	.string "¡Inclínate ante mi regio POKéMON!$"
 
 Route13_Text_PokefanmAlexBeaten:
-	.string "How… How dare you mock royalty!$"
+	.string "¿Cómo osas burlarte de la realeza?$"
 
 Route13_Text_PokefanmAlexAfterBattle:
-	.string "Doesn't everyone wish to someday\n"
-	.string "be a king?$"
+	.string "¿Acaso no quiere todo el mundo\n"
+	.string "ser rey algún día?$"
 
 Route13_Text_PokefanmJoshuaSeen:
-	.string "Nihihi! Would you like to battle\n"
-	.string "my PIKACHU gang?$"
+	.string "¡Ji, ji, ji! ¿Quieres luchar\n"
+	.string "contra mi banda de PIKACHU?$"
 
 Route13_Text_PokefanmJoshuaBeaten:
-	.string "PI-PIKACHU!$"
+	.string "¡PI-PIKACHU!$"
 
 Route13_Text_PokefanmJoshuaAfterBattle:
-	.string "You look like you have many\n"
-	.string "POKéMON, but PIKACHU\l"
-	.string "is still the best.$"
+	.string "Parece que tienes muchos\n"
+	.string "POKéMON, pero PIKACHU\l"
+	.string "sigue siendo el mejor.$"
 
 Route13_Text_BirdKeeperPerrySeen:
-	.string "Agility is the key attribute of\n"
-	.string "bird POKéMON.$"
+	.string "La agilidad es la cualidad clave\n"
+	.string "de los POKéMON pájaro.$"
 
 Route13_Text_BirdKeeperPerryBeaten:
-	.string "You beat me with your speed…$"
+	.string "Me ganaste con tu velocidad…$"
 
 Route13_Text_BirdKeeperPerryAfterBattle:
-	.string "Your POKéMON are remarkably well-\n"
-	.string "trained.$"
+	.string "Tus POKéMON están muy bien\n"
+	.string "entrenados.$"
 
 Route13_Text_BirdKeeperBretSeen:
-	.string "Check out my POKéMON. Just look\n"
-	.string "at their coloring and their\l"
-	.string "plumage.$"
+	.string "Mira mis POKéMON. Fíjate en su\n"
+	.string "colorido y su\l"
+	.string "plumaje.$"
 
 Route13_Text_BirdKeeperBretBeaten:
-	.string "Shoot! Not good enough!$"
+	.string "¡Vaya! ¡No es suficiente!$"
 
 Route13_Text_BirdKeeperBretAfterBattle:
-	.string "If you groom them, POKéMON get\n"
-	.string "happy.$"
+	.string "Si los acicalas, los POKéMON se\n"
+	.string "ponen contentos.$"
 
 Route13_Text_HikerKennySeen:
-	.string "I should go to ROCK TUNNEL to get\n"
-	.string "myself an ONIX.$"
+	.string "Debería ir al TÚNEL ROCA a\n"
+	.string "buscarme un ONIX.$"
 
 Route13_Text_HikerKennyBeaten:
-	.string "I lost…$"
+	.string "He perdido…$"
 
 Route13_Text_HikerKennyAfterBattle:
-	.string "Geological features don't appear\n"
-	.string "to change.\p"
-	.string "But they actually change, little\n"
-	.string "by little.$"
+	.string "Parece que el relieve geológico\n"
+	.string "no cambia.\p"
+	.string "Pero en realidad cambia, poco\n"
+	.string "a poco.$"
 
 Route13_Text_TrainerTips:
-	.string "TRAINER TIPS\p"
-	.string "Look! Right there, at the left\n"
-	.string "side of the post.$"
+	.string "CONSEJOS\p"
+	.string "¡Mira! Justo ahí, a la izquierda\n"
+	.string "del poste.$"
 
 Route13_Text_Sign:
-	.string "ROUTE 13\p"
-	.string "NORTH TO SILENCE BRIDGE$"
+	.string "RUTA 13\p"
+	.string "AL NORTE, PUENTE SILENCIO$"
 
 Route13_Text_DirectionsSign:
-	.string "NORTH TO LAVENDER TOWN\p"
-	.string "WEST TO FUCHSIA CITY$"
+	.string "AL NORTE, PUEBLO LAVANDA\p"
+	.string "AL OESTE, CIUDAD FUCSIA$"
 

@@ -10,9 +10,9 @@ PalletTown_RedsHouse_2F_EventScript_PC::
 	end
 
 RedsHouse_Text_NES:
-	.string "{PLAYER} played the NES.\p"
-	.string "Better get going--no time to lose!$"
+	.string "{PLAYER} jugó a la NES.\p"
+	.string "¡Mejor ponerse en marcha!\n¡No hay tiempo que perder!$"
 
 RedsHouse_Text_PC:
-	.string "It looks like it hasn't been used\n"
-	.string "in a long time…$"
+	.string "Parece que no se ha usado en\n"
+	.string "mucho tiempo…$"

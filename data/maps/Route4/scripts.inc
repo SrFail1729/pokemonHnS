@@ -35,41 +35,41 @@ Route4_EventScript_Sign::
 	end
 
 Route4_Text_BirdKeeperHank_Seen:
-	.string "I'm raising my POKéMON. Want to battle\n"
-	.string "with me?$"
+	.string "Estoy criando a mis "
+	.string "POKéMON.\n¿Quieres combatir conmigo?$"
 
 Route4_Text_BirdKeeperHank_Beaten:
-	.string "Ack! I lost that one…$"
+	.string "¡Ay! He perdido…$"
 
 Route4_Text_BirdKeeperHank_AfterBattle:
-	.string "If you have a specific POKéMON that you\n"
-	.string "want to raise, put it out first, then\l"
-	.string "switch it right away.\p"
-	.string "That's how to do it.$"
+	.string "Si hay un POKéMON en concreto "
+	.string "que\nquieras criar, ponlo "
+	.string "primero y\lcámbialo "
+	.string "enseguida.\pAsí es como se hace.$"
 
 Route4_Text_PicnickerHope_Seen:
-	.string "I have a feeling that I can win.\p"
-	.string "Let's see if I'm right!$"
+	.string "Tengo la sensación de que "
+	.string "puedo\nganar.\p¡A ver si es verdad!$"
 
 Route4_Text_PicnickerHope_Beaten:
-	.string "Aww, you are too strong.$"
+	.string "Oh, eres demasiado fuerte.$"
 
 Route4_Text_PicnickerHope_AfterBattle:
-	.string "I heard CLEFAIRY appear at MT.MOON.\p"
-	.string "But where could they be?$"
+	.string "He oído que en el MONTE MOON\naparecen "
+	.string "CLEFAIRY.\p¿Pero dónde estarán?$"
 
 Route4_Text_PicnickerSharon_Seen:
-	.string "Um…\n"
-	.string "I…$"
+	.string "Em…\nYo…$"
+	.string ""
 
 Route4_Text_PicnickerSharon_Beaten:
 	.string "…$"
 
 Route4_Text_PicnickerSharon_AfterBattle:
-	.string "……I'll go train some more…$"
+	.string "……Iré a entrenar un poco más…$"
 
 Route4_Text_MtMoonSquareSign:
-	.string "MT.MOON NEW ENTRANCE\n"
-	.string "DUE TO CAVE-IN\p"
-	.string "WATCH YOUR STEP$"
+	.string "NUEVA ENTRADA AL MONTE "
+	.string "MOON\nPOR UN "
+	.string "DERRUMBE\pCUIDADO AL PASAR$"
 

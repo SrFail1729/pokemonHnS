@@ -17,15 +17,15 @@ PewterCity_PokemonCenter_EventScript_BugCatcher::
 	end
 
 PewterCity_PokemonCenter1F_Text_Teacher:
-	.string "…Yeah, and the GYM in CINNABAR's gone.\p"
-	.string "I was really amazed.\p"
-	.string "…Yes? I'm on the phone. Go away!$"
+	.string "…Sí, y el GIMNASIO de ISLA CANELA\nya no existe.\p"
+	.string "Me quedé realmente asombrado.\p"
+	.string "…¿Sí? Estoy al teléfono. ¡Vete!$"
 
 PewterCity_PokemonCenter1F_Text_Jigglypuff:
 	.string "JIGGLYPUFF: Puu pupuu.$"
 
 PewterCity_PokemonCenter1F_Text_BugCatcher:
-	.string "Most POKéMON get drowsy if they hear a\n"
-	.string "JIGGLYPUFF singing.\p"
-	.string "There are several moves that can be\n"
-	.string "used only while a POKéMON is asleep.$"
+	.string "Casi todos los POKéMON se adormecen\n"
+	.string "si oyen cantar a un JIGGLYPUFF.\p"
+	.string "Hay movimientos que solo pueden\n"
+	.string "usarse mientras un POKéMON duerme.$"

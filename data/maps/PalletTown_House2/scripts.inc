@@ -56,41 +56,41 @@ PalletTown_House2_EventScript_DaisyGrooming::
 	end
 
 PalletTown_House2_Text_Hello:
-	.string "DAISY: Hi! My kid brother is the\n"
-	.string "GYM LEADER in VIRIDIAN CITY.\p"
-	.string "But he goes out of town so\n"
-	.string "often, it causes problems for\l"
-	.string "the trainers.$"
+	.string "DAISY: ¡Hola! Mi hermano pequeño es\n"
+	.string "el LÍDER del GIMNASIO VERDE.\p"
+	.string "Pero sale de la ciudad tan a\n"
+	.string "menudo que causa problemas a\l"
+	.string "los entrenadores.$"
 
 PalletTown_House2_Text_OfferGrooming:
-	.string "DAISY: Hi! Good timing. I'm about\n"
-	.string "to have some tea.\p"
-	.string "Would you like to join me?\p"
-	.string "Oh, your POKéMON are a bit dirty.\p"
-	.string "Would you like me to groom one?$"
+	.string "DAISY: ¡Hola! Buen momento. Estaba a\n"
+	.string "punto de tomar un té.\p"
+	.string "¿Quieres acompañarme?\p"
+	.string "Oh, tus POKéMON están algo sucios.\p"
+	.string "¿Quieres que acicale a uno?$"
 
 PalletTown_House2_Text_WhichMon:
-	.string "DAISY: Which one should I groom?$"
+	.string "DAISY: ¿A cuál debería acicalar?$"
 
 PalletTown_House2_Text_Alright:
-	.string "DAISY: OK, I'll get it looking\n"
-	.string "nice in no time.$"
+	.string "DAISY: Vale, lo dejaré bien guapo\n"
+	.string "en un momento.$"
 
 PalletTown_House2_Text_AllDone:
-	.string "DAISY: There you go! All done.\p"
-	.string "See? Doesn't {STR_VAR_1} look\n"
-	.string "nice?\p"
-	.string "It's such a cute POKéMON.$"
+	.string "DAISY: ¡Ya está! Todo listo.\p"
+	.string "¿Ves? ¿A que {STR_VAR_1} se ve\n"
+	.string "bien?\p"
+	.string "Es un POKéMON tan mono.$"
 
 PalletTown_House2_Text_AlreadyGroomed:
-	.string "DAISY: I always have tea around\n"
-	.string "this time. Come join me.$"
+	.string "DAISY: Siempre tomo té sobre esta\n"
+	.string "hora. Ven a acompañarme.$"
 
 PalletTown_House2_Text_Refused:
-	.string "DAISY: You don't want to have one\n"
-	.string "groomed?\p"
-	.string "OK, we'll just have tea.$"
+	.string "DAISY: ¿No quieres que acicale a\n"
+	.string "ninguno?\p"
+	.string "Vale, tomaremos solo el té.$"
 
 PalletTown_House2_Text_CantGroomEgg:
-	.string "DAISY: Oh, sorry. I honestly can't\n"
-	.string "groom an EGG.$"
+	.string "DAISY: Oh, perdona. Sinceramente, no\n"
+	.string "puedo acicalar un HUEVO.$"

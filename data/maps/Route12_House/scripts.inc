@@ -27,24 +27,24 @@ Route12_House_EventScript_SuperRodGot::
 	end
 
 Route12_House_Text_OfferSuperRod:
-	.string "I'm the FISHING GURU's younger\n"
-	.string "brother.\p"
-	.string "I can see that you like fishing.\p"
-	.string "There's no doubt in my mind at\n"
-	.string "all!\p"
-	.string "So? I know I'm right.$"
+	.string "Soy el hermano menor del GURÚ\n"
+	.string "DE LA PESCA.\p"
+	.string "Veo que te gusta pescar.\p"
+	.string "¡No tengo la menor duda de\n"
+	.string "ello!\p"
+	.string "¿Y bien? Sé que tengo razón.$"
 
 Route12_House_Text_GiveSuperRod:
-	.string "Yes, yes. Just as I thought!\p"
-	.string "Here, fishing fan! Take this--\n"
-	.string "it's a SUPER ROD.$"
+	.string "Sí, sí. ¡Tal como pensaba!\p"
+	.string "¡Toma, aficionado a la pesca!\n"
+	.string "Es una SUPERCAÑA.$"
 
 Route12_House_Text_GaveSuperRod:
-	.string "Try your hand at fishing wherever\n"
-	.string "there is water.\p"
-	.string "Remember--you can catch different\n"
-	.string "POKéMON using different RODS.$"
+	.string "Prueba a pescar dondequiera que\n"
+	.string "haya agua.\p"
+	.string "Recuerda: con distintas CAÑAS\n"
+	.string "puedes pescar POKéMON distintos.$"
 
 Route12_House_Text_DontWantSuperRod:
-	.string "Huh? My own eyes deceived me?$"
+	.string "¿Eh? ¿Me engañaron mis ojos?$"
 

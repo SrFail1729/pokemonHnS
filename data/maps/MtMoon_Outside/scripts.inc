@@ -102,20 +102,20 @@ MtMoon_Outside_Movement_Jirachi:
 	step_end
 
 MtMoon_Outside_Text_WhiteRockTouchIt:
-	.string "An unusual white rock.\n"
-	.string "The color reminds you of the moon.\p"
-	.string "Touch it?$"
+	.string "Una extraña roca "
+	.string "blanca.\nSu color te "
+	.string "recuerda a la luna.\p¿Tocarla?$"
 
 MtMoon_Outside_Text_WhiteRockTouchDay:
-	.string "{PLAYER} touched the unusual rock.\n"
-	.string "..........................\l"
-	.string "..........................\l"
-	.string "But nothing happened.$"
+	.string "{PLAYER} tocó la extraña "
+	.string "roca.\n..........................\l..........................\lPero "
+	.string "no pasó nada.$"
+	.string ""
 
 MtMoon_Outside_Text_WhiteRockTouchNight:
-	.string "{PLAYER} touched the unusual rock.\n"
-	.string "..........................\l"
-	.string "..........................$"
+	.string "{PLAYER} tocó la extraña roca.\n..........................\l..........................$"
+	.string ""
+	.string ""
 
 MtMoon_Outside_EventScript_Jirachi::
 	lock
@@ -142,12 +142,12 @@ MtMoon_Outside_EventScript_JirachiRan::
 
 
 MtMoon_Outside_Text_DontLitterSign:
-	.string "MT.MOON SQUARE\n"
-	.string "DON'T LITTER$"
+	.string "PLAZA DEL MONTE "
+	.string "MOON\nPROHIBIDO TIRAR BASURA$"
 
 MtMoon_Outside_Text_Jirachi:
-    .string "JIRACHI: Chi!$"
+    .string "JIRACHI: ¡Chi!$"
 
 MtMoon_Outside_Text_Clefairy:
-    .string "CLEFAIRY: Pi pippippi!$"
+    .string "CLEFAIRY: ¡Pi pippippi!$"
 
