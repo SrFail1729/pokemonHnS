@@ -826,10 +826,10 @@ NewBarkTown_Lab_Text_ElmGiveEverstone1:
 	.string "de nuestro agradecimiento.$"
 
 NewBarkTown_Lab_Text_ElmGiveEverstone2:
-	.string "Es una PIEDRAETERNA.\p"
+	.string "Es una PIEDRA ETERNA.\p"
 	.string "Algunas especies de POKéMON\n"
 	.string "evolucionan a cierto nivel.\p"
-	.string "Un POKéMON con la PIEDRAETERNA\n"
+	.string "Un POKéMON con la PIEDRA ETERNA\n"
 	.string "no evolucionará.\p"
 	.string "Dásela a un POKéMON que no\n"
 	.string "quieras que evolucione.$"

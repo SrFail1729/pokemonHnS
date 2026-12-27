@@ -137,9 +137,9 @@ Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo:
 	.string "earth the AQUAS were up to.$"
 
 Route119_WeatherInstitute_1F_Text_TakeRestInBed:
-	.string "There's a bed…\n"
-	.string "Let's take a rest.$"
+	.string "Hay una cama…\n"
+	.string "Descansemos un rato.$"
 
 Route119_WeatherInstitute_1F_Text_TakeRestInBed_PokecenterChallenge:
-	.string "Sorry, you are playing with\n"
-	.string "the POKéCENTER challenge!$"
+	.string "Perdona, estás jugando con el\n"
+	.string "reto del CENTRO POKéMON!$"

@@ -579,20 +579,20 @@ BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge:
 	.string "you will be disqualified.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLv50:
-	.string "They're the results of the last\n"
-	.string "NORMAL LVL SINGLE BATTLE Tournament.$"
+	.string "Son los resultados del último\n"
+	.string "torneo individual de nivel normal.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLv50:
-	.string "They're the results of the last\n"
-	.string "NORMAL LVL DOUBLE BATTLE Tournament.$"
+	.string "Son los resultados del último\n"
+	.string "torneo doble de nivel normal.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLvOpen:
-	.string "They're the results of the last\n"
-	.string "HARD LVL SINGLE BATTLE Tournament.$"
+	.string "Son los resultados del último\n"
+	.string "torneo individual de nivel difícil.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLvOpen:
-	.string "They're the results of the last\n"
-	.string "HARD LVL DOUBLE BATTLE Tournament.$"
+	.string "Son los resultados del último\n"
+	.string "torneo doble de nivel difícil.$"
 
 BattleFrontier_BattleDomeLobby_Text_LastWinnerWasTough:
 	.string "Did you see it?\n"

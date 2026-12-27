@@ -438,20 +438,20 @@ BattleFrontier_ReceptionGate_Text_LevelModeInfo:
 	.string "two courses--NORMAL and HARD.$"
 
 BattleFrontier_ReceptionGate_Text_Level50Info:
-	.string "The NORMAL course is now open!\n"
-	.string "All POKéMON will be set to Lv. 50.\p"
-	.string "This course serves as the entry level\n"
-	.string "for battles at the BATTLE FRONTIER.\p"
-	.string "To begin, we hope you’ll challenge\n"
-	.string "this course.$"
+	.string "¡El nivel NORMAL ya está abierto!\n"
+	.string "Todos los POKéMON estarán al Nv. 50.\p"
+	.string "Este nivel sirve de introducción\n"
+	.string "a los combates del FRENTE BATALLA.\p"
+	.string "Para empezar, esperamos que\n"
+	.string "pruebes este nivel.$"
 
 BattleFrontier_ReceptionGate_Text_OpenLevelInfo:
-	.string "The HARD course is now open!\n"
-	.string "All POKéMON will be set to Lv. 50.\p"
-	.string "This course offers a greater challenge\n"
-	.string "for experienced trainers.\p"
-	.string "We encourage you to enter this course\n"
-	.string "if you seek a true challenge!$"
+	.string "¡El nivel DIFÍCIL ya está abierto!\n"
+	.string "Todos los POKéMON estarán al Nv. 50.\p"
+	.string "Este nivel ofrece un reto mayor\n"
+	.string "para entrenadores expertos.\p"
+	.string "Te animamos a entrar en este nivel\n"
+	.string "si buscas un verdadero desafío!$"
 
 BattleFrontier_ReceptionGate_Text_MonEntryInfo:
 	.string "Virtually any kind of POKéMON may take\n"

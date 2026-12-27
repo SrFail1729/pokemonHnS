@@ -2015,22 +2015,22 @@ MatchCall_BattlePyramidText14::
 	.string "See you again!$"
 
 MatchCall_Text_Mom1::
-	.string "MOM: Your father and you…\n"
-	.string "Everyone is captivated by POKéMON.\p"
-	.string "What is the charm of POKéMON?\p"
-	.string "Me?\n"
-	.string "I adore POKéMON that help me with\l"
-	.string "my everyday chores.$"
+	.string "MAMÁ: Tu padre y tú…\n"
+	.string "Todos estáis fascinados\ncon los POKéMON.\p"
+	.string "¿Qué tienen los POKéMON que\nos atrae tanto?\p"
+	.string "¿Yo?\n"
+	.string "Adoro a los POKéMON que me ayudan\l"
+	.string "con las tareas de casa.$"
 
 MatchCall_Text_Mom2::
-	.string "MOM: Hi, {PLAYER}!\n"
-	.string "Your father keeps himself locked\l"
-	.string "away in the PETALBURG GYM.\p"
-	.string "He comes home every so often.\n"
-	.string "But he goes back to the GYM when\l"
-	.string "he's eaten everything he can.\p"
-	.string "I'm guessing that losing to you\n"
-	.string "was a big blow to his pride!$"
+	.string "MAMÁ: ¡Hola, {PLAYER}!\n"
+	.string "Tu padre se pasa el día encerrado\l"
+	.string "en el GIMNASIO de CIUDAD PETALIA.\p"
+	.string "Vuelve a casa de vez en cuando.\n"
+	.string "Pero en cuanto termina de comer,\l"
+	.string "vuelve al GIMNASIO.\p"
+	.string "Supongo que perder contra ti\n"
+	.string "le hirió el orgullo.$"
 
 MatchCall_Text_Mom3::
 	.string "MAMÁ: {PLAYER}…\n"

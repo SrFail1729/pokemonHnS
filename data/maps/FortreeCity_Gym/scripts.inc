@@ -254,16 +254,16 @@ FortreeCity_Gym_Text_ReceivedFeatherBadge:
 	.string "from WINONA.$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
-	.string "With the FEATHER BADGE, all POKéMON up\n"
-	.string "to LV 70, even those received through\l"
-	.string "trades, will obey your every command.\p"
-	.string "You will also be able to use\n"
-	.string "the HM move FLY outside of battle,\p"
-	.string "even if the POKéMON does not know it.\p"
-	.string "The only requirement is that the\n"
-	.string "POKéMON has to be a FLYING TYPE.\p"
-	.string "And this…\n"
-	.string "This is a gift from me.$"
+	.string "Con la MEDALLA PLUMA, todos los\n"
+	.string "POKéMON de hasta Nv. 70, incluso los\l"
+	.string "de intercambio, te obedecerán.\p"
+	.string "También podrás usar el movimiento\n"
+	.string "MO VUELO fuera de combate,\p"
+	.string "aunque el POKéMON no lo conozca.\p"
+	.string "El único requisito es que el\n"
+	.string "POKéMON sea de tipo VOLADOR.\p"
+	.string "Y esto…\n"
+	.string "Es un regalo mío.$"
 
 FortreeCity_Gym_Text_ExplainAerialAce:
 	.string "TM40 contains AERIAL ACE.\p"

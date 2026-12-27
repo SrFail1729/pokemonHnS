@@ -70,12 +70,12 @@ SSTidalRooms_EventScript_Naomi::
 	end
 	
 SSTidalRooms_Text_TakeRestOnBed_PokecenterChallenge:
-	.string "Sorry, you are playing with\n"
-	.string "the POKéCENTER challenge!$"
+	.string "Perdona, estás jugando con el\n"
+	.string "reto del CENTRO POKéMON!$"
 
 SSTidalRooms_Text_TakeRestOnBed:
-	.string "There's a bed…\n"
-	.string "Let's take a rest.$"
+	.string "Hay una cama…\n"
+	.string "Descansemos un rato.$"
 
 SSTidalRooms_Text_ColtonIntro:
 	.string "I often sail to LILYCOVE CITY.\p"

@@ -552,21 +552,21 @@ const u8 gText_EggWillHatchSoon[] = _("Se mueve de vez en cuando.\nDebería eclo
 const u8 gText_EggAboutToHatch[] = _("Hace ruidos.\n¡Está a punto de eclosionar!");
 const u8 gText_EggReadyToHatch_Nuzlocke[] = _("¡Listo para eclosionar, pero lo\nbloquea el encuentro Nuzlocke!");
 const u8 gText_HMMovesCantBeForgotten2[] = _("Los movimientos MO no se\npueden olvidar ahora.");
-const u8 gText_XNatureMetAtYZ[] = _("{DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07} naturaleza,\n" "encontrado al {LV_2}{DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01},\n{DYNAMIC 0x00}{DYNAMIC 0x04}{DYNAMIC 0x01}.");
+const u8 gText_XNatureMetAtYZ[] = _("{DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07} naturaleza,\n" "encontrado al Nv. {DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01},\n{DYNAMIC 0x00}{DYNAMIC 0x04}{DYNAMIC 0x01}.");
 
-const u8 gText_XNatureHatchedAtYZ[] = _("{DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07} naturaleza,\n" "eclosionado al {LV_2}{DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01},\n{DYNAMIC 0x00}{DYNAMIC 0x04}{DYNAMIC 0x01}.");
+const u8 gText_XNatureHatchedAtYZ[] = _("{DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07} naturaleza,\n" "eclosionado al Nv. {DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01},\n{DYNAMIC 0x00}{DYNAMIC 0x04}{DYNAMIC 0x01}.");
 
 const u8 gText_XNatureObtainedInTrade[] = _("{DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07} naturaleza,\n" "obtenido en un intercambio.");
 
-const u8 gText_XNatureFatefulEncounter[] = _("Naturaleza {DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07},\n" "obtenido en un encuentro\nfatídico al {LV_2}{DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01}.");
+const u8 gText_XNatureFatefulEncounter[] = _("Naturaleza {DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07},\n" "obtenido en un encuentro\nfatídico al Nv. {DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01}.");
 
-const u8 gText_XNatureProbablyMetAt[] = _("Naturaleza {DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07},\n" "probablemente encontrado\nal {LV_2}{DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01},\nen {DYNAMIC 0x00}{DYNAMIC 0x04}{DYNAMIC 0x01}.");
+const u8 gText_XNatureProbablyMetAt[] = _("Naturaleza {DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07},\n" "probablemente encontrado\nal Nv. {DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01},\nen {DYNAMIC 0x00}{DYNAMIC 0x04}{DYNAMIC 0x01}.");
 
 const u8 gText_XNature[] = _("Naturaleza {DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07}");
 
-const u8 gText_XNatureMetSomewhereAt[] = _("Naturaleza {DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07},\n" "encontrado en algún lugar\nal {LV_2}{DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01}.");
+const u8 gText_XNatureMetSomewhereAt[] = _("Naturaleza {DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07},\n" "encontrado en algún lugar\nal Nv. {DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01}.");
 
-const u8 gText_XNatureHatchedSomewhereAt[] = _("Naturaleza {DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07},\n" "salido del HUEVO en algún\nlugar al {LV_2}{DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01}.");
+const u8 gText_XNatureHatchedSomewhereAt[] = _("Naturaleza {DYNAMIC 0x00}{DYNAMIC 0x02}{DYNAMIC 0x01}{DYNAMIC 0x05}{DYNAMIC 0x06}{DYNAMIC 0x07},\n" "salido del HUEVO en algún\nlugar al Nv. {DYNAMIC 0x00}{DYNAMIC 0x03}{DYNAMIC 0x01}.");
 
 const u8 gText_OddEggFoundByCouple[] = _("Un extraño HUEVO POKéMON\nhallado por la pareja de la\nGUARDERÍA.");
 const u8 gText_PeculiarEggNicePlace[] = _("Un peculiar HUEVO POKéMON\nobtenido en un bonito lugar.");
@@ -897,7 +897,7 @@ const u8 gText_B4F[] = _("B4F");
 const u8 gText_Rooftop[] = _("AZOTEA");
 const u8 gText_ElevatorNowOn[] = _("Estás en:");
 const u8 gText_BP[] = _("PB");
-const u8 gText_EnergyPowder50[] = _("POLVOENERGÍA{CLEAR_TO 114}{FONT_SMALL}50");
+const u8 gText_EnergyPowder50[] = _("POLVO ENERGÍA{CLEAR_TO 114}{FONT_SMALL}50");
 const u8 gText_EnergyRoot80[] = _("RAÍZ ENERGÍA{CLEAR_TO 114}{FONT_SMALL}80");
 const u8 gText_HealPowder50[] = _("POL. CURACIÓN{CLEAR_TO 114}{FONT_SMALL}50");
 const u8 gText_RevivalHerb300[] = _("HIERBA REV.{CLEAR_TO 108}{FONT_SMALL}300");
@@ -1044,18 +1044,18 @@ const u8 gText_TrainerCloseBy[] = _("Ese ENTRENADOR está cerca.\n¡Habla con é
 const u8 gText_InParty[] = _("EN EL EQUIPO");
 const u8 gText_Number2[] = _("N.º ");
 const u8 gText_Ribbons[] = _("CINTAS"); // Unused
-const u8 gText_PokemonMaleLv[] = _("{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_RED WHITE GREEN}♂{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/{LV}{DYNAMIC 1}"); // Unused
-const u8 gText_PokemonFemaleLv[] = _("{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_GREEN WHITE BLUE}♀{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/{LV}{DYNAMIC 1}"); // Unused
-const u8 gText_PokemonNoGenderLv[] = _("{DYNAMIC 0}/{LV}{DYNAMIC 1}"); // Unused
+const u8 gText_PokemonMaleLv[] = _("{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_RED WHITE GREEN}♂{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/Nv{DYNAMIC 1}"); // Unused
+const u8 gText_PokemonFemaleLv[] = _("{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_GREEN WHITE BLUE}♀{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/Nv{DYNAMIC 1}"); // Unused
+const u8 gText_PokemonNoGenderLv[] = _("{DYNAMIC 0}/Nv{DYNAMIC 1}"); // Unused
 const u8 gText_Unknown[] = _("DESCONOCIDO");
 const u8 gText_Call[] = _("LLAMAR");
 const u8 gText_Check[] = _("MIRAR");
 const u8 gText_Cancel6[] = _("CANCELAR");
 const u8 gText_NumberIndex[] = _("N.º {DYNAMIC 0}");
 const u8 gText_RibbonsF700[] = _("CINTAS {DYNAMIC 0}");
-const u8 gText_PokemonMaleLv2[] = _("{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_RED WHITE GREEN}♂{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/{LV}{DYNAMIC 1}{DYNAMIC 2}"); // Unused
-const u8 gText_PokemonFemaleLv2[] = _("{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_GREEN WHITE BLUE}♀{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/{LV}{DYNAMIC 1}{DYNAMIC 2}"); // Unused
-const u8 gText_PokemonNoGenderLv2[] = _("{DYNAMIC 0}/{LV}{DYNAMIC 1}{DYNAMIC 2}"); // Unused
+const u8 gText_PokemonMaleLv2[] = _("{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_RED WHITE GREEN}♂{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/Nv{DYNAMIC 1}{DYNAMIC 2}"); // Unused
+const u8 gText_PokemonFemaleLv2[] = _("{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_GREEN WHITE BLUE}♀{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/Nv{DYNAMIC 1}{DYNAMIC 2}"); // Unused
+const u8 gText_PokemonNoGenderLv2[] = _("{DYNAMIC 0}/Nv{DYNAMIC 1}{DYNAMIC 2}"); // Unused
 const u8 gText_CombineFourWordsOrPhrases[] = _("Combina cuatro palabras o frases");
 const u8 gText_AndMakeYourProfile[] = _("y crea tu perfil.");
 const u8 gText_CombineSixWordsOrPhrases[] = _("Combina seis palabras o frases");
