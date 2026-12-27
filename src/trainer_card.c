@@ -1055,7 +1055,9 @@ static void PrintIdOnCard(void)
     }
     else
     {
-        xPos = GetStringCenterAlignXOffset(FONT_NORMAL, buffer, 96) + 120;
+        // ES: la caja gráfica TARJETA ENTRENADOR se ensanchó hasta x=152;
+        // el ID se centra en el hueco restante para no solaparse con ella.
+        xPos = GetStringCenterAlignXOffset(FONT_NORMAL, buffer, 80) + 152;
         top = 9;
     }
 

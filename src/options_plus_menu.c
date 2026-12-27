@@ -189,7 +189,7 @@ static const u8 *const OptionTextRight(u8 menuItem);
 static u8 MenuItemCount(void);
 static void DrawDescriptionText(void);
 static void DrawOptionMenuChoice(const u8 *text, u8 x, u8 y, u8 style, bool8 active);
-static void DrawChoices_Options_Four(const u8 *const *const strings, int selection, int y, bool8 active);
+static void DrawChoices_Options_Four(const u8 *const *const strings, int selection, int y, bool8 active, int left, int right);
 static void DrawChoices_Options_Six(const u8 *const *const strings, int selection, int y, bool8 active);
 static void ReDrawAll(void);
 static void DrawChoices_TextSpeed(int selection, int y);
@@ -1346,7 +1346,7 @@ static void DrawOptionMenuChoice(const u8 *text, u8 x, u8 y, u8 style, bool8 act
     DrawRightSideChoiceText(text, x, y+1, choosen, active);
 }
 
-static void DrawChoices_Options_Four(const u8 *const *const strings, int selection, int y, bool8 active)
+static void DrawChoices_Options_Four(const u8 *const *const strings, int selection, int y, bool8 active, int left, int right)
 {
     static const u8 choiceOrders[][3] =
     {
@@ -1360,11 +1360,14 @@ static void DrawChoices_Options_Four(const u8 *const *const strings, int selecti
     const u8 *order = choiceOrders[selection];
 
     styles[selection] = 1;
-    xMid = GetMiddleX(strings[order[0]], strings[order[1]], strings[order[2]]);
+    // Same centering as GetMiddleX, generalized to the [left, right] choice area.
+    xMid = left + (GetStringWidth(1, strings[order[0]], 0)
+                 - (GetStringWidth(1, strings[order[1]], 0) - (right - left))
+                 - GetStringWidth(1, strings[order[2]], 0)) / 2;
 
-    DrawOptionMenuChoice(strings[order[0]], 104, y, styles[order[0]], active);
+    DrawOptionMenuChoice(strings[order[0]], left, y, styles[order[0]], active);
     DrawOptionMenuChoice(strings[order[1]], xMid, y, styles[order[1]], active);
-    DrawOptionMenuChoice(strings[order[2]], GetStringRightAlignXOffset(1, strings[order[2]], 198), y, styles[order[2]], active);
+    DrawOptionMenuChoice(strings[order[2]], GetStringRightAlignXOffset(1, strings[order[2]], right), y, styles[order[2]], active);
 }
 
 static void DrawChoices_Options_Six(const u8 *const *const strings, int selection, int y, bool8 active)
@@ -1417,13 +1420,16 @@ static void ReDrawAll(void)
 }
 
 // Process Input functions ****SPECIFIC****
-static const u8 sText_Faster[] = _("MUY RÁPIDA");
+static const u8 sText_Faster[] = _("MUY RÁP.");
 static const u8 sText_Instant[] = _("INSTANTÁNEA");
 static const u8 *const sTextSpeedStrings[] = {gText_TextSpeedSlow, gText_TextSpeedMid, gText_TextSpeedFast, sText_Faster};
 static void DrawChoices_TextSpeed(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_MAIN_TEXTSPEED);
-    DrawChoices_Options_Four(sTextSpeedStrings, selection, y, active);
+    // Wider choice area than the default 104..198: the ES values
+    // (LENTA/MEDIA/RÁPIDA/MUY RÁP.) do not fit in 94px. The label
+    // VELOC. TEXTO ends at x=74, so starting at 88 keeps a clear gap.
+    DrawChoices_Options_Four(sTextSpeedStrings, selection, y, active, 88, 202);
 }
 
 static void DrawChoices_BattleScene(int selection, int y)
@@ -2029,7 +2035,7 @@ static const u8 *const sRunTypeStrings[] = {sText_No, sText_LR, sText_B, sText_B
 static void DrawChoices_Run_Type(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_BATTLE_RUN_TYPE);
-    DrawChoices_Options_Four(sRunTypeStrings, selection, y, active);
+    DrawChoices_Options_Four(sRunTypeStrings, selection, y, active, 104, 198);
 
     if (selection == 0)
     {

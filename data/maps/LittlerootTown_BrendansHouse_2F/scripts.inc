@@ -273,40 +273,40 @@ PlayersHouse_2F_EventScript_GameCube::
 	end
 
 PlayersHouse_2F_Text_ClockIsStopped:
-	.string "The clock is stopped…\p"
-	.string "Better set it and start it before\n"
-	.string "heading downstairs!$"
+	.string "El reloj está parado…\p"
+	.string "Será mejor ponerlo en hora y\n"
+	.string "en marcha antes de bajar.$"
 
 PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
-	.string "MOM: {PLAYER}, how do you like your\n"
-	.string "new room?\p"
-	.string "Good! Everything's put away neatly!\p"
-	.string "They finished moving everything in\n"
-	.string "downstairs, too.\p"
-	.string "POKéMON movers are so convenient!\p"
-	.string "Oh, you should make sure that\n"
-	.string "everything's all there on your desk.$"
+	.string "MAMÁ: {PLAYER}, ¿te gusta tu\n"
+	.string "nueva habitación?\p"
+	.string "¡Bien! ¡Todo está bien guardado!\p"
+	.string "También han terminado de meter\n"
+	.string "todo abajo.\p"
+	.string "¡Los de la mudanza POKéMON son\n"
+	.string "un encanto! Ah, comprueba que\n"
+	.string "está todo en tu escritorio.$"
 
 PlayersHouse_2F_Text_Notebook:
-	.string "{PLAYER} flipped open the notebook.\p"
-	.string "ADVENTURE RULE NO. 1\n"
-	.string "Open the MENU with START.\p"
-	.string "ADVENTURE RULE NO. 2\n"
-	.string "Record your progress with SAVE.\p"
-	.string "The remaining pages are blank…$"
+	.string "{PLAYER} abrió el cuaderno.\p"
+	.string "REGLA DE AVENTURA N.º 1\n"
+	.string "Abre el MENÚ con START.\p"
+	.string "REGLA DE AVENTURA N.º 2\n"
+	.string "Guarda tu progreso con GUARDAR.\p"
+	.string "El resto de páginas están en blanco…$"
 
 Common_Text_LookCloserAtMap:
-	.string "{PLAYER} took a closer look at the\n"
-	.string "REGION MAP.$"
+	.string "{PLAYER} miró más de cerca el\n"
+	.string "MAPA DE LA REGIÓN.$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
-	.string "It's a Nintendo GameCube.\p"
-	.string "A Game Boy Advance is connected to\n"
-	.string "serve as the Controller.$"
+	.string "Es una Nintendo GameCube.\p"
+	.string "Hay una Game Boy Advance conectada\n"
+	.string "para usarla como mando.$"
 
 Common_Text_ReceivedMon:
-	.string "{PLAYER} received {STR_VAR_1}!$"
+	.string "¡{PLAYER} recibió a {STR_VAR_1}!$"
 
 Common_Text_PartyIsFull:
-	.string "Whoa, wait. You can't carry any\n"
-	.string "more POKéMON.$"	
+	.string "Eh, espera. No puedes llevar\n"
+	.string "más POKéMON.$"	
