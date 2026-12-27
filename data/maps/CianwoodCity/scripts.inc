@@ -91,32 +91,32 @@ CianwoodCity_EventScript_ChucksWifeAlreadyHasFly::
 	end
 
 CianwoodCity_Text_ChucksWifeEasierToFly:
-	.string "You crossed the sea to get here?\p"
-	.string "That must have been hard.\p"
-	.string "It would be much easier if your\n"
-	.string "POKéMON knew how to FLY...$"
+	.string "¿Cruzaste el mar para llegar aquí?\p"
+	.string "Debe de haber sido duro.\p"
+	.string "Sería mucho más fácil si tu\n"
+	.string "Pokémon supiera VUELO...$"
 
 CianwoodCity_Text_ChucksWifeBeatChuck:
-	.string "But you can't use FLY without this\n"
-	.string "city's GYM BADGE.\p"
-	.string "If you beat the GYM LEADER here,\n"
-	.string "come see me.\p"
-	.string "I'll have a nice gift for you.$"
+	.string "Pero no puedes usar VUELO sin la\n"
+	.string "MEDALLA de esta ciudad.\p"
+	.string "Si vences al LÍDER de aquí,\n"
+	.string "ven a verme.\p"
+	.string "Tendré un bonito regalo para ti.$"
 
 CianwoodCity_Text_ChucksWifeGiveHM:
-	.string "That's CIANWOOD's GYM BADGE!\p"
-	.string "Then you should take this HM.$"
+	.string "¡Es la MEDALLA de CIUDAD ORQUÍDEA!\p"
+	.string "Entonces deberías llevarte esta MO.$"
 
 CianwoodCity_Text_ChucksWifeFlySpeech:
-	.string "Teach FLY to your POKéMON.\p"
-	.string "You will be able to FLY instantly\n"
-	.string "to anywhere you have visited.$"
+	.string "Enseña VUELO a tu Pokémon.\p"
+	.string "Podrás volar al instante\n"
+	.string "a cualquier sitio que hayas visitado.$"
 
 CianwoodCity_Text_ChucksWifeChubby:
-	.string "My husband lost to you, so he needs\n"
-	.string "to train harder.\p"
-	.string "That's good, since he was getting\n"
-	.string "a little chubby.$"
+	.string "Mi marido perdió contra ti, así que\n"
+	.string "debe entrenar más duro.\p"
+	.string "Me alegro, porque estaba\n"
+	.string "engordando un poco.$"
 
 CianwoodCity_EventScript_Youngster::
 	lock
@@ -127,8 +127,8 @@ CianwoodCity_EventScript_Youngster::
 	end
 
 CianwoodCity_Text_Youngster:
-	.string "If you use FLY, you can get back\n"
-	.string "to OLIVINE instantly.$"
+	.string "Si usas VUELO, podrás volver\n"
+	.string "a CIUDAD OLIVO al instante.$"
 
 CianwoodCity_EventScript_PokefanM::
 	lock
@@ -139,11 +139,11 @@ CianwoodCity_EventScript_PokefanM::
 	end
 
 CianwoodCity_Text_PokefanM:
-	.string "Boulders to the north of town can\n"
-	.string "be crushed.\p"
-	.string "They may be hiding something.\p"
-	.string "Your POKéMON could use ROCK SMASH\n"
-	.string "to break them.$"
+	.string "Las rocas al norte del pueblo\n"
+	.string "pueden romperse.\p"
+	.string "Quizá escondan algo.\p"
+	.string "Tu Pokémon podría usar GOLPE ROCA\n"
+	.string "para romperlas.$"
 
 CianwoodCity_EventScript_Lass::
 	lock
@@ -154,8 +154,8 @@ CianwoodCity_EventScript_Lass::
 	end
 
 CianwoodCity_Text_Lass:
-	.string "CHUCK, the GYM LEADER, spars with\n"
-	.string "his fighting POKéMON.$"
+	.string "ANÍBAL, el LÍDER, entrena con\n"
+	.string "sus Pokémon de lucha.$"
 
 CianwoodCity_EventScript_SuicuneTrigger::
 	lock
@@ -272,32 +272,32 @@ CianwoodCity_Movement_Eusine3:
 	step_end
 
 CianwoodCity_Text_EusineSuicune:
-	.string "EUSINE: Yo, {PLAYER}.\p"
-	.string "Wasn't that SUICUNE just now?\p"
-	.string "I only caught a quick glimpse, but\n"
-	.string "I thought I saw SUICUNE running on\l"
-	.string "the waves.\p"
-	.string "SUICUNE is beautiful and grand.\p"
-	.string "And it races through towns and\n"
-	.string "roads at simply awesome speeds.\p"
-	.string "It's wonderful…\p"
-	.string "I want to see SUICUNE up close…\p"
-	.string "I've decided.\p"
-	.string "I'll battle you as a trainer to\n"
-	.string "earn SUICUNE's respect!\p"
-	.string "Come on, {PLAYER}. Let's battle now!$"
+	.string "EUSINE: ¡Eh, {PLAYER}!\p"
+	.string "¿No era ese SUICUNE ahora mismo?\p"
+	.string "Solo lo vi un instante, pero\n"
+	.string "creí ver a SUICUNE corriendo\l"
+	.string "sobre las olas.\p"
+	.string "SUICUNE es hermoso y grandioso.\p"
+	.string "Y atraviesa pueblos y caminos\n"
+	.string "a una velocidad increíble.\p"
+	.string "Es maravilloso…\p"
+	.string "Quiero ver a SUICUNE de cerca…\p"
+	.string "Lo he decidido.\p"
+	.string "¡Combatiré contigo como entrenador\n"
+	.string "para ganarme su respeto!\p"
+	.string "¡Vamos, {PLAYER}! ¡A luchar!$"
 
 CianwoodCity_Text_EusineBeaten:
-	.string "I hate to admit it, but you win.$"
+	.string "Me duele admitirlo, pero has ganado.$"
 
 CianwoodCity_Text_EusineAfter:
-	.string "You're amazing, {PLAYER}!\p"
-	.string "No wonder POKéMON gravitate to you.\p"
-	.string "I get it now.\p"
-	.string "I'm going to keep searching for\n"
+	.string "¡Eres increíble, {PLAYER}!\p"
+	.string "No me extraña que te sigan.\p"
+	.string "Ahora lo entiendo.\p"
+	.string "Seguiré buscando a\n"
 	.string "SUICUNE.\p"
-	.string "I'm sure we'll see each other again.\p"
-	.string "See you around!$"
+	.string "Seguro que nos volveremos a ver.\p"
+	.string "¡Hasta la vista!$"
 
 CianwoodCity_EventScript_CitySign::
 	lock
@@ -307,8 +307,8 @@ CianwoodCity_EventScript_CitySign::
 	end
 
 CianwoodCity_Text_Sign:
-	.string "CIANWOOD CITY\p"
-	.string "A Port Surrounded by Rough Seas$"
+	.string "CIUDAD ORQUÍDEA\p"
+	.string "Un puerto rodeado de mares bravos$"
 
 CianwoodCity_EventScript_GymSign::
 	lock
@@ -318,9 +318,9 @@ CianwoodCity_EventScript_GymSign::
 	end
 
 CianwoodCity_Text_GymSign:
-	.string "CIANWOOD CITY POKéMON GYM\p"
-	.string "LEADER: CHUCK\p"
-	.string "His Roaring Fists Do the Talking$"
+	.string "GIMNASIO POKéMON DE CIUDAD ORQUÍDEA\p"
+	.string "LÍDER: ANÍBAL\p"
+	.string "Sus puños rugientes hablan por él$"
 
 CianwoodCity_EventScript_Pharmacy::
 	lock
@@ -330,9 +330,9 @@ CianwoodCity_EventScript_Pharmacy::
 	end
 
 CianwoodCity_Text_PharmacySign:
-	.string "500 Years of Tradition\p"
-	.string "CIANWOOD CITY PHARMACY\p"
-	.string "We Await Your Medicinal Queries$"
+	.string "500 años de tradición\p"
+	.string "FARMACIA DE CIUDAD ORQUÍDEA\p"
+	.string "Esperamos tus consultas médicas$"
 
 CianwoodCity_EventScript_CaveSign::
 	lock
@@ -350,10 +350,10 @@ CianwoodCity_EventScript_Engineer::
 	end
 
 CianwoodCity_Text_Safari:
-	.string "CLIFF EDGE CAVE\n"
-	.string "Road to the SAFARI ZONE.$"
+	.string "CUEVA ACANTILADO\n"
+	.string "Camino a la ZONA SAFARI.$"
 
 CianwoodCity_Text_Engineer:
-	.string "This path is under construction.\n"
-	.string "We're getting the new SAFARI ZONE\l"
-	.string "up and running!$"
+	.string "Este camino está en obras.\n"
+	.string "¡Estamos poniendo en marcha la\l"
+	.string "nueva ZONA SAFARI!$"

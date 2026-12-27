@@ -21,11 +21,11 @@ CianwoodGym_EventScript_Statue2::
 	end
 
 CianwoodGym_Text_GymStatue:
-	.string "CIANWOOD CITY POKéMON GYM$"
+	.string "GIMNASIO POKéMON DE CIUDAD ORQUÍDEA$"
 
 CianwoodGym_Text_GymStatueCertified:
-	.string "CIANWOOD CITY POKéMON GYM\p"
-	.string "CHUCK'S CERTIFIED TRAINERS:\n"
+	.string "GIMNASIO POKéMON DE CIUDAD ORQUÍDEA\p"
+	.string "ENTRENADORES CERTIFICADOS POR ANÍBAL:\n"
 	.string "{PLAYER}$"
 
 CianwoodGym_EventScript_Chuck::
@@ -82,10 +82,10 @@ CianwoodGym_EventScript_ChuckGotoDojo::
 	end
 
 CianwoodGym_Text_ChuckGotoDojo:
-	.string "WAHAHAHA {PLAYER}!\n"
-	.string "I'm in the middle of my training!\p"
-	.string "If you want another match, come to\n"
-	.string "the FIGHTING DOJO in SAFFRON!$"	
+	.string "¡GUJA, JA, JA, {PLAYER}!\n"
+	.string "¡Estoy en pleno entrenamiento!\p"
+	.string "Si quieres otro combate, ven al\n"
+	.string "DOJO LUCHA de CIUDAD AZAFRÁN!$"
 
 CianwoodGym_EventScript_ChuckAtDojo::
 	msgbox CianwoodGym_Text_ChuckAtDojo, MSGBOX_DEFAULT
@@ -94,8 +94,8 @@ CianwoodGym_EventScript_ChuckAtDojo::
 	end
 
 CianwoodGym_Text_ChuckAtDojo:
-	.string "I will see you at the DOJO!\n"
-	.string "WAHAHAHAHAHA$"
+	.string "¡Te veré en el DOJO!\n"
+	.string "¡GUJA, JA, JA, JA!$"
 
 CianwoodGym_EventScript_OlivineCheckMahog::
 	goto_if_set FLAG_DEFEATED_MAHOGANY_TOWN_GYM, CianwoodGym_EventScript_Chuck_Battle3
@@ -132,60 +132,60 @@ CianwoodGym_Movement_ChuckRight:
 	step_end
 
 CianwoodGym_Text_ChuckIntro1:
-	.string "WAHAHAH!\p"
-	.string "So you've come this far!\p"
-	.string "Let me tell you, I'm tough!\p"
-	.string "My POKéMON will crush stones and\n"
-	.string "shatter bones!\p"
-	.string "Watch this!$"
+	.string "¡GUJA, JA, JA!\p"
+	.string "¡Así que has llegado hasta aquí!\p"
+	.string "¡Te lo advierto, soy duro!\p"
+	.string "¡Mis Pokémon aplastan piedras y\n"
+	.string "rompen huesos!\p"
+	.string "¡Mira esto!$"
 
 CianwoodGym_Text_ChuckIntro2:
-	.string "CHUCK: Urggh!\n"
+	.string "ANÍBAL: ¡Urrg!\n"
 	.string "…\p"
-	.string "Oooarrgh!$"
+	.string "¡Uooargh!$"
 
 CianwoodGym_Text_ChuckIntro3:
-	.string "There! Scared now, are you?\p"
-	.string "What? It has nothing to do with\n"
-	.string "POKéMON?\p"
-	.string "That's true!\p"
-	.string "Come on. We shall do battle!$"
+	.string "¡Ahí tienes! ¿Asustado?\p"
+	.string "¿Qué? ¿Que eso no tiene nada que ver\n"
+	.string "con los Pokémon?\p"
+	.string "¡Es verdad!\p"
+	.string "¡Vamos! ¡A combatir!$"
 
 CianwoodGym_Text_ChuckLoss:
-	.string "Wha? Huh? I lost?\p"
-	.string "How about that!\n"
-	.string "You're worthy of STORMBADGE!$"
+	.string "¿Qué? ¿Eh? ¿He perdido?\p"
+	.string "¡Vaya!\n"
+	.string "¡Mereces la MEDALLA TORMENTA!$"
 
 CianwoodGym_Text_GetStormBadge:
-	.string "{PLAYER} received STORMBADGE.$"
+	.string "{PLAYER} recibió la MEDALLA TORMENTA.$"
 
 CianwoodGym_Text_ChuckBadgeSpeech:
-	.string "STORMBADGE makes all POKéMON up to\n"
-	.string "L70 obey, even traded ones.\p"
-	.string "It also lets your POKéMON use FLY\n"
-	.string "when you're not in a battle.\p"
-	.string "Here, take this too!$"
+	.string "La MEDALLA TORMENTA hace obedecer a\n"
+	.string "los Pokémon hasta el Nv. 70, incluso\p"
+	.string "los intercambiados. También permite\n"
+	.string "usar VUELO fuera de combate.\p"
+	.string "¡Toma esto también!$"
 
 CianwoodGym_Text_ChuckTMSpeech:
-	.string "That is FOCUS PUNCH.\p"
-	.string "It moves slow but deals huge\n"
-	.string "damage. Just don't get hit first!$"
+	.string "Eso es PUÑO CERTERO.\p"
+	.string "Es lento, pero hace mucho daño.\n"
+	.string "¡Que no te golpeen antes!$"
 
 CianwoodGym_Text_ChuckAfter:
-	.string "WAHAHAH! I enjoyed battling you!\p"
-	.string "But a loss is a loss!\p"
-	.string "From now on, I'm going to train\n"
-	.string "24 hours a day!$"
+	.string "¡GUJA, JA! ¡Me gustó luchar contigo!\p"
+	.string "¡Pero una derrota es una derrota!\p"
+	.string "¡Desde ahora entrenaré\n"
+	.string "24 horas al día!$"
 
 CianwoodGym_Text_ChuckRematch:
-	.string "WAHAHAH! JOHTO CHAMPION!\p"
-	.string "You've come back for more!\p"
-	.string "I see your skills have improved!\p"
-	.string "Ready to see who's stronger?$"
+	.string "¡GUJA, JA, JA! ¡CAMPEÓN DE JOHTO!\p"
+	.string "¡Has vuelto a por más!\p"
+	.string "¡Veo que has mejorado!\p"
+	.string "¿Vemos quién es más fuerte?$"
 
 CianwoodGym_Text_ChuckRematchDefeat:
-	.string "Wha? Huh? I lost?\n"
-	.string "Again?$"
+	.string "¿Qué? ¿Eh? ¿He perdido?\n"
+	.string "¿Otra vez?$"
 
 CianwoodGym_EventScript_Yoshi::
 	trainerbattle_single TRAINER_YOSHI CianwoodGym_Text_BlackbeltYoshiSeen, CianwoodGym_Text_BlackbeltYoshiBeaten
@@ -193,16 +193,16 @@ CianwoodGym_EventScript_Yoshi::
 	end
 
 CianwoodGym_Text_BlackbeltYoshiSeen:
-	.string "My POKéMON and I are bound togeth-\n"
-	.string "er by friendship.\p"
-	.string "Our bond will never be broken!$"
+	.string "Mi Pokémon y yo estamos unidos\n"
+	.string "por la amistad.\p"
+	.string "¡Nuestro vínculo nunca se romperá!$"
 
 CianwoodGym_Text_BlackbeltYoshiBeaten:
-	.string "This isn't real!$"
+	.string "¡Esto no puede ser!$"
 
 CianwoodGym_Text_BlackbeltYoshiAfter:
-	.string "You seem to have a strong bond\n"
-	.string "with your POKéMON too!$"
+	.string "¡Parece que tú también tienes un\n"
+	.string "fuerte vínculo con tus Pokémon!$"
 
 CianwoodGym_EventScript_Lao::
 	trainerbattle_single TRAINER_LAO CianwoodGym_Text_BlackbeltLaoSeen, CianwoodGym_Text_BlackbeltLaoBeaten
@@ -210,14 +210,14 @@ CianwoodGym_EventScript_Lao::
 	end
 
 CianwoodGym_Text_BlackbeltLaoSeen:
-	.string "We martial artists fear nothing!$"
+	.string "¡Los karatekas no tememos nada!$"
 
 CianwoodGym_Text_BlackbeltLaoBeaten:
-	.string "That's shocking!$"
+	.string "¡Eso es impactante!$"
 
 CianwoodGym_Text_BlackbeltLaoAfter:
-	.string "Fighting POKéMON are afraid of\n"
-	.string "psychics…$"
+	.string "Los Pokémon de lucha temen a\n"
+	.string "los psíquicos…$"
 
 
 CianwoodGym_EventScript_Nob::
@@ -226,14 +226,14 @@ CianwoodGym_EventScript_Nob::
 	end
 
 CianwoodGym_Text_BlackbeltNobSeen:
-	.string "Words are useless.\n"
-	.string "Let your fists do the talking!$"
+	.string "Las palabras no sirven.\n"
+	.string "¡Que hablen tus puños!$"
 
 CianwoodGym_Text_BlackbeltNobBeaten:
 	.string "…$"
 
 CianwoodGym_Text_BlackbeltNobAfter:
-	.string "I lost! I'm speechless!$"
+	.string "¡He perdido! ¡Me quedo sin palabras!$"
 
 CianwoodGym_EventScript_Lung::
 	trainerbattle_single TRAINER_LUNG CianwoodGym_Text_BlackbeltLungSeen, CianwoodGym_Text_BlackbeltLungBeaten
@@ -241,13 +241,13 @@ CianwoodGym_EventScript_Lung::
 	end
 
 CianwoodGym_Text_BlackbeltLungSeen:
-	.string "My raging fists will shatter your\n"
-	.string "POKéMON!$"
+	.string "¡Mis puños furiosos destrozarán a\n"
+	.string "tus Pokémon!$"
 
 CianwoodGym_Text_BlackbeltLungBeaten:
-	.string "I got shattered!$"
+	.string "¡Me han destrozado!$"
 
 CianwoodGym_Text_BlackbeltLungAfter:
-	.string "My POKéMON lost…\n"
-	.string "My… my pride is shattered…$"
+	.string "Mi Pokémon ha perdido…\n"
+	.string "Mi… mi orgullo está destrozado…$"
 

@@ -297,28 +297,28 @@ GoldenrodCity_TrainStation_Movement_SlideRight:
 	step_end
 
 GoldenrodMagnetTrainStation_Text_OfficerTrainHasntComeIn:
-    .string "The train hasn't come in…\p"
-    .string "I know! I'll carry the passengers\n"
-    .string "on my back!\p"
-    .string "That won't work.$"
+    .string "El tren no ha llegado…\p"
+    .string "¡Ya sé! ¡Llevaré a los pasajeros\n"
+    .string "a la espalda!\p"
+    .string "Eso no funcionará.$"
 
 GoldenrodMagnetTrainStation_Text_OfficerRightThisWay:
-    .string "May I see your rail PASS, please?\p"
-    .string "OK. Right this way, please.$"
+    .string "¿Puedo ver tu PASE, por favor?\p"
+    .string "Vale. Por aquí, por favor.$"
 
 GoldenrodMagnetTrainStation_Text_OfficerNoRailPass:
-    .string "Sorry. You don't have a rail PASS.$"
+    .string "Lo siento. No tienes un PASE.$"
 
 GoldenrodMagnetTrainStation_Text_GentlemanPresident:
-    .string "I'm the PRESIDENT.\p"
-    .string "My dream was to build a train that\n"
-    .string "is faster than any POKéMON.\p"
-    .string "It really brings JOHTO much closer\n"
-    .string "to KANTO.$"
+    .string "Soy el PRESIDENTE.\p"
+    .string "Mi sueño era construir un tren\n"
+    .string "más rápido que cualquier POKéMON.\p"
+    .string "De verdad acerca mucho JOHTO\n"
+    .string "a KANTO.$"
 
 GoldenrodCity_TrainStation_Text_Boy:
-	.string "You brought the MAGNET TRAIN PASS,\n"
-	.string "right?$"
+	.string "Has traído el PASE MAGNETOTRÉN,\n"
+	.string "¿verdad?$"
 
 GoldenrodCity_TrainStation_Text_Psychic:
-	.string "I thought you had it!$"
+	.string "¡Sabía que lo tenías!$"

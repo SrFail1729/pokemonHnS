@@ -125,100 +125,100 @@ Route27_EventScript_TohjoFallsSign::
     end
 
 Route27_Text_FisherHey:
-    .string "Hey!$"
+    .string "¡Eh!$"
 
 Route27_Text_FisherMessage:
-    .string "Do you know what you just did?\p"
-    .string "You've taken your first step into\n"
-    .string "KANTO.\p"
-    .string "Check your POKéGEAR MAP and see.$"
+    .string "¿Sabes lo que acabas de hacer?\p"
+    .string "Acabas de dar tu primer paso\n"
+    .string "en Kanto.\p"
+    .string "Mira el MAPA de tu Pokégear y verás.$"
 
 Route27_Text_CooltrainermBlakeSeen:
-    .string "You look pretty strong.\n"
-    .string "Let me battle you!$"
+    .string "Pareces muy fuerte.\n"
+    .string "¡Déjame combatir contigo!$"
 
 Route27_Text_CooltrainermBlakeBeaten:
-    .string "Yow!$"
+    .string "¡Ay!$"
 
 Route27_Text_CooltrainermBlakeAfter:
-    .string "If you prevail on this harsh trek,\n"
-    .string "the truth will be revealed!\p"
-    .string "Heh, sorry, I just wanted to say\n"
-    .string "something cool.$"
+    .string "Si superas este duro camino,\n"
+    .string "¡la verdad te será revelada!\p"
+    .string "Je, perdón, solo quería decir\n"
+    .string "algo guay.$"
 
 Route27_Text_CooltrainermBrianSeen:
-    .string "Hm? You're good, aren't you?$"
+    .string "¿Eh? Eres bueno, ¿verdad?$"
 
 Route27_Text_CooltrainermBrianBeaten:
-    .string "Just as I thought!$"
+    .string "¡Tal como pensaba!$"
 
 Route27_Text_CooltrainermBrianAfter:
-    .string "A good trainer can recognize other\n"
-    .string "good trainers.$"
+    .string "Un buen ENTRENADOR reconoce a\n"
+    .string "otros buenos ENTRENADORES.$"
 
 Route27_Text_CooltrainerfReenaSeen:
-    .string "You shouldn't underestimate the\n"
-    .string "wild POKéMON in these parts.$"
+    .string "No deberías subestimar a los\n"
+    .string "POKéMON salvajes de por aquí.$"
 
 Route27_Text_CooltrainerfReenaBeaten:
-    .string "Oh! You're much too strong!$"
+    .string "¡Oh! ¡Eres demasiado fuerte!$"
 
 Route27_Text_CooltrainerfReenaAfter:
-    .string "You're just a kid, but you're not\n"
-    .string "to be underestimated either.$"
+    .string "Aún eres joven, pero a ti\n"
+    .string "tampoco hay que subestimarte.$"
 
 Route27_Text_CooltrainerfMeganSeen:
-    .string "It's rare to see anyone come here.\p"
-    .string "Are you training on your own?$"
+    .string "Es raro ver a alguien por aquí.\p"
+    .string "¿Estás entrenando por tu cuenta?$"
 
 Route27_Text_CooltrainerfMeganBeaten:
-    .string "Oh! You're really strong!$"
+    .string "¡Oh! ¡Eres muy fuerte!$"
 
 Route27_Text_CooltrainerfMeganAfter:
-    .string "I'm checking out pre- and post-\n"
-    .string "evolution POKéMON.\p"
-    .string "Evolution really does make\n"
-    .string "POKéMON stronger.\p"
-    .string "But evolved forms also learn\n"
-    .string "moves later on.$"
+    .string "Estoy comparando POKéMON antes\n"
+    .string "y después de evolucionar.\p"
+    .string "La evolución hace a los POKéMON\n"
+    .string "más fuertes, desde luego.\p"
+    .string "Pero las formas evolucionadas\n"
+    .string "tardan más en aprender movimientos.$"
 
 Route27_Text_PsychicGilbertSeen:
-    .string "Don't say a thing!\p"
-    .string "Let me guess what you're thinking.\p"
+    .string "¡No digas nada!\p"
+    .string "Déjame adivinar qué piensas.\p"
     .string "Mmmmmmm…\p"
-    .string "I got it! You're on the POKéMON\n"
-    .string "LEAGUE challenge!$"
+    .string "¡Ya lo tengo! ¡Vas a desafiar\n"
+    .string "a la Liga Pokémon!$"
 
 Route27_Text_PsychicGilbertBeaten:
-    .string "You're too much!$"
+    .string "¡Eres demasiado!$"
 
 Route27_Text_PsychicGilbertAfter:
-    .string "With your skills, you'll do well at\n"
-    .string "the LEAGUE.\p"
-    .string "That's what my premonition says.$"
+    .string "Con tu habilidad, te irá bien\n"
+    .string "en la Liga.\p"
+    .string "Eso dice mi presentimiento.$"
 
 Route27_Text_BirdKeeperJoseSeen:
-    .string "Tweet! Tweet! Tetweet!$"
+    .string "¡Pío! ¡Pío! ¡Pipío!$"
 
 Route27_Text_BirdKeeperJoseBeaten:
-    .string "Tweet!$"
+    .string "¡Pío!$"
 
 Route27_Text_BirdKeeperJoseAfter:
-    .string "BIRD KEEPERS like me mimic bird\n"
-    .string "whistles to command POKéMON.$"
+    .string "Los ORNITÓLOGOS como yo imitamos\nsilbidos de pájaro para dar\n"
+    .string "órdenes a los POKéMON.$"
 
 TohjoFalls_Text_Sign:
-    .string "TOHJO FALLS\p"
-    .string "THE LINK BETWEEN KANTO AND JOHTO$"
+    .string "CATARATAS TOHJO\p"
+    .string "EL ENLACE ENTRE KANTO Y JOHTO$"
 
 Route27_Text_FisherScottSeen:
-    .string "I'm feeling great today!\p"
-    .string "I feel like I could boot even the\n"
-    .string "LEAGUE CHAMP!$"
+    .string "¡Hoy me siento genial!\p"
+    .string "¡Siento que podría ganar hasta\n"
+    .string "al CAMPEÓN de la Liga!$"
 
 Route27_Text_FisherScottBeaten:
-    .string "No! Not in this battle!$"
+    .string "¡No! ¡En este combate no!$"
 
 Route27_Text_FisherScottAfter:
-    .string "Just like in fishing, it's all over\n"
-    .string "in POKéMON if you give up.$"
+    .string "Como en la pesca, con los POKéMON\n"
+    .string "se acabó todo si te rindes.$"

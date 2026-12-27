@@ -104,60 +104,60 @@ LakeOfRage_House2_EventScript_FisherSatisfied::
 	end
 
 LakeOfRage_House2_Text_LakeHistory:
-    .string "LAKE OF RAGE is actually a crater\n"
-    .string "made by rampaging GYARADOS.\p"
-    .string "The crater filled up with rainwater\n"
-    .string "and the LAKE was formed.\p"
-    .string "That's the story passed on from my\n"
-    .string "Grandpa's great-great-grandpa.\p"
-    .string "It used to be that you could catch\n"
-    .string "lively MAGIKARP there, but…\p"
-    .string "I don't understand what's happening.$"
+    .string "El LAGO DE LA FURIA es en realidad un\n"
+    .string "cráter hecho por GYARADOS furiosos.\p"
+    .string "El cráter se llenó de agua de lluvia\n"
+    .string "y se formó el LAGO.\p"
+    .string "Es la historia que me contó el\n"
+    .string "tatarabuelo de mi abuelo.\p"
+    .string "Antes se podían atrapar MAGIKARP\n"
+    .string "muy vivos allí, pero…\p"
+    .string "No entiendo qué está pasando.$"
 
 LakeOfRage_House2_Text_MenInBlack:
-    .string "The LAKE hasn't been normal since\n"
-    .string "those men wearing black arrived.$"
+    .string "El LAGO no es normal desde que\n"
+    .string "llegaron esos hombres de negro.$"
 
 LakeOfRage_House2_Text_LastMon:
-    .string "Well don't let me take your last\n"
-    .string "POKéMON!$"
+    .string "¡No me des tu último\n"
+    .string "Pokémon!$"
 
 LakeOfRage_House2_Text_WorldsLargest:
-    .string "LAKE OF RAGE is back to normal.\p"
-    .string "The MAGIKARP have returned.\p"
-    .string "I may yet realize my dream of own-\n"
-    .string "ing the world's largest MAGIKARP.\p"
-    .string "In fact... I'll pay you ¥2000 for\n"
-	.string "every MAGIKARP you give me, and\l"
-	.string "¥100,000 for a HUGE MAGIKARP!$"
+    .string "El LAGO vuelve a la normalidad.\p"
+    .string "Los MAGIKARP han regresado.\p"
+    .string "Quizá aún cumpla mi sueño de tener\n"
+    .string "el MAGIKARP más grande del mundo.\p"
+    .string "De hecho... Te pagaré ¥2000 por\n"
+	.string "cada MAGIKARP que me des, y\l"
+	.string "¥100 000 por uno ENORME!$"
 
 LakeOfRage_House2_Text_ForMe:
-	.string "So... Do you have a MAGIKARP for\n"
-	.string "me?$"
+	.string "Entonces... ¿Tienes un MAGIKARP para\n"
+	.string "mí?$"
 
 LakeOfRage_House2_Text_HaveMagikarp:
-    .string "Ah, you have a MAGIKARP! Let's\n"
-    .string "see how big that baby is.$"
+    .string "¡Ah, tienes un MAGIKARP! Veamos\n"
+    .string "qué tan grande es ese bebé.$"
 
 LakeOfRage_House2_Text_BigPayout:
-    .string "Wow! This one is outstanding!\p"
-    .string "I tip my hat to you!\p"
-    .string "Here's a little something for your\n"
-	.string "trouble.$"
+    .string "¡Guau! ¡Este es excepcional!\p"
+    .string "¡Me quito el sombrero!\p"
+    .string "Toma algo por las\n"
+	.string "molestias.$"
 
 LakeOfRage_House2_Text_Bonus:
-    .string "The record is the important thing.\p"
-    .string "Think of that as a bonus!$"
+    .string "Lo importante es el récord.\p"
+    .string "¡Piensa que esto es un extra!$"
 
 LakeOfRage_House2_Text_TooShort:
-    .string "Wow! This one is outstanding!\p"
-    .string "…I wish I could say that, but I've\n"
-    .string "seen a bigger one before.\p"
-    .string "I guess it's worth something.$"
+    .string "¡Guau! ¡Este es excepcional!\p"
+    .string "…Ojalá pudiera decir eso, pero he\n"
+    .string "visto uno más grande antes.\p"
+    .string "Supongo que vale algo.$"
 
 LakeOfRage_House2_Text_NotMagikarp:
-    .string "What? That's not a MAGIKARP!$"
+    .string "¿Qué? ¡Eso no es un MAGIKARP!$"
 
 LakeOfRage_House2_Text_Refused:
-    .string "Oh… So you didn't get one good\n"
-    .string "enough to show me? Maybe next time.$"
+    .string "Oh… ¿No conseguiste uno lo bastante\n"
+    .string "bueno? Quizá la próxima vez.$"

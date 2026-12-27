@@ -136,42 +136,42 @@ Route39_EventScript_BaobaIntro::
 	end
 
 Route39_Text_ChooseLegend::
-	.string "BAOBA: GOOD HEAVENS! Did that\n"
-	.string "shadow belong to a POKéMON?\p"
-	.string "Did you get a good look at it?\n"
-	.string "I can't tell what color it was...$"
+	.string "Baoba: ¡Cielo santo! ¿Esa\n"
+	.string "sombra era de un POKéMON?\p"
+	.string "¿Pudiste verlo bien?\n"
+	.string "No distingo de qué color era...$"
 
 Route39_Text_BaobaIntro::
-	.string "How strange...\p"
-	.string "...Ohh!\n"
-	.string "What you are holding is...\l"
-	.string "what they call... a POKéDEX!\p"
-	.string "Haven't seen one of those in ages.\p"
-	.string "My name is BAOBA!\n"
-	.string "I used to run a SAFARI ZONE in\l"
-	.string "FUCHSIA CITY, but it was becoming\l"
-	.string "out of date with new entertainment\l"
-	.string "options coming out.\p"
-	.string "I decided to go overseas to learn\n"
-	.string "the newest technology and open a\l"
-	.string "state-of-the-art SAFARI ZONE\l"
-	.string "in CIANWOOD.\p"
-	.string "It may be more than a coincidence\n"
-	.string "that we are chatting.\p"
-	.string "Why don't we register each other's\n"
-	.string "numbers in the POKéGEAR?\p"
-	.string "I can give you a call once the\n"
-	.string "SAFARI ZONE is open before I call\l"
-	.string "anyone else!$"
+	.string "Qué extraño...\p"
+	.string "...¡Oh!\n"
+	.string "Lo que llevas es...\l"
+	.string "lo que llaman... ¡una POKéDEX!\p"
+	.string "Hace siglos que no veía una.\p"
+	.string "¡Me llamo Baoba!\n"
+	.string "Antes llevaba una Zona Safari\l"
+	.string "en Ciudad Fucsia, pero se\l"
+	.string "quedó anticuada con las\l"
+	.string "nuevas opciones de ocio.\p"
+	.string "Decidí ir al extranjero a\n"
+	.string "aprender la tecnología más\l"
+	.string "nueva y abrir una Zona Safari\l"
+	.string "de última generación\l"
+	.string "en Ciudad Orquídea.\p"
+	.string "Que estemos hablando puede\n"
+	.string "ser más que una casualidad.\p"
+	.string "¿Por qué no nos registramos\n"
+	.string "el número en el Pokégear?\p"
+	.string "Te llamaré en cuanto abra la\n"
+	.string "Zona Safari, ¡antes que a\l nadie más!$"
 
 Route39_Text_Registered:
-	.string "{PLAYER} registered BAOBA\n"
-	.string "in the POKéGEAR!$"
+	.string "¡{PLAYER} registró a Baoba\n"
+	.string "en el Pokégear!$"
 
 
 Route39_Text_WillCall:
-	.string "BAOBA: I'll let you know\n"
-	.string "on the POKéGEAR soon!$"
+	.string "Baoba: ¡Te avisaré pronto\n"
+	.string "por el Pokégear!$"
 
 Route39_Movement_BaobaLeave:
 	walk_left
@@ -221,8 +221,8 @@ Route39_EventScript_Woman::
 	end
 
 Route39_Text_Woman:
-	.string "That shadow... Maybe it was a giant\n"
-	.string "PIDGEY?$"
+	.string "Esa sombra... ¿Sería un\n"
+	.string "PIDGEY gigante?$"
 
 Route39_EventScript_Miltank::
 	lock
@@ -235,7 +235,7 @@ Route39_EventScript_Miltank::
 	end
 
 Route39_Text_Miltank:
-	.string "MILTANK: Mooo!$"
+	.string "MILTANK: ¡Muuu!$"
 
 Route39_EventScript_Eugene::
 	trainerbattle_single TRAINER_EUGENE, Route39_Text_SailorEugeneSeen, Route39_Text_SailorEugeneBeaten
@@ -243,17 +243,17 @@ Route39_EventScript_Eugene::
 	end
 
 Route39_Text_SailorEugeneSeen:
-	.string "I just got back to OLIVINE.\p"
-	.string "So how about a POKéMON battle?$"
+	.string "Acabo de volver a Ciudad Olivo.\p"
+	.string "¿Qué tal un combate POKéMON?$"
 
 Route39_Text_SailorEugeneBeaten:
-	.string "Awaaargh!$"
+	.string "¡Aaaargh!$"
 
 Route39_Text_SailorEugeneAfter:
-	.string "My POKéMON were caught and\n"
-	.string "raised overseas.\p"
-	.string "They're my companions on\n"
-	.string "those long voyages.$"
+	.string "Mis POKéMON fueron atrapados\n"
+	.string "y criados en el extranjero.\p"
+	.string "Son mis compañeros en esos\n"
+	.string "largos viajes.$"
 
 Route39_EventScript_Derek::
 	trainerbattle_single TRAINER_DEREK, Route39_Text_PokefanMDerekSeen, Route39_Text_PokefanMDerekBeaten
@@ -261,18 +261,18 @@ Route39_EventScript_Derek::
 	end
 
 Route39_Text_PokefanMDerekSeen:
-	.string "This is a good time to brag\n"
-	.string "about my PIKACHU!$"
+	.string "¡Es un buen momento para\n"
+	.string "presumir de mi PIKACHU!$"
 
 Route39_Text_PokefanMDerekBeaten:
-	.string "I had no time to show off\n"
-	.string "PIKACHU…$"
+	.string "No me dio tiempo a lucir\n"
+	.string "a PIKACHU…$"
 
 Route39_Text_PokefanMDerekAfter:
-	.string "I'm not listening to your\n"
-	.string "bragging!\p"
-	.string "We POKé FANS have a policy\n"
-	.string "of not listening to bragging!$"
+	.string "¡No voy a escuchar tus\n"
+	.string "fanfarronadas!\p"
+	.string "¡Los POKéFAN tenemos por norma\n"
+	.string "no escuchar fanfarronadas!$"
 
 Route39_EventScript_Ruth::
 	trainerbattle_single TRAINER_RUTH, Route39_Text_PokefanFRuthSeen, Route39_Text_PokefanFRuthBeaten
@@ -280,17 +280,17 @@ Route39_EventScript_Ruth::
 	end
 
 Route39_Text_PokefanFRuthSeen:
-	.string "Such darling POKéMON.\p"
-	.string "Let's show our POKéMON\n"
-	.string "together at the same time.$"
+	.string "Qué POKéMON tan adorables.\p"
+	.string "Enseñemos nuestros POKéMON\n"
+	.string "a la vez.$"
 
 Route39_Text_PokefanFRuthBeaten:
-	.string "I don't mind losing.$"
+	.string "No me importa perder.$"
 
 Route39_Text_PokefanFRuthAfter:
-	.string "Do you know about baby\n"
-	.string "POKéMON?\p"
-	.string "I bet they're just adorable!$"
+	.string "¿Conoces a los POKéMON\n"
+	.string "bebé?\p"
+	.string "¡Seguro que son adorables!$"
 
 Route39_EventScript_Norman::
 	trainerbattle_single TRAINER_NORMAN, Route39_Text_PsychicNormanSeen, Route39_Text_PsychicNormanBeaten
@@ -298,19 +298,19 @@ Route39_EventScript_Norman::
 	end
 
 Route39_Text_PsychicNormanSeen:
-	.string "Let me see what your\n"
-	.string "POKéMON are capable of.$"
+	.string "Déjame ver de qué son capaces\n"
+	.string "tus POKéMON.$"
 
 Route39_Text_PsychicNormanBeaten:
-	.string "Ooh, your POKéMON have\n"
-	.string "potential.$"
+	.string "Oh, tus POKéMON tienen\n"
+	.string "potencial.$"
 
 Route39_Text_PsychicNormanAfter:
-	.string "You know how POKéMON have\n"
-	.string "different abilities?\p"
-	.string "People are like that too.\n"
-	.string "Everyone has different\l"
-	.string "potential.$"
+	.string "¿Sabes que los POKéMON tienen\n"
+	.string "habilidades distintas?\p"
+	.string "A las personas les pasa igual.\n"
+	.string "Cada uno tiene un\l"
+	.string "potencial distinto.$"
 
 Route39_EventScript_Jamie::
 	trainerbattle_single TRAINER_JAMIE, Route39_Text_PokefanFJaimeSeen, Route39_Text_PokefanFJaimeBeaten
@@ -318,22 +318,22 @@ Route39_EventScript_Jamie::
 	end
 
 Route39_Text_PokefanFJaimeSeen:
-	.string "You came at just the right\n"
-	.string "time.\p"
-	.string "Let's battle.$"
+	.string "Llegas en el momento\n"
+	.string "justo.\p"
+	.string "Luchemos.$"
 
 Route39_Text_PokefanFJaimeBeaten:
-	.string "Oh, how disappointing…$"
+	.string "Oh, qué decepción…$"
 
 Route39_Text_PokefanFJaimeAfter:
-	.string "I met UMBREON at night right\n"
-	.string "here on ROUTE 39.\p"
-	.string "I'm not sure why, but it\n"
-	.string "seems to like it when I\l"
-	.string "train here.\p"
-	.string "It seems to become friendlier\n"
-	.string "by training here than\l"
-	.string "anywhere else.$"
+	.string "Conocí a UMBREON de noche\n"
+	.string "aquí mismo, en la Ruta 39.\p"
+	.string "No sé por qué, pero parece\n"
+	.string "que le gusta que entrene\l"
+	.string "aquí.\p"
+	.string "Parece hacerse más amistoso\n"
+	.string "entrenando aquí que en\l"
+	.string "cualquier otro sitio.$"
 
 Route39_EventScript_Sign1::
 	lock
@@ -343,8 +343,8 @@ Route39_EventScript_Sign1::
 	end
 
 Route39_Text_Sign:
-	.string "ROUTE 39\p"
-	.string "OLIVINE CITY - ECRUTEAK CITY$"
+	.string "RUTA 39\p"
+	.string "Ciudad Olivo - Ciudad Iris$"
 
 Route39_EventScript_Sign2::
 	lock
@@ -354,8 +354,8 @@ Route39_EventScript_Sign2::
 	end
 
 Route39_Text_MoomooFarmSign:
-	.string "MOOMOO FARM\p"
-	.string "Enjoy Our Fresh and Tasty Milk$"
+	.string "GRANJA MU-MU\p"
+	.string "Disfruta de nuestra leche fresca$"
 
 Route39_EventScript_Sign3::
 	lock
@@ -365,10 +365,10 @@ Route39_EventScript_Sign3::
 	end
 
 Route39_Text_TrainerTips:
-	.string "TRAINER TIPS\p"
-	.string "Use HEADBUTT on trees to shake\n"
-	.string "POKéMON out.\p"
-	.string "Different kinds of POKéMON\n"
-	.string "drop out of trees.\p"
-	.string "Use HEADBUTT on any tree\n"
-	.string "you see!$"
+	.string "CONSEJOS\p"
+	.string "Usa GOLPE CABEZA en los\nárboles para hacer caer\l"
+	.string "POKéMON.\p"
+	.string "De los árboles caen POKéMON\n"
+	.string "de todo tipo.\p"
+	.string "¡Usa GOLPE CABEZA en todo\n"
+	.string "árbol que veas!$"

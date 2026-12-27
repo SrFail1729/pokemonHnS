@@ -33,24 +33,24 @@ AzaleaPokeCenter_EventScript_PokefanF::
 	end
 
 AzaleaPokecenter_Text_Gentleman:
-	.string "Do your POKéMON know HM moves?\p"
-	.string "Those moves can be used even if\n"
-	.string "your POKéMON has fainted.$"
+	.string "¿Tus POKéMON saben\nmovimientos MO?\p"
+	.string "Pueden usarse aunque tu\n"
+	.string "POKéMON se haya debilitado.$"
 
 AzaleaPokecenter_Text_UnusedPCExplanation:
-	.string "This BILL guy created the system\n"
-	.string "for storing POKéMON in a PC.\p"
-	.string "BILL's PC can store up to 30\n"
-	.string "POKéMON per BOX.$"
+	.string "Ese tal BILL creó el sistema\n"
+	.string "para guardar POKéMON en un PC.\p"
+	.string "El PC de BILL guarda hasta\n"
+	.string "30 POKéMON por CAJA.$"
 
 AzaleaPokecenter_Text_FishingGuru:
-	.string "BILL's PC can store up to 30\n"
-	.string "POKéMON per BOX.$"
+	.string "El PC de BILL guarda hasta\n"
+	.string "30 POKéMON por CAJA.$"
 
 AzaleaPokecenter_Text_PokefanF:
-	.string "Do you know about BERRIES?\p"
-	.string "Crack one open, hollow it out and\n"
-	.string "fit it with a special device.\p"
-	.string "Then you can catch POKéMON with it.\p"
-	.string "Before POKé BALLS were invented,\n"
-	.string "everyone used BERRIES.$"
+	.string "¿Conoces las BAYAS?\p"
+	.string "Ábrelas, vacíalas y ponles\n"
+	.string "un dispositivo especial.\p"
+	.string "Luego puedes atrapar\nPOKéMON con ellas.\p"
+	.string "Antes de las POKé BALLS,\n"
+	.string "todos usaban BAYAS.$"

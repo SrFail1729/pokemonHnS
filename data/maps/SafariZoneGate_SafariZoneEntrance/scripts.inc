@@ -182,76 +182,76 @@ SafariZoneGate_SafariZoneEntrance_EventScript_Test::
 	end
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaBeachDone:
-	.string "Thank you, {PLAYER}!\n"
-	.string "Here, take this money to upgrade\l"
-	.string "your SAFARI LEVEL and show me an\l"
-	.string "exotic POKéMON from the BRUSH area\l"
-	.string "next!$"
+	.string "¡Gracias, {PLAYER}!\n"
+	.string "Toma este dinero para subir\l"
+	.string "tu NIVEL SAFARI y enséñame un\l"
+	.string "POKéMON exótico de la zona\l"
+	.string "MATORRAL la próxima vez.$"
 	
 SafariZoneGate_SafariZoneEntrance_Text_BaobaBrushDone:
-	.string "Thank you, {PLAYER}!\n"
-	.string "Here, take this money to upgrade\l"
-	.string "your SAFARI LEVEL and show me an\l"
-	.string "exotic POKéMON from the MOUNTAIN\l"
-	.string "area next!$"
+	.string "¡Gracias, {PLAYER}!\n"
+	.string "Toma este dinero para subir\l"
+	.string "tu NIVEL SAFARI y enséñame un\l"
+	.string "POKéMON exótico de la zona\l"
+	.string "MONTAÑA la próxima vez.$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaMountainDone:
-	.string "Thank you, {PLAYER}!\n"
-	.string "Here, take this money to upgrade\l"
-	.string "your SAFARI LEVEL and show me an\l"
-	.string "exotic POKéMON from the CAVE area\l"
-	.string "next!$"
+	.string "¡Gracias, {PLAYER}!\n"
+	.string "Toma este dinero para subir\l"
+	.string "tu NIVEL SAFARI y enséñame un\l"
+	.string "POKéMON exótico de la zona\l"
+	.string "CUEVA la próxima vez.$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaCaveDone:
-	.string "Thank you, {PLAYER}!\n"
-	.string "That's all I need to see.\p"
-	.string "Now that I know what DEVON is up\n"
-	.string "to, I'll be able to keep my SAFARI\l"
-	.string "competitive. Here, take this as a\l"
-	.string "reward for your troubles.$"
+	.string "¡Gracias, {PLAYER}!\n"
+	.string "Eso es todo lo que necesito ver.\p"
+	.string "Ahora que sé qué trama Devon,\n"
+	.string "podré mantener mi Safari\l"
+	.string "competitivo. Toma esto como\l"
+	.string "recompensa por tus molestias.$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaWrong:
-	.string "That can't be right!$"
+	.string "¡Eso no puede estar bien!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaBeach:
-	.string "Ah, {PLAYER}!\p"
-	.string "Did you bring an exotic POKéMON\n"
-	.string "from the BEACH area of the FUCHSIA\l"
-	.string "SAFARI ZONE to show me?$"
+	.string "¡Ah, {PLAYER}!\p"
+	.string "¿Has traído un POKéMON exótico\n"
+	.string "de la zona PLAYA de la Zona\l"
+	.string "Safari de Ciudad Fucsia?$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaBrush:
-	.string "Ah, {PLAYER}!\p"
-	.string "Did you bring an exotic POKéMON\n"
-	.string "from the BRUSH area of the FUCHSIA\l"
-	.string "SAFARI ZONE to show me?$"
+	.string "¡Ah, {PLAYER}!\p"
+	.string "¿Has traído un POKéMON exótico\n"
+	.string "de la zona MATORRAL de la Zona\l"
+	.string "Safari de Ciudad Fucsia?$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaMountain:
-	.string "Ah, {PLAYER}!\p"
-	.string "Did you bring an exotic POKéMON\n"
-	.string "from the MOUNTAIN area of the\l"
-	.string "FUCHSIA SAFARI ZONE to show me?$"
+	.string "¡Ah, {PLAYER}!\p"
+	.string "¿Has traído un POKéMON exótico\n"
+	.string "de la zona MONTAÑA de la Zona\l"
+	.string "Safari de Ciudad Fucsia?$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaCave:
-	.string "Ah, {PLAYER}!\p"
-	.string "Did you bring an exotic POKéMON\n"
-	.string "from the CAVE area of the FUCHSIA\l"
-	.string "SAFARI ZONE to show me?$"
+	.string "¡Ah, {PLAYER}!\p"
+	.string "¿Has traído un POKéMON exótico\n"
+	.string "de la zona CUEVA de la Zona\l"
+	.string "Safari de Ciudad Fucsia?$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaDeclined:
-	.string "What will I do now?\n"
-	.string "We'll never keep up with DEVON!$"
+	.string "¿Qué haré ahora?\n"
+	.string "¡Nunca podremos con Devon!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaLastMon:
-	.string "I can't take your last POKéMON!$"
+	.string "¡No me quedaré tu último POKéMON!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaDone:
-	.string "Ah, {PLAYER}!\p"
-	.string "Thanks to you, the SAFARI ZONE is\n"
-	.string "thriving!\p"
-	.string "Maybe I should name you OWNER of\n"
-	.string "the safari zone...\p"
-	.string "No, that would be ridiculous.\n"
-	.string "Ahahahaha.$"
+	.string "¡Ah, {PLAYER}!\p"
+	.string "¡Gracias a ti, la Zona Safari\n"
+	.string "prospera!\p"
+	.string "Quizá debería nombrarte DUEÑO de\n"
+	.string "la Zona Safari...\p"
+	.string "No, eso sería ridículo.\n"
+	.string "Ja, ja, ja, ja.$"
 
 SafariZoneGate_SafariZoneEntrance_EventScript_EntranceCounterTrigger::
 	lockall
@@ -360,34 +360,34 @@ SafariZoneGate_SafariZoneEntrance_Movement_ReturnToTable:
 	step_end
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaWelcome:
-	.string "Hi {PLAYER}!\n"
-	.string "I've been waiting for you.\n"
-	.string "What do you think?\p"
-	.string "This is a brand new SAFARI ZONE\n"
-	.string "by the way...\p"
-	.string "And it's still expanding!\p"
-	.string "So far, we have two zones open\n"
-	.string "and 4 more on the way!\p"
-	.string "Enjoy the SAFARI ZONE! I'll\n"
-	.string "call you when the other zones\l"
-	.string "are ready!$"
+	.string "¡Hola, {PLAYER}!\n"
+	.string "Te estaba esperando.\n"
+	.string "¿Qué te parece?\p"
+	.string "Esta es una Zona Safari nueva,\n"
+	.string "por cierto...\p"
+	.string "¡Y sigue ampliándose!\p"
+	.string "De momento hay dos zonas abiertas\n"
+	.string "¡y 4 más en camino!\p"
+	.string "¡Disfruta de la Zona Safari! Te\n"
+	.string "llamaré cuando las demás zonas\l"
+	.string "estén listas.$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaPokeblocks:
-	.string "Oh! I almost forgot.\p"
-	.string "POKéBLOCKS are an essential\n"
-	.string "feature of my SAFARI ZONE, so\l"
-	.string "you'd better have one of these!$"
+	.string "¡Oh! Casi se me olvida.\p"
+	.string "Los POKéCUBOS son esenciales en\n"
+	.string "mi Zona Safari, ¡así que\l"
+	.string "más te vale llevar uno!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_Baoba:
-	.string "Hi {PLAYER}!\p"
-	.string "How are you enjoying the SAFARI\n"
-	.string "ZONE?$"
+	.string "¡Hola, {PLAYER}!\p"
+	.string "¿Qué tal lo pasas en la\n"
+	.string "Zona Safari?$"
 
 SafariZoneGate_SafariZoneEntrance_Text_Boy:
-	.string "I heard the new zone they\n"
-	.string "are working on has dragons!$"
+	.string "¡He oído que la zona nueva que\n"
+	.string "están haciendo tiene dragones!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_Engineer:
-	.string "Sorry Trainer, this area is still\n"
-	.string "under construction. Check back\l"
-	.string "later!$"
+	.string "Perdona, entrenador, esta zona sigue\n"
+	.string "en obras. ¡Vuelve\l"
+	.string "más tarde!$"

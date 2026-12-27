@@ -392,104 +392,104 @@ VioletCity_EventScript_GymSign::
 	end
 
 VioletCity_Text_LiquidJustice:
-	.string "Look around!\p"
-	.string "It's easy to see what POKéMON\n"
-	.string "you can catch in an area without\l"
-	.string "having to run around in tall\l"
-	.string "grass all day!$"
+	.string "¡Mira a tu alrededor!\p"
+	.string "¡Es fácil ver qué POKéMON\n"
+	.string "puedes atrapar en una zona sin\l"
+	.string "correr por la hierba alta\l"
+	.string "todo el día!$"
 
 VioletCity_Text_EarlAsksIfYouBeatFalkner:
-	.string "Hello!\n"
-	.string "You are trainer?\p"
-	.string "Battle GYM LEADER,\n"
-	.string "win you did?$"
+	.string "¡Hola!\n"
+	.string "¿Entrenador eres?\p"
+	.string "¿Al LÍDER del GIMNASIO\n"
+	.string "venciste?$"
 
 VioletCity_Text_VeryNiceIndeed:
-	.string "Ooh, la la!\n"
-	.string "Very indeed nice!$"
+	.string "¡Oh, la, la!\n"
+	.string "¡Muy bien, en efecto!$"
 
 VioletCity_Text_FollowEarl:
-	.string "Is that so? Then study shall\n"
-	.string "you! Follow me!$"
+	.string "¿Así es? ¡Estudiar debes\n"
+	.string "entonces! ¡Sígueme!$"
 
 VioletCity_Text_HereTeacherIAm:
-	.string "Here, teacher I am.\n"
-	.string "Good it is you study here!$"
+	.string "Aquí el profesor soy.\n"
+	.string "¡Bueno es que estudies aquí!$"
 
 VioletCity_Text_Lass:
-	.string "Ghosts are rumored to appear\n"
-	.string "in SPROUT TOWER.\p"
-	.string "They say that GHOST-type\n"
-	.string "moves can bypass the defenses\p"
-	.string "of tough POKéMON like ONIX\n"
-	.string "and GEODUDE.$"
+	.string "Se rumorea que en la TORRE\n"
+	.string "BELLSPROUT hay fantasmas.\p"
+	.string "Dicen que los movimientos\n"
+	.string "de tipo FANTASMA atraviesan\p"
+	.string "defensas de POKéMON duros\n"
+	.string "como ONIX y GEODUDE.$"
 
 VioletCity_Text_Boy:
-	.string "Hey, you're a POKéMON trainer?\p"
-	.string "If you head to the ACADEMY,\n"
-	.string "you might learn something new!$"
+	.string "Eh, ¿eres entrenador\nPOKéMON?\p"
+	.string "¡Si vas a la ACADEMIA,\n"
+	.string "quizá aprendas algo nuevo!$"
 
 VioletCity_Text_Gramps:
-	.string "FALKNER, from the VIOLET\n"
-	.string "POKéMON GYM, is a fine trainer!\p"
-	.string "He inherited his father's gym\n"
-	.string "and has done a great job with\l"
-	.string "it.$"
+	.string "¡PEGASO, del GIMNASIO\n"
+	.string "POKéMON de MALVA, es genial!\p"
+	.string "Heredó el gimnasio de su\n"
+	.string "padre y lo ha llevado muy\l"
+	.string "bien.$"
 
 VioletCity_Text_Youngster:
-	.string "I saw a wiggly tree up ahead!\p"
-	.string "If you touch it, it squirms\n"
-	.string "and dances! Cool!$"
+	.string "¡Vi un árbol que se mueve\n"
+	.string "más adelante!\pSi lo tocas, se retuerce\n"
+	.string "y baila. ¡Qué guay!$"
 
 VioletCity_Text_Sign:
-	.string "VIOLET CITY\p"
-	.string "The City of Nostalgic Scents$"
+	.string "CIUDAD MALVA\p"
+	.string "La ciudad de los aromas\nnostálgicos$"
 
 VioletCity_Text_GymSign:
-	.string "VIOLET CITY POKéMON GYM\p"
-	.string "LEADER: FALKNER, The Elegant\n"
-	.string "Master of Flying POKéMON$"
+	.string "GIMNASIO POKéMON DE MALVA\p"
+	.string "LÍDER: PEGASO, el elegante\n"
+	.string "maestro de POKéMON voladores$"
 
 VioletCity_Text_SproutTowerSign:
-	.string "SPROUT TOWER\p"
-	.string "Experience the Way of POKéMON$"
+	.string "TORRE BELLSPROUT\p"
+	.string "Vive la senda de los POKéMON$"
 
 VioletCity_Text_EarlsAcademySign:
-	.string "EARL'S POKéMON ACADEMY$"
+	.string "ACADEMIA POKéMON DE PRIMO$"
 
 VioletCity_Text_Pichu:
-	.string "PICHU: Chuuuu!$"
+	.string "PICHU: ¡Chuuuu!$"
 
 VioletCity_Text_Bellsprout:
 	.string "BELLSPROUT: Sprouuuut.$"
 
 VioletCity_Text_Rattata:
-	.string "RATTATA: RATTATARATTA!$"
+	.string "RATTATA: ¡RATTATARATTA!$"
 
 VioletCity_Text_Elm_Call:
-	.string "PROF.ELM: Hello, {PLAYER}? We\n"
-	.string "discovered something about the EGG!\p"
-	.string "My assistant is at the POKéMON\n"
-	.string "CENTER in VIOLET CITY.\p"
-	.string "Could you talk to him?$"
+	.string "PROF. ELM: ¿Hola, {PLAYER}?\n"
+	.string "¡Descubrimos algo del HUEVO!\p"
+	.string "Mi ayudante está en el CENTRO\n"
+	.string "POKéMON de CIUDAD MALVA.\p"
+	.string "¿Podrías hablar con él?$"
 
 VioletCity_Text_Kimono_Girl1:
-.string "Me oh my...\n"
-.string "That EGG must be...!$"
+.string "Ay, madre...\n"
+.string "¡Ese HUEVO debe de ser...!$"
 
 VioletCity_Text_Kimono_Girl2:
-.string "I see...\p"
-.string "So it was handed from MR. POKéMON\n"
-.string "to PROF.ELM, then from \l"
-.string "PROF.ELM to you.\p"
-.string "Now I get it...$"
+.string "Ya veo...\p"
+.string "Pasó del SR. POKéMON al\n"
+.string "PROF. ELM, y de él\l"
+.string "a ti.\p"
+.string "Ahora lo entiendo...$"
 
 VioletCity_Text_Kimono_Girl3:
-.string "That EGG is truly an important EGG.\p"
-.string "Please do take good care of it\n"
-.string "for me. Is that understood?$"
+.string "Ese HUEVO es de verdad\nmuy importante.\p"
+.string "Por favor, cuídalo mucho\n"
+.string "por mí. ¿Entendido?$"
 
 VioletCity_Text_Kimono_Girl4:
-.string "I am counting on you.$"
+.string "Cuento contigo.$"
 
 

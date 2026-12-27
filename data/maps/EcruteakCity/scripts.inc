@@ -120,30 +120,30 @@ EcruteakCity_Movement_Silver2:
 	step_end
 
 EcruteakCity_Text_Silver1:
-	.string "THUD!!$"
+	.string "¡¡PUM!!$"
 
 EcruteakCity_Text_Silver2:
-	.string "{RIVAL}: How...? How is this\n"
-	.string "possible? How can I lose to mere\l"
-	.string "KIMONO GIRLS...?$"
+	.string "{RIVAL}: ¿Cómo…? ¿Cómo es\n"
+	.string "posible? ¿Cómo puedo perder ante\l"
+	.string "unas CHICAS KIMONO…?$"
 
 EcruteakCity_Text_Silver3:
-	.string "{RIVAL}: You were watching me,\n"
-	.string "{PLAYER}...\p"
-	.string "Yeah, that's right!\p"
-	.string "I never thought defeating five\n"
-	.string "KIMONO GIRLS would be so hard...\p"
-	.string "I got beaten to a pulp...\p"
-	.string "...\p"
-	.string "You must have come here for the\n"
-	.string "same reason, right?\p"
-	.string "Don't get cocky just because you\n"
-	.string "defeated TEAM ROCKET!\p"
-	.string "These KIMONO GIRLS are insanely\n"
-	.string "strong.\p"
-	.string "See if you can defeat them.\p"
-	.string "But I'm not going back, I don't\n"
-	.string "want to see you win.$"
+	.string "{RIVAL}: Me estabas mirando,\n"
+	.string "{PLAYER}…\p"
+	.string "¡Sí, eso es!\p"
+	.string "Nunca pensé que vencer a cinco\n"
+	.string "CHICAS KIMONO sería tan difícil…\p"
+	.string "Me han dado una paliza…\p"
+	.string "…\p"
+	.string "Tú has venido por la misma\n"
+	.string "razón, ¿verdad?\p"
+	.string "¡No te creas mucho por haber\n"
+	.string "vencido al EQUIPO ROCKET!\p"
+	.string "Estas CHICAS KIMONO son\n"
+	.string "increíblemente fuertes.\p"
+	.string "A ver si puedes vencerlas tú.\p"
+	.string "Pero yo no vuelvo; no quiero\n"
+	.string "verte ganar.$"
 
 EcruteakCity_EventScript_Gramps::
 	lock
@@ -283,104 +283,104 @@ EcruteakCity_EventScript_Item_RareCandy::
 	end
 
 EcruteakCity_Text_Eevee:
-	.string "EEVEE: Veee!$"
+	.string "EEVEE: ¡Veee!$"
 
 EcruteakCity_Text_Vulpix:
-	.string "VULPIX: Vullll Pix!$"
+	.string "VULPIX: ¡Vullll Pix!$"
 
 
 EcruteakCity_Text_UnusedMissingDaughter:
 	.string "Oh, no. Oh, no…\p"
-	.string "My daughter is missing.\p"
-	.string "No… She couldn't have gone to the\n"
-	.string "BURNED TOWER.\p"
-	.string "I told her not to go near it…\p"
-	.string "People seem to disappear there…\p"
-	.string "Oh, what should I do…?$"
+	.string "Mi hija ha desaparecido.\p"
+	.string "No… No puede haber ido a la\n"
+	.string "TORRE QUEMADA.\p"
+	.string "Le dije que no se acercara…\p"
+	.string "Parece que la gente desaparece allí…\p"
+	.string "Oh, ¿qué debería hacer…?$"
 
 EcruteakCity_Text_Gramps1:
-	.string "ECRUTEAK used to have two towers:\n"
-	.string "one each in the east and west.$"
+	.string "CIUDAD IRIS tenía dos torres:\n"
+	.string "una al este y otra al oeste.$"
 
 EcruteakCity_Text_Gramps2:
-	.string "Ah, child. Have you learned to\n"
-	.string "dance like the KIMONO GIRLS?\p"
-	.string "If you go to their DANCE THEATER,\n"
-	.string "an odd old man will give you\l"
-	.string "something nice, I hear.$"
+	.string "Ah, niño. ¿Has aprendido a bailar\n"
+	.string "como las CHICAS KIMONO?\p"
+	.string "Si vas a su TEATRO DE DANZA, un\n"
+	.string "viejo raro te dará algo bueno,\l"
+	.string "según he oído.$"
 
 EcruteakCity_Text_Lass1:
-	.string "I'm going to practice at the DANCE\n"
-	.string "THEATER. Care to join me?$"
+	.string "Voy a practicar al TEATRO DE\n"
+	.string "DANZA. ¿Quieres venir?$"
 
 EcruteakCity_Text_Lass2:
-	.string "The tower that used to be here…\p"
-	.string "My grandma told me it used to be\n"
-	.string "much taller.\p"
-	.string "I hear there are ghosts in it now.$"
+	.string "La torre que había aquí…\p"
+	.string "Mi abuela me contó que antes\n"
+	.string "era mucho más alta.\p"
+	.string "He oído que ahora hay fantasmas.$"
 
 EcruteakCity_Text_Lass2_ReleasedBeasts:
-	.string "Three big POKéMON ran off in different\n"
-	.string "directions. What were they?$"
+	.string "Tres POKéMON grandes huyeron en\n"
+	.string "direcciones distintas. ¿Cuáles eran?$"
 
 EcruteakCity_Text_Fisher:
-	.string "I heard a rumor about OLIVINE\n"
-	.string "LIGHTHOUSE.\p"
-	.string "The POKéMON that serves as the\n"
-	.string "beacon fell ill. Sounds like they\l"
-	.string "are in trouble.$"
+	.string "He oído un rumor sobre el FARO\n"
+	.string "DE CIUDAD OLIVO.\p"
+	.string "El POKéMON que sirve de faro ha\n"
+	.string "enfermado. Parece que están en\l"
+	.string "apuros.$"
 
 EcruteakCity_Text_Fisher_JasmineReturned:
-	.string "The POKéMON at OLIVINE LIGHTHOUSE\n"
-	.string "has been cured.\p"
-	.string "Boats can safely sail out to sea at\n"
-	.string "night again.$"
+	.string "El POKéMON del FARO DE CIUDAD\n"
+	.string "OLIVO se ha curado.\p"
+	.string "Los barcos pueden navegar de\n"
+	.string "noche sin peligro otra vez.$"
 
 EcruteakCity_Text_Youngster:
-	.string "I hear POKéMON are rampaging at the\n"
-	.string "LAKE OF RAGE. I'd like to see that.$"
+	.string "He oído que los POKéMON están\n"
+	.string "furiosos en el LAGO DE LA FURIA.\lMe gustaría verlo.$"
 
 EcruteakCity_Text_Gramps3:
-	.string "In the distant past…\p"
-	.string "This tower burned in a fire. Three\n"
-	.string "nameless POKéMON perished in it.\p"
-	.string "A rainbow-colored POKéMON descended\n"
-	.string "from the sky and resurrected them…\p"
-	.string "It's a legend that has been passed\n"
-	.string "down by ECRUTEAK GYM LEADERS.\p"
-	.string "Me?\p"
-	.string "I was a trainer way back when.\n"
-	.string "Hohoho!$"
+	.string "En un pasado lejano…\p"
+	.string "Esta torre ardió en un incendio.\n"
+	.string "Tres POKéMON sin nombre murieron.\p"
+	.string "Un POKéMON de colores arcoíris\n"
+	.string "bajó del cielo y los resucitó…\p"
+	.string "Es una leyenda transmitida por\n"
+	.string "los LÍDERES DE GIMNASIO de IRIS.\p"
+	.string "¿Yo?\p"
+	.string "Yo era entrenador hace mucho.\n"
+	.string "¡Jo, jo, jo!$"
 
 EcruteakCity_Text_SageGym:
-	.string "Gym Leader MORTY is not here right\n"
-	.string "now. You may find him at the\l"
-	.string "BURNED TOWER.$"
+	.string "El Líder MORTI no está ahora.\n"
+	.string "Quizá lo encuentres en la\l"
+	.string "TORRE QUEMADA.$"
 
 EcruteakCity_Text_Sign:
-	.string "ECRUTEAK CITY\n"
-	.string "A Historical City\p"
-	.string "Where the Past Meets the Present$"
+	.string "CIUDAD IRIS\n"
+	.string "Una ciudad histórica\p"
+	.string "Donde conviven pasado y presente$"
 
 EcruteakCity_Text_TinTowerSign:
-	.string "TIN TOWER\p"
-	.string "A legendary POKéMON is said to\n"
-	.string "roost here.$"
+	.string "TORRE HOJALATA\p"
+	.string "Se dice que un POKéMON legendario\n"
+	.string "se posa aquí.$"
 
 EcruteakCity_Text_OfficeSign:
-	.string "Barrier Station to TIN TOWER\p"
-	.string "No Trespassing by the Unworthy.$"
+	.string "Puesto de control de la TORRE\nHOJALATA\p"
+	.string "Prohibido el paso a los indignos.$"
 
 EcruteakCity_Text_GymSign:
-	.string "ECRUTEAK CITY POKéMON GYM\n"
-	.string "LEADER: MORTY\p"
-	.string "The Mystic Seer of the Future$"
+	.string "GIMNASIO POKéMON DE CIUDAD IRIS\n"
+	.string "LÍDER: MORTI\p"
+	.string "El Místico Adivino del Futuro$"
 
 EcruteakCity_Text_DanceTheaterSign:
-	.string "ECRUTEAK DANCE THEATER$"
+	.string "TEATRO DE DANZA DE CIUDAD IRIS$"
 
 EcruteakCity_Text_BurnedTowerSign:
-	.string "BURNED TOWER\p"
-	.string "It was destroyed by a mysterious\n"
-	.string "fire.\p"
-	.string "Please stay away, as it is unsafe.$"
+	.string "TORRE QUEMADA\p"
+	.string "Fue destruida por un fuego\n"
+	.string "misterioso.\p"
+	.string "Aléjate, por favor; es peligroso.$"

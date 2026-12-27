@@ -351,7 +351,7 @@ AzaleaTown_KurtsHouse_EventScript_KurtGsBall3::
 	release
 	end
 KurtsHouse_Text_BallAnyway:
-	.string "Anyway, can I make you some BALLS?$"
+	.string "En fin, ¿te hago unas BALLS?$"
 
 AzaleaTown_KurtsHouse_EventScript_OakPhoto::
 	msgbox KurtsHouse_Text_OakPhoto, MSGBOX_SIGN
@@ -401,120 +401,120 @@ AzaleaTown_KurtsHouse_Movement_KurtWalkDown:
 	step_end
 
 KurtsHouse_Text_KurtGetStarted:
-	.string "KURT: I'll get started right now!$"
+	.string "CÉSAR: ¡Empiezo ahora mismo!$"
 
 KurtsHouse_Text_KurtMakingBallsMustWait:
-	.string "Hm? Who are you?\p"
-	.string "{PLAYER}, eh? You want me to make\n"
-	.string "some BALLS?\p"
-	.string "Sorry, but that'll have to wait.\p"
-	.string "Do you know TEAM ROCKET?\n"
-	.string "Ah, don't worry.\p"
-	.string "I'll tell you anyhow.\p"
-	.string "TEAM ROCKET's an evil gang that\n"
-	.string "uses POKéMON for their dirty work.\p"
-	.string "They're supposed to have disbanded\n"
-	.string "three years ago.\p"
-	.string "Anyway, they're at the WELL,\n"
-	.string "cutting off SLOWPOKETAILS to sell!\p"
-	.string "So I'm going to go give them a\n"
-	.string "lesson in pain!\p"
-	.string "Hang on, SLOWPOKE! Old KURT\n"
-	.string "is on his way!$"
+	.string "¿Eh? ¿Quién eres?\p"
+	.string "{PLAYER}, ¿eh? ¿Quieres que\n"
+	.string "te haga BALLS?\p"
+	.string "Lo siento, tendrá que esperar.\p"
+	.string "¿Conoces al EQUIPO ROCKET?\n"
+	.string "Ah, no te preocupes.\p"
+	.string "Te lo contaré igualmente.\p"
+	.string "El EQUIPO ROCKET es una banda\n"
+	.string "malvada que usa POKéMON\n"
+	.string "para sus fechorías.\p"
+	.string "Se suponía que se disolvió\n"
+	.string "hace tres años.\p"
+	.string "En fin, están en el POZO,\n"
+	.string "¡cortando COLAS SLOWPOKE\npara venderlas!\p"
+	.string "¡Voy a darles una lección\n"
+	.string "de dolor!\p¡Aguantad, SLOWPOKE!\n"
+	.string "¡El viejo CÉSAR va en camino!$"
 
 KurtsHouse_Text_KurtHonoredToMakeBalls:
-	.string "KURT: Hi, {PLAYER}!\p"
-	.string "You handled yourself like a\n"
-	.string "real hero at the WELL.\p"
-	.string "I like your style!\p"
-	.string "I would be honored to make\n"
-	.string "BALLS for a trainer like you.\p"
-	.string "This is all I have now, \n"
-	.string "but take it.$"
+	.string "CÉSAR: ¡Hola, {PLAYER}!\p"
+	.string "Te portaste como un héroe\n"
+	.string "en el POZO.\p"
+	.string "¡Me gusta tu estilo!\p"
+	.string "Sería un honor hacer BALLS\n"
+	.string "para un entrenador como tú.\p"
+	.string "Esto es todo lo que tengo\n"
+	.string "ahora, pero tómalo.$"
 
 KurtsHouse_Text_KurtBallsFromApricorns:
-	.string "KURT: I make BALLS from BERRIES.\p"
-	.string "Collect them from trees and bring\n"
-	.string "'em to me in batches of 5.\p"
-	.string "I'll make BALLS out of them.$"
+	.string "CÉSAR: Hago BALLS con BAYAS.\p"
+	.string "Recógelas de los árboles y\n"
+	.string "tráemelas en lotes de 5.\p"
+	.string "Haré BALLS con ellas.$"
 
 KurtsHouse_Text_KurtAskYouHaveAnApricorn:
-	.string "KURT: You have 5 BERRIES for me?\p"
-	.string "Fine! I'll turn them into BALLS.$"
+	.string "CÉSAR: ¿Tienes 5 BAYAS\npara mí?\p"
+	.string "¡Bien! Las convertiré en BALLS.$"
 
 KurtsHouse_Text_KurtThatsALetdown:
-	.string "KURT: I don't see 5 {STR_VAR_1}s!$"
+	.string "CÉSAR: ¡No veo 5 {STR_VAR_1}!$"
 
 KurtsHouse_Text_KurtJustFinishedYourBall:
-	.string "KURT: Ah, {PLAYER}! \p"
-	.string "I just finished your BALL. Here!$"
+	.string "CÉSAR: ¡Ah, {PLAYER}! \p"
+	.string "Acabo de terminar tu BALL.\n¡Aquí tienes!$"
 
 KurtsHouse_Text_KurtTurnedOutGreat:
-	.string "KURT: That turned out great.\p"
-	.string "Try catching POKéMON with it.$"
+	.string "CÉSAR: Quedó genial.\p"
+	.string "Prueba a atrapar POKéMON\ncon ella.$"
 
 KurtsHouse_Text_KurtWhatIsThat:
-	.string "Wh-what is that?\p"
-	.string "I've never seen one before.\p"
-	.string "It looks a like a POKé BALL, but\n"
-	.string "it appears to be something else.\p"
-	.string "Let me check it for you.$"
+	.string "¿Q-qué es eso?\p"
+	.string "Nunca había visto una.\p"
+	.string "Parece una POKé BALL, pero\n"
+	.string "parece otra cosa.\p"
+	.string "Déjame revisarla.$"
 
 KurtsHouse_Text_KurtImCheckingItNow:
-	.string "I'm checking it now.$"
+	.string "La estoy revisando ahora.$"
 
 KurtsHouse_Text_KurtAhHaISee:
-	.string "Ah-ha! I see! So…$"
+	.string "¡Ajá! ¡Ya veo! Así que…$"
 
 KurtsHouse_Text_KurtThisBallStartedToShake:
-	.string "{PLAYER}!\p"
-	.string "This BALL started to shake\n"
-	.string "while I was checking it.\p"
-	.string "There must be something to this!$"
+	.string "¡{PLAYER}!\p"
+	.string "Esta BALL empezó a temblar\n"
+	.string "mientras la revisaba.\p"
+	.string "¡Debe de haber algo en esto!$"
 
 KurtsHouse_Text_Kurt_Whatwasthat:
-	.string "What was that sound?!\p"
-	.string "Let's go outside to investigate!$"
+	.string "¿¡Qué fue ese ruido?!\p"
+	.string "¡Salgamos a investigar!$"
 
 KurtsHouse_Text_GranddaughterSlowpokeGone:
-	.string "The SLOWPOKE are gone… \n"
-	.string "Were they taken away by bad people?$"
+	.string "Los SLOWPOKE se han ido… \n"
+	.string "¿Se los llevaron los malos?$"
 
 KurtsHouse_Text_GranddaughterLonely:
-	.string "Grandpa's gone… I'm so lonely…$"
+	.string "El abuelo se ha ido…\nEstoy muy sola…$"
 
 KurtsHouse_Text_GranddaughterSlowpokeBack:
-	.string "The SLOWPOKE my dad gave me came back!\p"
-	.string "Its TAIL is growing back too!$"
+	.string "¡El SLOWPOKE que me dio mi\n"
+	.string "padre ha vuelto!\p¡Su COLA también está\nvolviendo a crecer!$"
 
 KurtsHouse_Text_GranddaughterDad:
-	.string "Dad works at SILPH where\n"
-	.string "he studies POKé BALLS.\p"
-	.string "I have to stay home\n"
-	.string "with Grandpa and SLOWPOKE.$"
+	.string "Papá trabaja en SILPH, donde\n"
+	.string "estudia las POKé BALLS.\p"
+	.string "Tengo que quedarme en casa\n"
+	.string "con el abuelo y SLOWPOKE.$"
 
 KurtsHouse_Text_GranddaughterHelp:
-	.string "I get to help Grandpa now!\p"
-	.string "We'll make good BALLS\n"
-	.string "for you, so please wait!$"
+	.string "¡Ahora ayudo al abuelo!\p"
+	.string "¡Te haremos buenas BALLS,\n"
+	.string "así que espera, por favor!$"
 
 KurtsHouse_Text_GranddaughterFun:
-	.string "It's fun to make BALLS!$"
+	.string "¡Es divertido hacer BALLS!$"
 
 KurtsHouse_Text_GranddaughterSound:
-	.string "Did that sound come from\n"
-	.string "ILEX FOREST????$"
+	.string "¿Ese ruido vino del\n"
+	.string "ENCINAR????$"
 
 KurtsHouse_Text_Forest:
-	.string "Did you check ILEX FOREST yet?\n"
-	.string "It sounds very restless.$"
+	.string "¿Ya revisaste el ENCINAR?\n"
+	.string "Suena muy inquieto.$"
 
 KurtsHouse_Text_Slowpoke:
-	.string "SLOWPOKE: … Yawn?$"
+	.string "SLOWPOKE: … ¿Bostezo?$"
 
 KurtsHouse_Text_OakPhoto:
-	.string "…A young PROF. OAK?$"
+	.string "…¿Un joven PROF. OAK?$"
 
 KurtsHouse_Text_CelebiStatue:
-	.string "It's a statue of the forest's\n"
-	.string "protector.$"
+	.string "Es una estatua del protector\n"
+	.string "del bosque.$"

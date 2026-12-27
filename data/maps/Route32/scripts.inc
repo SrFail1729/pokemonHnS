@@ -324,198 +324,198 @@ Route32_Movement_SlowpokeRight::
 	step_end
 
 Route32_Text_CooltrainerM_WhatsTheHurry:
-	.string "Wait up!\n"
-	.string "What's the hurry?$"
+	.string "¡Espera!\n"
+	.string "¿A qué viene tanta prisa?$"
 
 Route32_Text_CooltrainerM_AideIsWaiting:
-	.string "{PLAYER}, right?\n"
-	.string "Some guy wearing glasses\p"
-	.string "was looking for you.\p"
-	.string "See for yourself. He's waiting for\n"
-	.string "you at the POKéMON CENTER.$"
+	.string "{PLAYER}, ¿verdad?\n"
+	.string "Un tipo con gafas\p"
+	.string "te buscaba.\p"
+	.string "Compruébalo tú. Te espera\n"
+	.string "en el CENTRO POKéMON.$"
 
 Route32_Text_CooltrainerM_SproutTower:
-	.string "Have you gone to SPROUT TOWER?\n"
-	.string "If you ever visit VIOLET CITY,\p"
-	.string "they'll expect you to train there.\n"
-	.string "That's basic for trainers.\p"
-	.string "Go to SPROUT TOWER!$"
+	.string "¿Has ido a la TORRE\n"
+	.string "BELLSPROUT? Si visitas\nCIUDAD MALVA,\p"
+	.string "querrán que entrenes allí.\n"
+	.string "Es básico para entrenadores.\p"
+	.string "¡Ve a la TORRE BELLSPROUT!$"
 
 Route32_Text_CooltrainerM_VioletGym:
-	.string "Have you gone to the POKéMON GYM?\n"
-	.string "You can test your POKéMON and\p"
-	.string "yourself there.\n"
-	.string "It's a rite of passage for all\p"
-	.string "trainers!$"
+	.string "¿Has ido al GIMNASIO\n"
+	.string "POKéMON? Allí puedes ponerte\p"
+	.string "a prueba tú y tus POKéMON.\n"
+	.string "Es un rito de paso para\p"
+	.string "todos los entrenadores!$"
 
 Route32_Text_CooltrainerM_HaveThisSeed:
-	.string "You have some good POKéMON there.\n"
-	.string "It must be from the training you\p"
-	.string "gave them around VIOLET CITY.\n"
-	.string "The training at the GYM must have\p"
-	.string "been especially helpful. As a\n"
-	.string "souvenir of VIOLET CITY, take this.\p"
-	.string "It increases the power of GRASS-\n"
-	.string "type moves.$"
+	.string "Tienes buenos POKéMON.\n"
+	.string "Será por el entrenamiento\p"
+	.string "que les diste en MALVA.\n"
+	.string "El del GIMNASIO debió de\p"
+	.string "ayudar mucho. Como recuerdo\n"
+	.string "de CIUDAD MALVA, toma esto.\p"
+	.string "Aumenta la potencia de los\n"
+	.string "movimientos de tipo PLANTA.$"
 
 Route32_Text_CooltrainerM_Experiences:
-	.string "Your experiences in VIOLET CITY\n"
-	.string "should be useful for your journey.$"
+	.string "Tu experiencia en CIUDAD\n"
+	.string "MALVA te servirá en el viaje.$"
 
 Route32_Text_SlowpokeTailOffer:
-	.string "How would you like to have this\n"
-	.string "tasty, nutritious SLOWPOKETAIL?\p"
-	.string "For you right now, just\n"
-	.string "¥1,000,000!\p"
-	.string "You'll want this!$"
+	.string "¿Te gustaría tener esta\n"
+	.string "sabrosa y nutritiva\n"
+	.string "COLA SLOWPOKE?\p"
+	.string "Para ti ahora mismo, ¡solo\n"
+	.string "¥1.000.000!\p¡La querrás!$"
 
 Route32_Text_ThoughtKidsLoaded:
-	.string "Tch! I thought kids\n"
-	.string "these days were loaded…$"
+	.string "¡Bah! Creía que los niños\n"
+	.string "de hoy estaban forrados…$"
 
 Route32_Text_RefusedSlowpokeTail:
-	.string "You don't want it?\n"
-	.string "Then scram. Shoo!$"
+	.string "¿No la quieres?\n"
+	.string "Pues lárgate. ¡Fuera!$"
 
 Route32_Text_FisherJustin_Seen:
-	.string "Whoa!\p"
-	.string "You made me lose that fish!$"
+	.string "¡Guau!\p¡Me has hecho perder\n"
+	.string "ese pez!$"
 
 Route32_Text_FisherJustin_Beaten:
-	.string "Sploosh!$"
+	.string "¡Plas!$"
 
 Route32_Text_FisherJustin_After:
-	.string "Calm, collected… The essence of\n"
-	.string "fishing and POKéMON is the same.$"
+	.string "Calma, serenidad… La esencia\n"
+	.string "de pescar y de los POKéMON\nes la misma.$"
 
 Route32_Text_FisherRalph1_Seen:
-	.string "I'm really good at both\n"
-	.string "fishing and POKéMON.\p"
-	.string "I'm not about to lose to any kid!$"
+	.string "Soy muy bueno pescando\n"
+	.string "y con los POKéMON.\p"
+	.string "¡No perderé ante un niño!$"
 
 Route32_Text_FisherRalph1_Beaten:
-	.string "Tch! I tried to rush\n"
-	.string "things…$"
+	.string "¡Bah! Intenté "
+	.string "ir con prisas…$"
 
 Route32_Text_FisherRalph1_After:
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "POKéMON are lifelong friends!$"
+	.string "Pescar es una pasión\npara toda la vida.\p"
+	.string "¡Los POKéMON son amigos\n"
+	.string "para toda la vida!$"
 
 Route32_Text_FisherHenry_Seen:
-	.string "My POKéMON? Freshly caught!$"
+	.string "¿Mis POKéMON? ¡Recién\natrapados!$"
 
 Route32_Text_FisherHenry_Beaten:
-	.string "SPLASH?$"
+	.string "¿SALPICADURA?$"
 
 Route32_Text_FisherHenry_After:
-	.string "Freshly caught POKéMON are\n"
-	.string "no match for properly raised ones.$"
+	.string "Los POKéMON recién atrapados\n"
+	.string "no pueden con los bien\ncriados.$"
 
 Route32_Text_YoungsterAlbert_Seen:
-	.string "I haven't seen you around before.\n"
-	.string "So you think you are pretty tough?$"
+	.string "No te había visto por aquí.\n"
+	.string "¿Te crees muy duro?$"
 
 Route32_Text_YoungsterAlbert_Beaten:
-	.string "You're strong!$"
+	.string "¡Eres fuerte!$"
 
 Route32_Text_YoungsterAlbert_After:
-	.string "I'm going to try to be the\n"
-	.string "best with my favorites.\p"
-	.string "I'm not using the same tough\n"
-	.string "POKéMON as everyone else.$"
+	.string "Intentaré ser el mejor\n"
+	.string "con mis favoritos.\p"
+	.string "No uso los mismos POKéMON\n"
+	.string "duros que los demás.$"
 
 Route32_Text_YoungsterGordon_Seen:
-	.string "I found some good POKéMON\n"
-	.string "in the grass!\p"
-	.string "I think they'll do it for me!$"
+	.string "¡Encontré buenos POKéMON\n"
+	.string "en la hierba!\p"
+	.string "¡Creo que me servirán!$"
 
 Route32_Text_YoungsterGordon_Beaten:
-	.string "Darn. I thought I could win.$"
+	.string "Maldita sea. Creí que\nganaría.$"
 
 Route32_Text_YoungsterGordon_After:
-	.string "The grass is full of\n"
-	.string "clingy things.$"
+	.string "La hierba está llena de\n"
+	.string "cosas que se pegan.$"
 
 Route32_Text_CamperRoland_Seen:
-	.string "That glance… It's intriguing.$"
+	.string "Esa mirada… Intriga.$"
 
 Route32_Text_CamperRoland_Beaten:
-	.string "Hmmm. This is disappointing.$"
+	.string "Mmm. Esto decepciona.$"
 
 Route32_Text_CamperRoland_After:
-	.string "If you don't want to battle,\n"
-	.string "just avoid eye contact.$"
+	.string "Si no quieres luchar,\n"
+	.string "evita el contacto visual.$"
 
 Route32_Text_PicnickerLiz1_Seen:
-	.string "Uh-huh. Yeah, and you know…\p"
-	.string "Pardon? Battle? I'm on the phone.\n"
-	.string "Oh, all right. But make it fast.$"
+	.string "Ajá. Sí, y ya sabes…\p"
+	.string "¿Perdón? ¿Luchar? Estoy al\n"
+	.string "teléfono. Vale. Pero rápido.$"
 
 Route32_Text_PicnickerLiz1_Beaten:
-	.string "Oh! I've got to relieve\n"
-	.string "my anger!$"
+	.string "¡Oh! ¡Tengo que desahogar\n"
+	.string "mi ira!$"
 
 Route32_Text_PicnickerLiz1_After:
-	.string "I was having a nice chat too.$"
+	.string "Y estaba teniendo una\ncharla agradable.$"
 
 Route32_Text_BirdKeeperPeter_Seen:
-	.string "That BADGE! It's from VIOLET CITY!\n"
-	.string "You beat FALKNER?$"
+	.string "¡Esa MEDALLA! ¡Es de CIUDAD\n"
+	.string "MALVA! ¿Venciste a PEGASO?$"
 
 Route32_Text_BirdKeeperPeter_Beaten:
-	.string "I know what my weaknesses are.$"
+	.string "Sé cuáles son mis puntos\ndébiles.$"
 
 Route32_Text_BirdKeeperPeter_After:
-	.string "I should train again at the\n"
-	.string "GYM in VIOLET CITY.$"
+	.string "Debería entrenar otra vez\n"
+	.string "en el GIMNASIO de MALVA.$"
 
 Route32_Text_RoarIntro:
-	.string "WROOOOAR! PEOPLE RUN WHEN I\n"
-	.string "ROAR! BUT YOU CAME LOOKING!\p"
-	.string "THAT PLEASES ME! NOW TAKE THIS!$"
+	.string "¡GRRRR! ¡LA GENTE HUYE\n"
+	.string "CUANDO RUJO! ¡PERO TÚ VINISTE!\p"
+	.string "¡ESO ME GUSTA! ¡TOMA ESTO!$"
 
 Route32_Text_RoarOutro:
-	.string "WROOOOAR! IT'S ROAR!\p"
-	.string "EVEN POKéMON RUN FROM A GOOD\n"
-	.string "ROAR!$"
+	.string "¡GRRRR! ¡ES RUGIDO!\p"
+	.string "¡HASTA LOS POKéMON HUYEN\n"
+	.string "DE UN BUEN RUGIDO!$"
 
 Route32_Text_MeetFrieda:
-	.string "FRIEDA: Yahoo!\p"
-	.string "I'm FRIEDA of the WEEKDAY FAMILY!\n"
-	.string "Nice to meet you!\p"
-	.string "If you can guess my favorite day,\n"
-	.string "I'll give you a reward.$"
+	.string "VICKI: ¡Yujuu!\p"
+	.string "¡Soy VICKI, de los HERMANOS\n"
+	.string "SEMANALES! ¡Encantada!\p"
+	.string "Si adivinas mi día favorito,\n"
+	.string "te daré una recompensa.$"
 
 Route32_Text_FriedaGivesGift:
-	.string "Here's a POISON BARB for you!$"
+	.string "¡Aquí tienes una\nFLECHA VENENOSA!$"
 
 Route32_Text_FriedaGaveGift:
-	.string "FRIEDA: Give it to a POKéMON\n"
-	.string "that has POISON-type moves.\p"
-	.string "Oh!\p"
-	.string "It's wicked!\p"
-	.string "You'll be shocked how good it\n"
-	.string "makes poison moves!$"
+	.string "VICKI: Dásela a un POKéMON\n"
+	.string "con movimientos VENENO.\p"
+	.string "¡Oh!\p¡Es malvada!\p"
+	.string "¡Te sorprenderá lo bien que\n"
+	.string "hace a los movimientos\n"
+	.string "venenosos!$"
 
 Route32_Text_FriedaFriday:
-	.string "FRIEDA: Hiya! What day do\n"
-	.string "you like?\p"
-	.string "I love Friday. No doubt about\n"
-	.string "it!\p"
-	.string "Don't you think it's great too?$"
+	.string "VICKI: ¡Hola! ¿Qué día\n"
+	.string "te gusta?\p"
+	.string "Me encanta el viernes.\n"
+	.string "¡Sin duda!\p"
+	.string "¿No crees que es genial?$"
 
 Route32_Text_FriedaNope:
-	.string "FRIEDA: Not that one!$"
+	.string "VICKI: ¡Ese no!$"
 
 Route32_Text_Sign1:
-	.string "ROUTE 32\p"
-	.string "VIOLET CITY - AZALEA TOWN$"
+	.string "RUTA 32\p"
+	.string "CIUDAD MALVA - PUEBLO AZALEA$"
 
 Route32_Text_Sign2:
-	.string "RUINS OF ALPH\n"
-	.string "EAST ENTRANCE$"
+	.string "RUINAS ALFA\n"
+	.string "ENTRADA ESTE$"
 
 Route32_Text_Sign3:
-	.string "UNION CAVE\n"
-	.string "AHEAD$"
+	.string "CUEVA UNIÓN\n"
+	.string "MÁS ADELANTE$"

@@ -219,55 +219,55 @@ NewBarkTown_Movement_FaceDown:
 	step_end
 
 NewBarkTown_Text_LabSign:
-	.string "PROF.ELM'S LAB$"
+	.string "LAB. DEL PROF. ELM$"
 
 NewBarkTown_Text_Door:
-	.string "The door is locked.$"
+	.string "La puerta está cerrada con llave.$"
 
 NewBarkTown_Text_Wooper:
 	.string "WOOPER: Woooooop.$"
 
 NewBarkTown_Text_FatManState2:
-	.string "Wow, your POKéGEAR is impressive!\n"
-	.string "Did your mom get it for you?$"
+	.string "¡Guau, tu POKéGEAR es impresionante!\n"
+	.string "¿Te lo ha comprado tu madre?$"
 
 NewBarkTown_Text_FatManState3:
-	.string "Yo, {PLAYER}!\p"
-	.string "I hear PROF.ELM discovered\n"
-	.string "some new POKéMON.$"
+	.string "¡Eh, {PLAYER}!\p"
+	.string "Dicen que el PROF. ELM ha\n"
+	.string "descubierto un POKéMON nuevo.$"
 
 NewBarkTown_Text_LassState2:
-	.string "Wait, {PLAYER}!\p"
-	.string "It's dangerous to go out\n"
-	.string "without a POKéMON!\p"
-	.string "Wild POKéMON jump out of the grass\n"
-	.string "on the way to the next town.$"
+	.string "¡Espera, {PLAYER}!\p"
+	.string "Es peligroso salir sin\n"
+	.string "un POKéMON!\p"
+	.string "Los POKéMON salvajes salen de\n"
+	.string "la hierba camino al otro pueblo.$"
 
 NewBarkTown_Text_LassState3:
-	.string "Oh! Your POKéMON is adorable!\n"
-	.string "I wish I had one!$"
+	.string "¡Oh! ¡Tu POKéMON es adorable!\n"
+	.string "¡Ojalá tuviera uno!$"
 
 NewBarkTown_Text_LassState4:
-	.string "Hi, {PLAYER}! Leaving again?\p"
-	.string "You should tell your mom if\n"
-	.string "you are leaving.$"
+	.string "¡Hola, {PLAYER}! ¿Te vas otra vez?\p"
+	.string "Deberías avisar a tu madre\n"
+	.string "si te marchas.$"
 
 NewBarkTown_Text_LassState5:
-	.string "Call your mom on your POKéGEAR\n"
-	.string "to let her know how you're doing.$\p"
+	.string "Llama a tu madre con el POKéGEAR\n"
+	.string "para contarle cómo te va.$\p"
 
 NewBarkTown_Text_Silver1:
 	.string ". . .\p"
-	.string "So this is the famous ELM\n"
-	.string "POKéMON LAB…$"
+	.string "Así que este es el famoso\n"
+	.string "LABORATORIO POKéMON de ELM…$"
 
 NewBarkTown_Text_Silver2:
-	.string "…What are you staring at?$"
+	.string "…¿Qué miras?$"
 
 NewBarkTown_Text_Sign:
-	.string "NEW BARK TOWN\p"
-	.string "The Town Where the Winds of\n"
-	.string "a New Beginning Blow$"
+	.string "PUEBLO PRIMAVERA\p"
+	.string "El pueblo donde soplan los\n"
+	.string "vientos de un nuevo comienzo$"
 
 NewBarkTown_EventScript_PlayersHouseMailbox::
 	msgbox NewBarkTown_Text_PlayersHouse, MSGBOX_SIGN
@@ -278,7 +278,7 @@ NewBarkTown_EventScript_ElmsHouseMailbox::
 	end
 
 NewBarkTown_Text_PlayersHouse:
-	.string "{PLAYER}'S HOUSE$"
+	.string "CASA DE {PLAYER}$"
 
 NewBarkTown_Text_ElmsHouse:
-	.string "PROF.ELM'S HOUSE$"
+	.string "CASA DEL PROF. ELM$"

@@ -83,103 +83,103 @@ SlowpokeWell_B1F_Movement_Kurt:
 	step_end
 
 SlowpokeWell_B1F_Text_KurtIntro:
-	.string "KURT: Hey there, {PLAYER}!\p"
-	.string "The guard up top took off when\n"
-	.string "I shouted at him.\p"
-	.string "But then I took a tumble down\n"
-	.string "the WELL.\p"
-	.string "I slammed down hard on my back,\n"
-	.string "so I can't move.\p"
-	.string "Rats! If I were fit, my POKéMON\n"
-	.string "would've punished them…\p"
-	.string "Ah, it can't be helped.\p"
-	.string "{PLAYER}, show them how gutsy\n"
-	.string "you are in my place!$"
+	.string "CÉSAR: ¡Eh, {PLAYER}!\p"
+	.string "El guardia de arriba huyó\n"
+	.string "cuando le grité.\p"
+	.string "Pero luego me caí por\nel POZO.\p"
+	.string "Me di un golpe fuerte en\n"
+	.string "la espalda y no puedo\nmoverme.\p"
+	.string "¡Maldita sea! Si estuviera\n"
+	.string "bien, mis POKéMON les\n"
+	.string "habrían castigado…\p"
+	.string "Ah, no hay remedio.\p"
+	.string "¡{PLAYER}, muéstrales tus\n"
+	.string "agallas en mi lugar!$"
 
 SlowpokeWell_B1F_Text_KurtAfter:
-	.string "KURT: Way to go, {PLAYER}!\p"
-	.string "TEAM ROCKET has taken off.\p"
-	.string "My back's better too.\n"
-	.string "Let's get out of here.$"
+	.string "CÉSAR: ¡Bien hecho, {PLAYER}!\p"
+	.string "El EQUIPO ROCKET se ha ido.\p"
+	.string "Mi espalda también está mejor.\n"
+	.string "Salgamos de aquí.$"
 
 SlowpokeWell_B1F_Text_GruntM29Seen:
-	.string "Darn! I was standing guard up\n"
-	.string "top when some old coot yelled\l"
-	.string "at me.\p"
-	.string "He startled me so much that\n"
-	.string "I fell down here.\p"
-	.string "I think I'll vent my anger by\n"
-	.string "taking it out on you!$"
+	.string "¡Maldita sea! "
+	.string "Vigilaba arriba\n"
+	.string "cuando un viejo me gritó.\p"
+	.string "Me asustó tanto que me\n"
+	.string "caí aquí.\p"
+	.string "¡Creo que descargaré mi\n"
+	.string "ira contigo!$"
 
 SlowpokeWell_B1F_Text_GruntM29Beaten:
-	.string "Arrgh! This is NOT my day!$"
+	.string "¡Arrgh! ¡Hoy NO es mi día!$"
 
 SlowpokeWell_B1F_Text_GruntM29After:
-	.string "Sure, we've been hacking the\n"
-	.string "tails off SLOWPOKE and selling\l"
-	.string "them.\p"
-	.string "Everything we do is for profit.\p"
-	.string "That's right! We're TEAM ROCKET,\n"
-	.string "and we'll do anything for money!$"
+	.string "Claro, hemos estado cortando\n"
+	.string "colas a los SLOWPOKE y\nlvendiéndolas.\p"
+	.string "Todo lo hacemos por dinero.\p"
+	.string "¡Eso es! ¡Somos el EQUIPO\n"
+	.string "ROCKET y haremos lo que\n"
+	.string "sea por dinero!$"
 
 SlowpokeWell_B1F_Text_ProtonSeen:
-	.string "What do you want?\p"
-	.string "If you interrupt our work,\n"
-	.string "don't expect any mercy!$"
+	.string "¿Qué quieres?\p"
+	.string "Si interrumpes nuestro\n"
+	.string "trabajo, ¡no esperes piedad!$"
 
 SlowpokeWell_B1F_Text_ProtonBeaten:
-	.string "You did OK today,\n"
-	.string "but wait till next time!$"
+	.string "Hoy lo hiciste bien,\n"
+	.string "¡pero espera a la próxima!$"
 
 SlowpokeWell_B1F_Text_ProtonAfter:
-	.string "Yeah, TEAM ROCKET was broken up\n"
-	.string "three years ago.\p"
-	.string "The boss went into hiding.\p"
-	.string "But we continued our activities\n"
-	.string "underground!\p"
-	.string "A small obstacle like you won't be\n"
-	.string "much of a problem for our mission.\p"
-	.string "I advise you to be very afraid of\n"
-	.string "what is to come!$"
+	.string "Sí, el EQUIPO ROCKET se\n"
+	.string "disolvió hace tres años.\p"
+	.string "El jefe se escondió.\p"
+	.string "¡Pero seguimos con nuestras\n"
+	.string "actividades en secreto!\p"
+	.string "Un obstáculo pequeño como\n"
+	.string "tú no será problema para\n"
+	.string "nuestra misión.\p¡Te aconsejo que temas\n"
+	.string "mucho lo que viene!$"
 
 SlowpokeWell_B1F_Text_GruntM2Seen:
-	.string "Hyuck-hyuck-hyuck!\n"
-	.string "Quit taking SLOWPOKETAILS?\p"
-	.string "You're nuts!\n"
-	.string "If we obeyed you, TEAM ROCKET's\l"
-	.string "rep would be ruined!$"
+	.string "¡Ji, ji, ji!\n"
+	.string "¿Dejar de coger COLAS\n"
+	.string "SLOWPOKE?\p¡Estás loco!\n"
+	.string "Si te obedeciéramos, la fama\n"
+	.string "del EQUIPO ROCKET se\nlarruinaría!$"
 
 SlowpokeWell_B1F_Text_GruntM2Beaten:
-	.string "Hyuck…\n"
-	.string "Too strong…$"
+	.string "Ji…\n"
+	.string "Demasiado fuerte…$"
 
 SlowpokeWell_B1F_Text_GruntM2After:
-	.string "We need the money,\n"
-	.string "but selling SLOWPOKETAILS?\p"
-	.string "It's tough being a ROCKET GRUNT!$"
+	.string "Necesitamos el dinero,\n"
+	.string "¿pero vender COLAS SLOWPOKE?\p"
+	.string "¡Es duro ser un RECLUTA\nROCKET!$"
 
 SlowpokeWell_B1F_Text_GruntF1Seen:
-	.string "Stop taking TAILS?\p"
-	.string "Yeah, just try to defeat all\n"
-	.string "of us!$"
+	.string "¿Dejar de coger COLAS?\p"
+	.string "Sí, ¡intenta vencernos\n"
+	.string "a todos!$"
 
 SlowpokeWell_B1F_Text_GruntF1Beaten:
-	.string "You rotten brat!$"
+	.string "¡Mocoso podrido!$"
 
 SlowpokeWell_B1F_Text_GruntF1After:
-	.string "SLOWPOKETAILS grow back fast!\p"
-	.string "What's wrong with selling them?$"
+	.string "¡Las COLAS SLOWPOKE vuelven\na crecer rápido!\p"
+	.string "¿Qué hay de malo en\nvenderlas?$"
 
 SlowpokeWell_B1F_Text_SlowpokeWithMail:
-	.string "A SLOWPOKE with its TAIL cut off…\p"
-	.string "Huh? It has MAIL.\n"
-	.string "Read it?$"
+	.string "Un SLOWPOKE con la COLA\n"
+	.string "cortada…\p"
+	.string "¿Eh? Tiene una CARTA.\n¿Leerla?$"
 
 SlowpokeWell_B1F_Text_SlowpokeMail:
-	.string "{PLAYER} read the MAIL.\p"
-	.string "Be good and look after the\n"
-	.string "house with Grandpa and SLOWPOKE.\p"
-	.string "Love, Dad$"
+	.string "{PLAYER} leyó la CARTA.\p"
+	.string "Pórtate bien y cuida la casa\n"
+	.string "con el abuelo y SLOWPOKE.\p"
+	.string "Con cariño, papá$"
 
 SlowpokeWell_B1F_Text_TaillessSlowpoke:
-	.string "A SLOWPOKE with its TAIL cut off…$"
+	.string "Un SLOWPOKE con la COLA\ncortada…$"

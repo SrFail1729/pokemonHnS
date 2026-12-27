@@ -18,15 +18,15 @@ CherrygroveCity_House1_EventScript_Kid::
 	end
 
 CherrygroveCity_GymSpeechHouse_Text_PokefanM:
-	.string "You're trying to see how good\n"
-	.string "you are as a POKéMON trainer?\p"
-	.string "You better visit the POKéMON\n"
-	.string "GYMS all over JOHTO and collect\l"
-	.string "BADGES.$"
+	.string "¿Quieres saber lo bueno que\n"
+	.string "eres como entrenador POKéMON?\p"
+	.string "Mejor visita los GIMNASIOS\n"
+	.string "POKéMON de todo JOHTO y reúne\l"
+	.string "MEDALLAS.$"
 
 CherrygroveCity_GymSpeechHouse_Text_BugCatcher:
-	.string "When I get older, I'm going to\n"
-	.string "be a GYM LEADER!\p"
-	.string "I make my POKéMON battle with\n"
-	.string "my friend's to make them\l"
-	.string "tougher!$"
+	.string "Cuando sea mayor, ¡seré\n"
+	.string "LÍDER DE GIMNASIO!\p"
+	.string "Hago luchar a mis POKéMON con\n"
+	.string "los de mi amigo para que se\l"
+	.string "hagan más fuertes!$"

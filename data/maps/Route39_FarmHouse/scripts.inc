@@ -80,63 +80,63 @@ Route39_FarmHouse_EventScript_FarmerM_NotEnough::
 	end
 
 Route39_Text_FarmerMSickCow:
-	.string "My MILTANK ain't givin' me\n"
-	.string "milk no more.\p"
-	.string "This here FARM's got famous milk.\p"
-	.string "Most everyone wants a drink.\p"
-	.string "It'll give me lots o' milk if'n\n"
-	.string "I feed it lots o' BERRIES,\l"
-	.string "I reckon.$"
+	.string "Mi MILTANK ya no me da\n"
+	.string "leche.\p"
+	.string "Esta granja tiene una leche famosa.\p"
+	.string "Casi todo el mundo quiere probarla.\p"
+	.string "Me dará mucha leche si le\n"
+	.string "doy muchas BAYAS,\l"
+	.string "digo yo.$"
 
 Route39_Text_FarmerMBuyMilk:
-	.string "How'd you like my MOOMOO MILK?\p"
-	.string "It's my pride and joy, there.\p"
-	.string "Give it to POKéMON to restore HP!\p"
-	.string "I'll give it to ya fer just\n"
+	.string "¿Qué te parece mi LECHE MU-MU?\p"
+	.string "Es mi orgullo, sí señor.\p"
+	.string "¡Dásela a un POKéMON y le\nrestaurará los PS!\p"
+	.string "Te la dejo por solo\n"
 	.string "¥500.$"
 
 Route39_Text_FarmerMGotMilk:
-	.string "Here ya go!\n"
-	.string "Drink up'n enjoy!$"
+	.string "¡Aquí tienes!\n"
+	.string "¡Bébela y disfruta!$"
 
 Route39_Text_FarmerMNoMoney:
-	.string "Sorry, there.\n"
-	.string "No cash, no sale!$"
+	.string "Lo siento.\n"
+	.string "¡Sin dinero no hay venta!$"
 
 Route39_Text_FarmerMNoRoom:
-	.string "I reckon yer PACK's full.$"
+	.string "Parece que tu MOCHILA está llena.$"
 
 Route39_Text_FarmerMNoSale:
-	.string "You don't want it?\n"
-	.string "Come again, hear?$"
+	.string "¿No la quieres?\n"
+	.string "Vuelve cuando quieras, ¿eh?$"
 
 Route39FarmHouse_Text_WouldYouLikeAnother:
-	.string "How bout another?$"
+	.string "¿Otra?$"
 
 Route39_Text_GotMilk:
-	.string "{PLAYER} got MOOMOO MILK.$"
+	.string "{PLAYER} consiguió LECHE MU-MU.$"
 
 Route39_Text_FarmerMMilking:
-	.string "I best go do my milkin'.$"
+	.string "Será mejor que vaya a ordeñar.$"
 
 Route39_Text_FarmerFInTrouble:
-	.string "Our milk even goes out to\n"
-	.string "KANTO.\p"
-	.string "So if our own MILTANK won't\n"
-	.string "give us any milk, we're in trouble.$"
+	.string "Nuestra leche llega hasta\n"
+	.string "Kanto.\p"
+	.string "Así que si nuestro MILTANK no\n"
+	.string "nos da leche, estamos en un apuro.$"
 
 Route39_Text_FarmerFHealedMiltank:
-	.string "You fixed our MILTANK, hon.\n"
-	.string "Now it gives MOOMOO MILK again.\p"
-	.string "Here's somethin' fer your trouble.$"
+	.string "Curaste a nuestro MILTANK, cielo.\n"
+	.string "Ahora vuelve a dar LECHE MU-MU.\p"
+	.string "Esto es por las molestias.$"
 
 Route39_Text_FarmerFSnatchSpeech:
-	.string "That there's SNATCH.\p"
-	.string "It's a tricky move that lets\n"
-	.string "a POKéMON steal a foe's move\l"
-	.string "right before it's used.\p"
-	.string "If more than one POKéMON use\n"
-	.string "SNATCH, only the slowest one\l"
-	.string "will end up stealing the move.\p"
-	.string "Use it smart, hon. Timing is\n"
-	.string "everything.$"
+	.string "Eso es ROBO.\p"
+	.string "Es un movimiento tramposo que\n"
+	.string "permite robar el movimiento\l del rival justo antes de\l"
+	.string "que lo use.\p"
+	.string "Si varios POKéMON usan\n"
+	.string "ROBO, solo el más lento\l"
+	.string "acabará robando el movimiento.\p"
+	.string "Úsalo con cabeza, cielo. El\n"
+	.string "momento lo es todo.$"

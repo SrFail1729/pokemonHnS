@@ -190,22 +190,22 @@ BurnedTower_B1F_Movement_EusineLeave:
 	step_end
 
 BurnedTowerB1FEusineText:
-	.string "EUSINE: I'm shocked!\p"
-	.string "SUICUNE raced by like a blur,\n"
-	.string "right in front of my eyes!\p"
-	.string "For ten years I chased\n"
-	.string "SUICUNE, and I finally got to\l"
-	.string "see it.\p"
-	.string "I'm all choked up!\p"
-	.string "{PLAYER}, I owe this all to you!\p"
-	.string "Thank you!\p"
-	.string "I heard that the legendary\n"
-	.string "POKéMON of ECRUTEAK test\l"
-	.string "chosen humans by allowing them\l"
-	.string "to get close.\p"
-	.string "I'm going to track SUICUNE.\p"
-	.string "{PLAYER}, let's meet again!\p"
-	.string "Farewell!$"
+	.string "EUSINE: ¡Estoy asombrado!\p"
+	.string "¡SUICUNE pasó como una ráfaga,\n"
+	.string "justo ante mis ojos!\p"
+	.string "Perseguí a SUICUNE durante diez\n"
+	.string "años, y por fin pude\l"
+	.string "verlo.\p"
+	.string "¡Estoy emocionadísimo!\p"
+	.string "¡{PLAYER}, te lo debo todo a ti!\p"
+	.string "¡Gracias!\p"
+	.string "Oí que los POKéMON legendarios\n"
+	.string "de IRIS ponen a prueba a los\l"
+	.string "humanos elegidos dejándoles\l"
+	.string "acercarse.\p"
+	.string "Voy a seguir a SUICUNE.\p"
+	.string "¡{PLAYER}, nos veremos otra vez!\p"
+	.string "¡Adiós!$"
 
 
 BurnedTower_B1F_EventScript_Item_Taunt::

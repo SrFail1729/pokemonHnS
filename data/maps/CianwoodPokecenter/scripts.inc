@@ -35,14 +35,14 @@ CianwoodPokemoncenter_EventScript_FisherGiveTentacool::
 	end
 
 CianwoodPokemoncenter_Text_Fisher1:
-	.string "As far as water POKéMON go,\n"
-	.string "TENTACOOL is the best by a\l"
-	.string "nautical mile!$"
+	.string "En cuanto a Pokémon de agua,\n"
+	.string "¡TENTACOOL es el mejor con\l"
+	.string "mucha diferencia!$"
 
 CianwoodPokemoncenter_Text_Fisher2:
-	.string "You seem like you need a water\n"
-	.string "POKéMON.\p"
-	.string "Here, take this one, I have plenty.$"
+	.string "Parece que necesitas un Pokémon\n"
+	.string "de agua.\p"
+	.string "Toma este, tengo de sobra.$"
 
 CianwoodPokecenter_EventScript_Lass::
 	lock
@@ -53,9 +53,9 @@ CianwoodPokecenter_EventScript_Lass::
 	end
 
 CianwoodCity_Text_PokecenterLass:
-	.string "Did you meet the POKéMANIAC?\p"
-	.string "He's always bragging about his\n"
-	.string "rare POKéMON.$"
+	.string "¿Conociste al POKéMANÍACO?\p"
+	.string "Siempre presume de sus\n"
+	.string "Pokémon raros.$"
 
 
 CianwoodGym_EventScript_GymGuide::
@@ -74,25 +74,25 @@ CianwoodGym_EventScript_GymGuideAfter::
 	end
 
 CianwoodCity_Text_GymGuide:
-	.string "The POKéMON GYM trainers here are\n"
-	.string "macho bullies.\p"
-	.string "If I stick around, they might\n"
-	.string "come after me.\p"
-	.string "Here's some advice: the GYM LEADER\n"
-	.string "uses the FIGHTING-type.\p"
-	.string "So you should confound him with\n"
-	.string "psychic POKéMON.\p"
-	.string "Wipe out his POKéMON before they\n"
-	.string "can use their physical strength.\p"
-	.string "And those boulders in the middle\n"
-	.string "of the GYM?\p"
-	.string "If you don't move them correctly,\n"
-	.string "you won't reach the GYM LEADER.\p"
-	.string "If you get stuck, go outside.$"
+	.string "Los entrenadores del GIMNASIO\n"
+	.string "son unos matones machitos.\p"
+	.string "Si me quedo por aquí, quizá\n"
+	.string "vengan a por mí.\p"
+	.string "Un consejo: el LÍDER usa\n"
+	.string "el tipo LUCHA.\p"
+	.string "Así que confúndelo con\n"
+	.string "Pokémon psíquicos.\p"
+	.string "Acaba con sus Pokémon antes de que\n"
+	.string "usen su fuerza física.\p"
+	.string "¿Y esas rocas en medio\n"
+	.string "del GIMNASIO?\p"
+	.string "Si no las mueves bien,\n"
+	.string "no llegarás hasta el LÍDER.\p"
+	.string "Si te atascas, sal fuera.$"
 
 CianwoodCity_Text_GymGuideWin:
-	.string "{PLAYER}! You won!\n"
-	.string "I could tell by looking at you!$"
+	.string "¡{PLAYER}! ¡Has ganado!\n"
+	.string "¡Se te notaba en la cara!$"
 
 CianwoodPokecenter_EventScript_Nerd::
 	lock
@@ -103,8 +103,8 @@ CianwoodPokecenter_EventScript_Nerd::
 	end
 
 CianwoodCity_Text_PokecenterSuperNerd:
-	.string "I love showing off the POKéMON\n"
-	.string "that I've raised.\p"
-	.string "Don't you?\p"
-	.string "I'm going to get into a bunch of\n"
-	.string "battles, and show off my POKéMON!$"
+	.string "Me encanta presumir de los Pokémon\n"
+	.string "que he criado.\p"
+	.string "¿A ti no?\p"
+	.string "¡Voy a meterme en un montón de\n"
+	.string "combates y presumir de ellos!$"

@@ -33,76 +33,76 @@ Route26_EventScript_Richard::
 	end
 
 Route26_Text_CooltrainermJakeSeen:
-    .string "I'm making my final preparations\n"
-    .string "for the POKéMON LEAGUE.$"
+    .string "Estoy haciendo mis últimos\n"
+    .string "preparativos para la Liga Pokémon.$"
 
 Route26_Text_CooltrainermJakeBeaten:
-    .string "I blew it!$"
+    .string "¡La he fastidiado!$"
 
 Route26_Text_CooltrainermJakeAfter:
-    .string "It's going to be tough to win at\n"
-    .string "the LEAGUE.\p"
-    .string "I need to do some more training.\p"
-    .string "I hear that the LEAGUE's ELITE\n"
-    .string "FOUR are tougher than GYM LEADERS.$"
+    .string "Ganar en la Liga va a\n"
+    .string "ser duro.\p"
+    .string "Necesito entrenar un poco más.\p"
+    .string "Dicen que el Alto Mando es más\n"
+    .string "duro que los Líderes de Gimnasio.$"
 
 Route26_Text_CooltrainermGavenSeen:
-    .string "By experiencing tough battles, you\n"
-    .string "gain power.$"
+    .string "Al vivir combates duros,\n"
+    .string "ganas poder.$"
 
 Route26_Text_CooltrainermGavenBeaten:
-    .string "Gaah! Life is even tougher!$"
+    .string "¡Aaah! ¡La vida es aún más dura!$"
 
 Route26_Text_CooltrainermGavenAfter:
-    .string "To get to POKéMON LEAGUE, you have\n"
-    .string "to get through VICTORY ROAD.\p"
-    .string "But VICTORY ROAD is tough.\p"
-    .string "Practically nobody goes there!$"
+    .string "Para llegar a la Liga Pokémon\n"
+    .string "tienes que pasar la Calle Victoria.\p"
+    .string "Pero la Calle Victoria es dura.\p"
+    .string "¡Prácticamente nadie va allí!$"
 
 Route26_Text_CooltrainerfJoyceSeen:
-    .string "Since you've come this far,\n"
-    .string "you must be good.\p"
-    .string "I'm going to give this battle\n"
-    .string "everything I've got!$"
+    .string "Si has llegado hasta aquí,\n"
+    .string "debes de ser bueno.\p"
+    .string "¡Voy a darlo todo en\n"
+    .string "este combate!$"
 
 Route26_Text_CooltrainerfJoyceBeaten:
-    .string "No! I don't believe this!$"
+    .string "¡No! ¡No me lo creo!$"
 
 Route26_Text_CooltrainerfJoyceAfter:
-    .string "I've defeated eight GYM LEADERS,\n"
-    .string "so I was feeling confident.\p"
-    .string "I'll have to try harder next time.$"
+    .string "He derrotado a ocho Líderes de\nGimnasio y estaba confiada.\p"
+    .string "Tendré que esforzarme más la\n"
+    .string "próxima vez.$"
 
 Route26_Text_CooltrainerfBethSeen:
-    .string "I lost to a trainer named {RIVAL}.\p"
-    .string "He was really strong, but…\p"
-    .string "It was as if he absolutely had to\n"
-    .string "win at any cost.\p"
-    .string "I felt sorry for his POKéMON.$"
+    .string "Perdí contra un ENTRENADOR\nllamado {RIVAL}.\p"
+    .string "Era muy fuerte, pero…\p"
+    .string "Era como si tuviera que ganar\n"
+    .string "a toda costa.\p"
+    .string "Me dieron pena sus POKéMON.$"
 
 Route26_Text_CooltrainerfBethBeaten:
-    .string "POKéMON aren't tools of war.$"
+    .string "Los POKéMON no son armas de guerra.$"
 
 Route26_Text_CooltrainerfBethAfter:
-    .string "POKéMON are in-valuable, lifelong\n"
-    .string "partners.$"
+    .string "Los POKéMON son compañeros\n"
+    .string "valiosos para toda la vida.$"
 
 Route26_Text_PsychicRichardSeen:
-    .string "Wow, look at all those BADGES!\n"
-    .string "I'm impressed.\p"
-    .string "But you're not satisfied by just\n"
-    .string "collecting them, right?$"
+    .string "¡Guau, cuántas MEDALLAS!\n"
+    .string "Estoy impresionado.\p"
+    .string "Pero no te conformas solo con\n"
+    .string "coleccionarlas, ¿verdad?$"
 
 Route26_Text_PsychicRichardBeaten:
-    .string "Good battle!$"
+    .string "¡Buen combate!$"
 
 Route26_Text_PsychicRichardAfter:
-    .string "People and POKéMON grow from their\n"
-    .string "experiences.\p"
-    .string "Don't get lazy and complacent.$"
+    .string "Las personas y los POKéMON\ncrecen con sus experiencias.\p"
+    .string "No te vuelvas perezoso ni\n"
+    .string "te conformes.$"
 
 Route26_Text_Sign:
-    .string "ROUTE 26\p"
-    .string "POKéMON LEAGUE\n"
-    .string "RECEPTION GATE$"
+    .string "RUTA 26\p"
+    .string "LIGA POKéMON\n"
+    .string "PUERTA DE RECEPCIÓN$"
 

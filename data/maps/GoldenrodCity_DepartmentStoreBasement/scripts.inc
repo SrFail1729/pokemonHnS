@@ -190,27 +190,27 @@ GoldenrodCity_DepartmentStoreBasement_Movement_Boulder3:
 
 
 GoldenrodDeptStore_Text_BlackBeltMove:
-	.string "MACHOKE, help us move that boulder!$"
+	.string "¡MACHOKE, ayúdanos a mover esa roca!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt1:
-    .string "Hey, kid! You're holding us up!\p"
-    .string "Our policy is to work behind the\n"
-    .string "scenes where no one can see us!$"
+    .string "¡Eh, niño! ¡Nos estás retrasando!\p"
+    .string "Nuestra política es trabajar entre\n"
+    .string "bastidores, donde nadie nos vea!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt2:
-    .string "I lose my passion for work if\n"
-    .string "someone's watching.\p"
-    .string "Come on, kid, scoot!$"
+    .string "Pierdo la pasión por el trabajo si\n"
+    .string "alguien me mira.\p"
+    .string "Venga, niño, ¡largo!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt3:
-    .string "Oohah! Oohah!\p"
-    .string "What do you need kid?\l"
-    .string "I'm working here!$"
+    .string "¡Uoah! ¡Uoah!\p"
+    .string "¿Qué necesitas, niño?\l"
+    .string "¡Estoy trabajando!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt3After:
-    .string "Oohah! Oohah!\p"
-    .string "The stuff on the ground's junk.\p"
-    .string "Take it if you want it!$"
+    .string "¡Uoah! ¡Uoah!\p"
+    .string "Lo del suelo es basura.\p"
+    .string "¡Cógelo si lo quieres!$"
 
 GoldenrodDeptStore_Text_B1FMachoke:
-    .string "MACHOKE: Maaacho!$"
+    .string "MACHOKE: ¡Maaacho!$"

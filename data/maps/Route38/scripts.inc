@@ -56,102 +56,102 @@ Route38_EventScript_Item_LaxIncense::
 	end
 
 Route38_Text_BirdKeeperTobySeen:
-	.string "Fly high into the sky,\n"
-	.string "my beloved bird POKéMON!$"
+	.string "¡Volad alto hacia el cielo,\n"
+	.string "mis queridos POKéMON pájaro!$"
 
 Route38_Text_BirdKeeperTobyBeaten:
-	.string "I feel like just flying\n"
-	.string "away now.$"
+	.string "Me apetece salir volando\n"
+	.string "de aquí ahora mismo.$"
 
 Route38_Text_BirdKeeperTobyAfter:
-	.string "I plan to train in CIANWOOD CITY\n"
-	.string "to teach my POKéMON how to FLY.$"
+	.string "Pienso entrenar en Ciudad\nOrquídea para enseñar a mis\l"
+	.string "POKéMON a usar VUELO.$"
 
 Route38_Text_SchoolboyChad1Seen:
-	.string "Let me try something\n"
-	.string "I learned today.$"
+	.string "Déjame probar algo que\n"
+	.string "aprendí hoy.$"
 
 Route38_Text_SchoolboyChad1Beaten:
-	.string "I didn't study enough,\n"
-	.string "I guess.$"
+	.string "No estudié lo suficiente,\n"
+	.string "supongo.$"
 
 Route38_Text_SchoolboyChadAfter:
-	.string "I have to take so many\n"
-	.string "tests, I don't have much\l"
-	.string "time for POKéMON.\p"
-	.string "So when I do get to play,\n"
-	.string "I really concentrate.$"
+	.string "Tengo que hacer tantos\n"
+	.string "exámenes que no me queda\l"
+	.string "tiempo para los POKéMON.\p"
+	.string "Así que cuando puedo jugar,\n"
+	.string "me concentro de verdad.$"
 
 Route38_Text_LassDana1Seen:
-	.string "You seem to be good at\n"
-	.string "POKéMON.\p"
-	.string "If you are, how about\n"
-	.string "giving me some advice?$"
+	.string "Parece que se te dan bien\n"
+	.string "los POKéMON.\p"
+	.string "Si es así, ¿me darías\n"
+	.string "algún consejo?$"
 
 Route38_Text_LassDana1Beaten:
-	.string "I see. So you can battle\n"
-	.string "that way.$"
+	.string "Ya veo. Así que se puede\n"
+	.string "luchar de esa forma.$"
 
 Route38_Text_LassDanaAfter:
-	.string "I know something good!\p"
-	.string "MOOMOO FARM's milk is\n"
-	.string "famous for its flavor.$"
+	.string "¡Sé algo bueno!\p"
+	.string "La leche de la Granja Mu-Mu\n"
+	.string "es famosa por su sabor.$"
 
 Route38_Text_BeautyValerieSeen:
-	.string "Hi! Aren't you a cute\n"
-	.string "trainer!\p"
-	.string "May I see your POKéMON?$"
+	.string "¡Hola! ¡Qué entrenador tan\n"
+	.string "mono eres!\p"
+	.string "¿Puedo ver tus POKéMON?$"
 
 Route38_Text_BeautyValerieBeaten:
-	.string "I'm glad I got to see\n"
-	.string "your POKéMON!$"
+	.string "¡Me alegro de haber visto\n"
+	.string "tus POKéMON!$"
 
 Route38_Text_BeautyValerieAfter:
-	.string "When I see POKéMON, it\n"
-	.string "seems to soothe my nerves.$"
+	.string "Cuando veo POKéMON, parece\n"
+	.string "que se me calman los nervios.$"
 
 Route38_Text_SailorHarrySeen:
-	.string "I've been overseas, so I\n"
-	.string "know about all sorts of\l"
-	.string "POKéMON!$"
+	.string "He estado en el extranjero,\n"
+	.string "así que conozco todo tipo\l"
+	.string "de POKéMON!$"
 
 Route38_Text_SailorHarryBeaten:
-	.string "Your skill is world class!$"
+	.string "¡Tu nivel es de clase mundial!$"
 
 Route38_Text_SailorHarryAfter:
-	.string "All kinds of people around\n"
-	.string "the world live happily with\l"
+	.string "Gente de todo el mundo vive\n"
+	.string "feliz junto a los\l"
 	.string "POKéMON.$"
 
 Route38_Text_BeautyOliviaSeen:
-	.string "Don't you think my POKéMON\n"
-	.string "and I are beautiful?$"
+	.string "¿No crees que mis POKéMON\n"
+	.string "y yo somos preciosos?$"
 
 Route38_Text_BeautyOliviaBeaten:
-	.string "We drink MOOMOO MILK every\n"
-	.string "day.$"
+	.string "Bebemos LECHE MU-MU todos\n"
+	.string "los días.$"
 
 Route38_Text_BeautyOliviaAfter:
-	.string "MOOMOO MILK is good for\n"
-	.string "beauty and health,\p"
-	.string "but inconveniently, they\n"
-	.string "only sell one bottle at a time.$"
+	.string "La LECHE MU-MU es buena para\n"
+	.string "la belleza y la salud,\p"
+	.string "pero, qué fastidio, solo\n"
+	.string "venden una botella cada vez.$"
 
 Route38_Text_Sign:
-	.string "ROUTE 38\p"
-	.string "OLIVINE CITY - ECRUTEAK CITY$"
+	.string "RUTA 38\p"
+	.string "Ciudad Olivo - Ciudad Iris$"
 
 Route38_Text_TrainerTips:
-	.string "TRAINER TIPS\p"
-	.string "If a POKéMON is trying to\n"
-	.string "evolve, you can stop it.\p"
-	.string "Press the B Button during\n"
-	.string "evolution to cancel it.\p"
-	.string "That startles the POKéMON\n"
-	.string "and stops its evolution.$"
+	.string "CONSEJOS\p"
+	.string "Si un POKéMON intenta\n"
+	.string "evolucionar, puedes pararlo.\p"
+	.string "Pulsa el botón B durante la\n"
+	.string "evolución para cancelarla.\p"
+	.string "Eso sobresalta al POKéMON\n"
+	.string "y detiene su evolución.$"
 
 
 Route38_Text_WaterSign:
-	.string "NO SWIMMING OR FISHING.\n"
-	.string "WATER FOR FARMING ONLY.\p"
-	.string "-ECRUTEAK COUNCIL$"
+	.string "PROHIBIDO NADAR Y PESCAR.\n"
+	.string "AGUA SOLO PARA RIEGO.\p"
+	.string "-AYUNTAMIENTO DE CIUDAD IRIS$"

@@ -10,13 +10,13 @@ BlackthornMart_EventScript_BlackBelt::
 	end
 
 BlackthornMart_Text_CooltrainerM:
-	.string "You can't buy MAX REVIVE, but it\n"
-	.string "fully restores a fainted POKéMON.\p"
-	.string "Beware--it won't restore PP, the\n"
-	.string "POWER POINTS needed for moves.$"
+	.string "El MÁX. REVIVIR no se vende, pero\n"
+	.string "reanima del todo a un POKéMON.\p"
+	.string "Ojo: no restaura los PP, los\n"
+	.string "PUNTOS DE PODER de los movimientos.$"
 
 BlackthornMart_Text_BlackBelt:
-	.string "MAX REPEL keeps weak POKéMON away\n"
-	.string "from you.\p"
-	.string "It's the longest lasting of the\n"
-	.string "REPEL sprays.$"
+	.string "El REPELENTE MÁXIMO aleja de ti\n"
+	.string "a los POKéMON débiles.\p"
+	.string "Es el repelente que más\n"
+	.string "dura de todos.$"

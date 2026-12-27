@@ -50,17 +50,17 @@ Cherrygrove_Pokemart_Pokemart:
 	end
 
 Cherrygrove_Pokemart_Text_CooltrainerM:
-	.string "They're fresh out of POKé BALLS!\p"
-	.string "When will they get more of them?$"
+	.string "¡Se han quedado sin POKé BALLS!\p"
+	.string "¿Cuándo traerán más?$"
 
 Cherrygrove_Pokemart_Text_CooltrainerM_PokeBallsInStock:
-	.string "POKé BALLS are in stock!\n"
-	.string "Now I can catch POKéMON!$"
+	.string "¡Hay POKé BALLS en stock!\n"
+	.string "¡Ahora podré atrapar POKéMON!$"
 
 Cherrygrove_Pokemart_Text_Youngster:
-	.string "When I was walking in the grass, a\n"
-	.string "bug POKéMON poisoned my POKéMON!\p"
-	.string "I just kept going, but then my\n"
-	.string "POKéMON fainted.\p"
-	.string "You should keep an ANTIDOTE\n"
-	.string "with you.$"
+	.string "Cuando caminaba por la hierba, un\n"
+	.string "POKéMON bicho envenenó al mío.\p"
+	.string "Seguí adelante, pero luego mi\n"
+	.string "POKéMON se debilitó.\p"
+	.string "Deberías llevar un ANTÍDOTO\n"
+	.string "contigo.$"

@@ -276,144 +276,144 @@ EventScript_EggHatch::
 	end
 
 Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon:
-	.string "I'm the DAY-CARE MAN.\p"
-	.string "I help take care of the precious\n"
-	.string "POKéMON of TRAINERS.\p"
-	.string "If you'd like me to raise your POKéMON,\n"
-	.string "have a word with my wife.$"
+	.string "Soy el SEÑOR de la GUARDERÍA.\p"
+	.string "Ayudo a cuidar los preciados\n"
+	.string "POKéMON de los ENTRENADORES.\p"
+	.string "Si quieres que críe a tu POKéMON,\n"
+	.string "habla con mi mujer.$"
 
 Route117_Text_DoYouWantEgg:
-	.string "Ah, it's you!\p"
-	.string "We were raising your POKéMON,\n"
-	.string "and my goodness, were we surprised!\p"
-	.string "Your POKéMON had an EGG!\p"
-	.string "We don't know how it got there,\n"
-	.string "but your POKéMON had it.\p"
-	.string "You do want it, yes?$"
+	.string "¡Ah, eres tú!\p"
+	.string "Estábamos criando a tu POKéMON\n"
+	.string "y, ¡madre mía, qué sorpresa!\p"
+	.string "¡Tu POKéMON tenía un HUEVO!\p"
+	.string "No sabemos cómo llegó ahí,\n"
+	.string "pero tu POKéMON lo tenía.\p"
+	.string "Lo quieres, ¿verdad?$"
 
 Route117_Text_YourMonIsDoingFine:
-	.string "Ah, it's you! Good to see you.\n"
-	.string "Your {STR_VAR_1}'s doing fine.$"
+	.string "¡Ah, eres tú! Me alegro de verte.\n"
+	.string "Tu {STR_VAR_1} está bien.$"
 
 Route117_Text_IllKeepIt:
-	.string "Well then, I'll keep it.\n"
-	.string "Thanks!$"
+	.string "Bueno, pues me lo quedo.\n"
+	.string "¡Gracias!$"
 
 Route117_Text_YouHaveNoRoomForIt:
-	.string "You have no room for it…\n"
-	.string "Come back when you've made room.$"
+	.string "No tienes sitio para él…\n"
+	.string "Vuelve cuando hayas hecho sitio.$"
 
 Route117_Text_ReceivedEgg:
-	.string "{PLAYER} received the EGG from\n"
-	.string "the DAY-CARE MAN.$"
+	.string "{PLAYER} recibió el HUEVO del\n"
+	.string "SEÑOR de la GUARDERÍA.$"
 
 Route117_Text_TakeGoodCareOfIt:
-	.string "Take good care of it.$"
+	.string "Cuídalo bien.$"
 
 Route117_Text_FriendlyWithOtherTrainersMon:
-	.string "By the way, about your {STR_VAR_1},\n"
-	.string "it seemed to be friendly with\l"
-	.string "{STR_VAR_2}'s {STR_VAR_3}.\p"
-	.string "I may even have seen it receiving\n"
-	.string "a piece of MAIL.$"
+	.string "Por cierto, sobre tu {STR_VAR_1}:\n"
+	.string "parecía llevarse bien con\l"
+	.string "{STR_VAR_2} y su {STR_VAR_3}.\p"
+	.string "Incluso creo que lo vi recibir\n"
+	.string "una CARTA.$"
 
 @ Unused
 Route117_Text_SeeWifeIfYouWantToPickUpMon:
-	.string "If you want to pick up your POKéMON,\n"
-	.string "have a word with my wife.$"
+	.string "Si quieres recoger a tu POKéMON,\n"
+	.string "habla con mi mujer.$"
 
 Route117_Text_YourMonsAreDoingFine:
-	.string "Ah, it's you! Your {STR_VAR_1} and\n"
-	.string "{STR_VAR_2} are doing fine.$"
+	.string "¡Ah, eres tú! Tu {STR_VAR_1} y\n"
+	.string "tu {STR_VAR_2} están bien.$"
 
 Route117_Text_IWillKeepDoYouWantIt:
-	.string "I really will keep it.\n"
-	.string "You do want this, yes?$"
+	.string "De verdad que me lo quedo.\n"
+	.string "Lo quieres, ¿verdad?$"
 
 Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon:
-	.string "I'm the DAY-CARE LADY.\p"
-	.string "We can raise POKéMON for you.\p"
-	.string "Would you like us to raise one?$"
+	.string "Soy la SEÑORA de la GUARDERÍA.\p"
+	.string "Podemos criar POKéMON por ti.\p"
+	.string "¿Quieres que criemos uno?$"
 
 Route117_PokemonDayCare_Text_WhichMonShouldWeRaise:
-	.string "Which POKéMON should we raise for\n"
-	.string "you?$"
+	.string "¿Qué POKéMON deberíamos criar\n"
+	.string "para ti?$"
 
 Route117_PokemonDayCare_Text_WellRaiseYourMon:
-	.string "Fine, we'll raise your {STR_VAR_1}\n"
-	.string "for a while.\p"
-	.string "Come back for it later.$"
+	.string "Vale, criaremos a tu {STR_VAR_1}\n"
+	.string "durante un tiempo.\p"
+	.string "Vuelve a por él más tarde.$"
 
 Route117_PokemonDayCare_Text_WeCanRaiseOneMore:
-	.string "We can raise two of your POKéMON.\n"
-	.string "Would you like us to raise one more?$"
+	.string "Podemos criar dos de tus POKéMON.\n"
+	.string "¿Quieres que criemos uno más?$"
 
 Route117_PokemonDayCare_Text_HusbandWasLookingForYou:
-	.string "My husband was looking for you.$"
+	.string "Mi marido te estaba buscando.$"
 
 Route117_PokemonDayCare_Text_FineThenComeAgain:
-	.string "Oh, fine, then.\n"
-	.string "Come again.$"
+	.string "Oh, vale, entonces.\n"
+	.string "Vuelve cuando quieras.$"
 
 Route117_PokemonDayCare_Text_NotEnoughMoney:
-	.string "You don't have enough money…$"
+	.string "No tienes suficiente dinero…$"
 
 Route117_PokemonDayCare_Text_TakeOtherOneBackToo:
-	.string "Will you take back the other one,\n"
-	.string "too?$"
+	.string "¿Te llevarás también\n"
+	.string "al otro?$"
 
 Route117_PokemonDayCare_Text_ComeAgain:
-	.string "Fine.\n"
-	.string "Come again.$"
+	.string "Vale.\n"
+	.string "Vuelve cuando quieras.$"
 
 Route117_PokemonDayCare_Text_GoodToSeeYou:
-	.string "Ah, it's you! Good to see you.\n"
-	.string "Your POKéMON can only be doing good!$"
+	.string "¡Ah, eres tú! Me alegro de verte.\n"
+	.string "¡Tu POKéMON seguro que está bien!$"
 
 Route117_PokemonDayCare_Text_YourMonHasGrownXLevels:
-	.string "By level, your {STR_VAR_1} has\n"
-	.string "grown by {STR_VAR_2}.$"
+	.string "En niveles, tu {STR_VAR_1} ha\n"
+	.string "subido {STR_VAR_2}.$"
 
 Route117_PokemonDayCare_Text_YourTeamIsFull:
-	.string "Your POKéMON team is full.\n"
-	.string "Make room, then come see me.$"
+	.string "Tu equipo POKéMON está lleno.\n"
+	.string "Haz sitio y ven a verme.$"
 
 @ Unused
 Route117_PokemonDayCare_Text_TakeBackWhichMon:
-	.string "Which POKéMON will you take back?$"
+	.string "¿Qué POKéMON te llevarás?$"
 
 Route117_PokemonDayCare_Text_ItWillCostX:
-	.string "If you want your {STR_VAR_1} back,\n"
-	.string "it will cost ¥{STR_VAR_2}.$"
+	.string "Si quieres recuperar a tu\n"
+	.string "{STR_VAR_1}, costará ¥{STR_VAR_2}.$"
 
 Route117_PokemonDayCare_Text_HeresYourMon:
-	.string "Perfect!\n"
-	.string "Here's your POKéMON.$"
+	.string "¡Perfecto!\n"
+	.string "Aquí tienes tu POKéMON.$"
 
 Route117_PokemonDayCare_Text_TookBackMon:
-	.string "{PLAYER} took back {STR_VAR_1} from\n"
-	.string "the DAY-CARE LADY.$"
+	.string "{PLAYER} recuperó a {STR_VAR_1}\n"
+	.string "de la SEÑORA de la GUARDERÍA.$"
 
 Route117_PokemonDayCare_Text_YouHaveJustOneMon:
-	.string "Oh? But you have just one\n"
+	.string "¿Eh? Pero solo tienes un\n"
 	.string "POKéMON.\p"
-	.string "Come back another time.$"
+	.string "Vuelve en otra ocasión.$"
 
 Route117_PokemonDayCare_Text_TakeYourMonBack:
-	.string "Will you take your POKéMON back?$"
+	.string "¿Te llevarás a tu POKéMON?$"
 
 Route117_PokemonDayCare_Text_WhatWillYouBattleWith:
-	.string "If you leave me that POKéMON,\n"
-	.string "what will you battle with?\p"
-	.string "Come back another time.$"
+	.string "Si me dejas ese POKéMON,\n"
+	.string "¿con qué combatirás?\p"
+	.string "Vuelve en otra ocasión.$"
 
 Text_EggHatchHuh:
-	.string "Huh?$"
+	.string "¿Eh?$"
 
 Route117_PokemonDayCare_Text_YoullBeLeftWithJustOne:
-	.string "Huh?\n"
-	.string "Now, now.\p"
-	.string "If you leave that POKéMON with\n"
-	.string "me, you'll be left with just one.\p"
-	.string "You will be better off if you catch\n"
-	.string "some more, I dare say.$"
+	.string "¿Eh?\n"
+	.string "Vamos, vamos.\p"
+	.string "Si me dejas ese POKéMON,\n"
+	.string "te quedarás con solo uno.\p"
+	.string "Te conviene capturar algunos\n"
+	.string "más, diría yo.$"

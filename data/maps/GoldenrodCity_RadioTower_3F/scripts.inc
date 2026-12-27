@@ -131,103 +131,103 @@ GoldenrodCity_RadioTower_3F_EventScript_Sign2::
 	end
 
 GoldenrodCity_RadioTower_3F_Text_CardKeySlot:
-	.string "It's the CARD KEY slot.$"
+	.string "Es la ranura de la LLAVE MAGNÉTICA.$"
 
 GoldenrodCity_RadioTower_3F_Text_InsertedCardKey:
-	.string "{PLAYER} inserted the CARD KEY.$"
+	.string "{PLAYER} introdujo la LLAVE MAGNÉTICA.$"
  
 GoldenrodCity_RadioTower_3F_Text_Open:
-	.string "The gate is open.$"
+	.string "La puerta está abierta.$"
 
 GoldenrodCity_RadioTower_3F_Text_PersonnelSign:
-	.string "3F PERSONNEL$"
+	.string "PLANTA 3 PERSONAL$"
 
 GoldenrodCity_RadioTower_3F_Text_PokemonMusicSign:
-	.string "POKéMON MUSIC with Host DJ BEN$"
+	.string "MÚSICA POKéMON con el DJ NARDO$"
 
 GoldenrodCity_RadioTower_3F_Text_SuperNerd:
-	.string "We have recordings of the cries\n"
-	.string "of all POKéMON that have been\l"
-	.string "found.\p"
-	.string "We must have about 400 kinds.$"
+	.string "Tenemos grabaciones de los gritos\n"
+	.string "de todos los POKéMON que se han\l"
+	.string "encontrado.\p"
+	.string "Debemos de tener unas 400 clases.$"
 
 GoldenrodCity_RadioTower_3F_Text_GymGuideRockets:
-	.string "To trainers, POKéMON are their\n"
-	.string "beloved partners.\p"
-	.string "It's terrible how TEAM ROCKET is\n"
-	.string "trying to control POKéMON.$"
+	.string "Para los entrenadores, los POKéMON\n"
+	.string "son sus queridos compañeros.\p"
+	.string "Es terrible cómo el EQUIPO ROCKET\n"
+	.string "intenta controlar a los POKéMON.$"
 
 GoldenrodCity_RadioTower_3F_Text_GymGuide:
-	.string "We run 24 hours a day to broadcast\n"
-	.string "entertaining programs.\p"
-	.string "I'll do my best to run around the\n"
-	.string "clock too!$"
+	.string "Emitimos 24 horas al día programas\n"
+	.string "entretenidos.\p"
+	.string "¡Yo también haré todo lo posible\n"
+	.string "por no parar!$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFPleaseSave:
-	.string "The TEAM ROCKET boss has locked\n"
-	.string "himself in.\p"
-	.string "But the DIRECTOR can open it.\p"
-	.string "He's up on the fifth floor.\p"
-	.string "Please save him!$"
+	.string "El jefe del EQUIPO ROCKET se ha\n"
+	.string "encerrado dentro.\p"
+	.string "Pero el DIRECTOR puede abrirlo.\p"
+	.string "Está en la quinta planta.\p"
+	.string "¡Sálvalo, por favor!$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFDirectorSafe:
-	.string "Is the DIRECTOR safe?$"
+	.string "¿Está a salvo el DIRECTOR?$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFHeroGift:
-	.string "Thank you! You're my hero!\p"
-	.string "This is a token of my appreciation.$"
+	.string "¡Gracias! ¡Eres mi héroe!\p"
+	.string "Esto es una muestra de mi gratitud.$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFSunnyDay:
-	.string "It's SKILL SWAP. It swaps the ability\n"
-	.string "of one POKéMON with another's.$"
+	.string "Es INTERCAMBIO. Intercambia la\n"
+	.string "habilidad de un POKéMON con otro.$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFMarvelous:
-	.string "You were simply marvelous!$"
+	.string "¡Estuviste simplemente maravilloso!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM7Seen:
-	.string "I've been given strict orders.\p"
-	.string "I'm to crush anyone who challenges\n"
-	.string "TEAM ROCKET!$"
+	.string "He recibido órdenes estrictas.\p"
+	.string "Debo aplastar a quien desafíe al\n"
+	.string "EQUIPO ROCKET!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM7Beaten:
-	.string "What?!$"
+	.string "¡¿Qué?!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM7After:
-	.string "I failed in my duties…\p"
-	.string "ARCHER will be so upset...$"
+	.string "He fallado en mi deber…\p"
+	.string "ARCHER se enfadará mucho...$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM8Seen:
-	.string "It feels great ordering POKéMON\n"
-	.string "to commit crimes.$"
+	.string "Sienta genial ordenar a los POKéMON\n"
+	.string "que cometan delitos.$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM8Beaten:
-	.string "You're kidding!$"
+	.string "¡Estás de broma!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM8After:
-	.string "I feel lousy over losing!\p"
-	.string "Darn it! I hate useless POKéMON!$"
+	.string "¡Me siento fatal por perder!\p"
+	.string "¡Maldición! ¡Odio a los inútiles!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM9Seen:
-	.string "Why did the shutter open? Did you\n"
-	.string "have something to do with this?$"
+	.string "¿Por qué se abrió la persiana?\n"
+	.string "¿Tuviste algo que ver?$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM9Beaten:
-	.string "I'm done for!$"
+	.string "¡Estoy acabado!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM9After:
-	.string "What?! You made it past our men in\n"
-	.string "the UNDERGROUND?\p"
-	.string "How could you?$"
+	.string "¡¿Qué?! ¿Pasaste junto a nuestros\n"
+	.string "hombres en el SUBTERRÁNEO?\p"
+	.string "¿Cómo pudiste?$"
 
 GoldenrodCity_RadioTower_3F_Text_ScientistMarcSeen:
-	.string "An unknown child wandering here?\p"
-	.string "Who are you?$"
+	.string "¿Un niño desconocido por aquí?\p"
+	.string "¿Quién eres?$"
 
 GoldenrodCity_RadioTower_3F_Text_ScientistMarcBeaten:
-	.string "Tch! I took you too lightly!$"
+	.string "¡Tsk! ¡Te tomé demasiado a la ligera!$"
 
 GoldenrodCity_RadioTower_3F_Text_ScientistMarcAfter:
-	.string "Bwahahaha…\p"
-	.string "I can transmit as strong a signal\n"
-	.string "as I need from here.$"
+	.string "¡Buajajaja…\p"
+	.string "Puedo transmitir una señal tan\n"
+	.string "fuerte como necesite desde aquí.$"
 

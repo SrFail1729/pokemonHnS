@@ -293,20 +293,20 @@ TinTower_RoofDay_EventScript_KuniAfter::
 	end
 
 TinTower_RoofDay_Text_Kimono_AfterNotCaught:
-	.string "You have not only made HO-OH\n"
-	.string "appear, but you have also defeated\l"
-	.string "it...\p"
-	.string "There is nothing more for us to\n"
-	.string "say. Take care of yourself in your\l"
-	.string "journey...$"
+	.string "No solo has hecho aparecer a\n"
+	.string "HO-OH, sino que también lo has\l"
+	.string "vencido…\p"
+	.string "No tenemos nada más que decir.\n"
+	.string "Cuídate en tu\l"
+	.string "viaje…$"
 
 TinTower_RoofDay_Text_Kimono_AfterCaught:
-	.string "You have not only made HO-OH\n"
-	.string "appear, but you have also caught\l"
-	.string "it...\p"
-	.string "There is nothing more for us to\n"
-	.string "say. Take care of yourself in your\l"
-	.string "journey...$"
+	.string "No solo has hecho aparecer a\n"
+	.string "HO-OH, sino que también lo has\l"
+	.string "capturado…\p"
+	.string "No tenemos nada más que decir.\n"
+	.string "Cuídate en tu\l"
+	.string "viaje…$"
 
 TinTower_RoofDay_Movement_CameraPanUp:
 	walk_up
@@ -561,39 +561,39 @@ TinTower_RoofDay_Movement_Kimono_Dance_Shift_Right2:
 	step_end
 
 TinTower_RoofDay_Text_Zuki_Before::
-	.string "ZUKI: Go, face HO-OH. $"
+	.string "ZUKI: Ve, enfréntate a HO-OH. $"
 TinTower_RoofDay_Text_Naoko_Before::
-	.string "NAOKO: Go, face HO-OH. $"
+	.string "NAOKO: Ve, enfréntate a HO-OH. $"
 TinTower_RoofDay_Text_Miki_Before::
-	.string "MIKI: Go, face HO-OH. $"
+	.string "MIKI: Ve, enfréntate a HO-OH. $"
 TinTower_RoofDay_Text_Sayo_Before::
-	.string "SAYO: Go, face HO-OH. $"
+	.string "SAYO: Ve, enfréntate a HO-OH. $"
 TinTower_RoofDay_Text_Kuni_Before::
-	.string "KUNI: Go, face HO-OH. $"
+	.string "KUNI: Ve, enfréntate a HO-OH. $"
 
 TinTower_RoofDay_Text_Kimono_Opening::
-	.string "KIMONO GIRL: That's right.\n"
-	.string "This is where we welcome HO-OH.\p"
-	.string "When the dance we practiced many\n"
-	.string "days becomes one with the sound of the\p"
-	.string "CLEAR BELL we entrusted to you, then\n"
-	.string "HO-OH shall come down from the great\l"
-	.string "arch of the sky once again. $"
+	.string "CHICA KIMONO: Así es.\n"
+	.string "Aquí es donde recibimos a HO-OH.\p"
+	.string "Cuando el baile que practicamos\n"
+	.string "tantos días se una al sonido de la\p"
+	.string "CAMPANA CLARA que te confiamos,\n"
+	.string "HO-OH bajará de nuevo del gran\l"
+	.string "arco del cielo. $"
 
 TinTower_RoofDay_Text_Kimono_Closing1::
-	.string "That is indeed HO-OH...\n"
-	.string "The guardian of the sky from\p"
-	.string "ancient times... \p"
-	.string "So many have tried again and again,\n"
-	.string "only to fail...\p"
-	.string "{PLAYER}, your heart in complete\n"
-	.string "harmony with the CLEAR BELL has finally\p"
-	.string "allowed it to appear...\n"
-	.string "{PLAYER}, don't you see?\p"
-	.string "HO-OH... It must have been waiting for\n"
-	.string "someone like you all this time.\p"
-	.string "Wouldn't you agree? $"
+	.string "Es HO-OH de verdad…\n"
+	.string "El guardián del cielo desde\p"
+	.string "tiempos antiguos… \p"
+	.string "Tantos lo han intentado una y\n"
+	.string "otra vez, solo para fracasar…\p"
+	.string "{PLAYER}, tu corazón en completa\n"
+	.string "armonía con la CAMPANA CLARA ha\p"
+	.string "permitido por fin que aparezca…\n"
+	.string "{PLAYER}, ¿no lo ves?\p"
+	.string "HO-OH… Debe de haber estado\n"
+	.string "esperando a alguien como tú.\p"
+	.string "¿No estás de acuerdo? $"
 
 TinTower_RoofDay_Text_Kimono_After::
-	.string "You have done a great job.\n"
-	.string "Say hello to PROF.ELM for us.$"
+	.string "Has hecho un gran trabajo.\n"
+	.string "Saluda al PROF. ELM por nosotras.$"

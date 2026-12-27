@@ -37,15 +37,15 @@ MtMortar_2F_EventScript_Nerd::
 	end
 
 MtMortar_2F_Text_SupernerdHughSeen::
-	.string "Yo! MARKUS!$"
+	.string "¡Eh! ¡MARKUS!$"
 
 MtMortar_2F_Text_SupernerdHughBeaten:
-	.string "Sorry, my mistake.\n"
-	.string "I misjudged you.$"
+	.string "Perdona, fue un error.\n"
+	.string "Te juzgué mal.$"
 
 MtMortar_2F_Text_SupernerdHughAfter:
-	.string "I'm investigating MT.MORTAR,\n"
-	.string "but my pal's gone AWOL.\p"
-	.string "Have you seen a trainer who\n"
-	.string "has a SLOWPOKE that can use\l"
-	.string "STRENGTH?$"
+	.string "Estoy investigando el MONTE MORTERO,\n"
+	.string "pero mi amigo ha desaparecido.\p"
+	.string "¿Has visto a un entrenador que\n"
+	.string "tiene un SLOWPOKE que sabe\l"
+	.string "FUERZA?$"

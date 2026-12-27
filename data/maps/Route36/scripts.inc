@@ -208,110 +208,110 @@ Route36_Movement_SudoWoodo:
 	step_end
 
 Route36_Text_UseSquirtbottle:
-	.string "Use SQUIRTBOTTLE?$"
+	.string "¿Usar la REGADERA?$"
 
 Route36_Text_UsedSquirtbottle:
-	.string "{PLAYER} used the SQUIRTBOTTLE.$"
+	.string "¡{PLAYER} usó la REGADERA!$"
 
 Route36_Text_SudowoodoAttacked:
-	.string "The weird tree doesn't like the\n"
-	.string "SQUIRTBOTTLE!\p"
-	.string "The weird tree attacked!$"
+	.string "¡Al árbol raro no le gusta la\n"
+	.string "REGADERA!\p"
+	.string "¡El árbol raro atacó!$"
 
 Route36_Text_RockSmashGuy1:
-	.string "Wa-hey!\p"
-	.string "I was going to snap that tree\n"
-	.string "with my straight-arm punch.\p"
-	.string "But I couldn't! I'm a failure!$"
+	.string "¡Eh, tú!\p"
+	.string "Iba a partir ese árbol con mi\n"
+	.string "puñetazo de brazo recto.\p"
+	.string "¡Pero no pude! ¡Soy un fracasado!$"
 
 Route36_Text_RockSmashGuy2:
-	.string "Did you clear that wretched tree?\p"
-	.string "I'm impressed!\n"
-	.string "I want you to have this.$"
+	.string "¿Has quitado ese árbol maldito?\p"
+	.string "¡Estoy impresionado!\n"
+	.string "Quiero darte esto.$"
 
 Route36_Text_RockSmashGuy3:
-	.string "That happens to be ROCK SMASH.\p"
-	.string "You can shatter rocks with just a\n"
-	.string "single well-aimed smack.\p"
-	.string "If any rocks are in your way,\n"
-	.string "just smash 'em up!$"
+	.string "Eso es GOLPE ROCA.\p"
+	.string "Puedes destrozar rocas con un\n"
+	.string "solo golpe bien dirigido.\p"
+	.string "Si alguna roca te bloquea el\n"
+	.string "paso, ¡rómpela!$"
 
 Route36_Text_OddTree:
-	.string "A weird tree is blocking the way.$"
+	.string "Un árbol raro bloquea el camino.$"
 
 Route36_Text_Lass1:
-	.string "Be careful at night on this route!\p"
-	.string "I saw a POKéMON that looked like\n"
-	.string "GROWLITHE, but it had a scary aura\l"
-	.string "to it.$"
+	.string "¡Ten cuidado de noche en esta ruta!\p"
+	.string "Vi un POKéMON parecido a un\n"
+	.string "GROWLITHE, pero con un aura\l"
+	.string "terrorífica.$"
 
 Route36_Text_Lass2_ClearedSudowoodo:
-	.string "That odd tree disappeared without\n"
-	.string "a trace.\p"
-	.string "Oh! That tree was really a\n"
-	.string "POKéMON?$"
+	.string "Ese árbol extraño desapareció\n"
+	.string "sin dejar rastro.\p"
+	.string "¡Oh! ¿Ese árbol era en realidad\n"
+	.string "un POKéMON?$"
 
 Route36_Text_PsychicMarkSeen:
-	.string "I'm going to read your thoughts!$"
+	.string "¡Voy a leer tus pensamientos!$"
 
 Route36_Text_PsychicMarkBeaten:
-	.string "I misread you!$"
+	.string "¡Te he leído mal!$"
 
 Route36_Text_PsychicMarkAfter:
-	.string "I'd be strong if only I could tell\n"
-	.string "what my opponent was thinking.$"
+	.string "Sería fuerte si pudiera saber\n"
+	.string "qué piensa mi rival.$"
 
 Route36_Text_SchoolboyAlan1Seen:
-	.string "Thanks to my studies, I'm ready\n"
-	.string "for any POKéMON!$"
+	.string "¡Gracias a mis estudios, estoy\n"
+	.string "lista para cualquier POKéMON!$"
 
 Route36_Text_SchoolboyAlan1Beaten:
-	.string "Oops! Computation error?$"
+	.string "¡Ups! ¿Error de cálculo?$"
 
 Route36_Text_SchoolboyAlanAfter:
-	.string "Darn. I study five hours a day too.\p"
-	.string "There's more to learning than just\n"
-	.string "reading books.$"
+	.string "Vaya. Y estudio cinco horas al día.\p"
+	.string "Aprender es más que leer\n"
+	.string "libros.$"
 
 Route36_Text_MeetArthur:
-	.string "ARTHUR: Who are you?\n"
-	.string "I'm ARTHUR of the WEEKDAY FAMILY.\p"
-	.string "If you can guess my favorite day,\n"
-	.string "I'll give you a reward.$"
+	.string "JOSUÉ: ¿Quién eres?\n"
+	.string "Soy JOSUÉ, de la FAMILIA SEMANAL.\p"
+	.string "Si adivinas mi día favorito,\n"
+	.string "te daré una recompensa.$"
 
 Route36_Text_ArthurNope:
-	.string "Not quite!$"
+	.string "¡Casi!$"
 
 Route36_Text_ArthurGivesGift:
-	.string "Here. You can have this.$"
+	.string "Toma. Puedes quedártelo.$"
 
 Route36_Text_ArthurGaveGift:
-	.string "ARTHUR: A POKéMON that uses ROCK-\n"
-	.string "type moves should hold on to that.\p"
-	.string "It pumps up ROCK-type attacks.$"
+	.string "JOSUÉ: Un POKéMON con movimientos\n"
+	.string "de tipo ROCA debería llevar eso.\p"
+	.string "Potencia los ataques de tipo ROCA.$"
 
 Route36_Text_ArthurThursday:
-	.string "ARTHUR: I'm ARTHUR of Thursday.\n"
-	.string "I'm the fifth son out of seven.$"
+	.string "JOSUÉ: Soy JOSUÉ, el del jueves.\n"
+	.string "Soy el quinto de siete hermanos.$"
 
 Route36_Text_Sign:
-	.string "ROUTE 36$"
+	.string "RUTA 36$"
 
 Route36_Text_Sign_RuinsNorth:
-	.string "RUINS OF ALPH\n"
-	.string "NORTH ENTRANCE$"
+	.string "RUINAS ALFA\n"
+	.string "ENTRADA NORTE$"
 
 Route36_Text_Tips1:
-	.string "TRAINER TIPS\n"
-	.string "POKéMON stats vary--even within\l"
-	.string "the same species.\p"
-	.string "Their stats may be similar at first.\p"
-	.string "However, differences will become\n"
-	.string "pronounced as the POKéMON grow.$"
+	.string "CONSEJOS PARA ENTRENADORES\n"
+	.string "Las características POKéMON\l"
+	.string "varían incluso en la misma especie.\p"
+	.string "Al principio pueden parecerse.\p"
+	.string "Pero las diferencias se notarán\n"
+	.string "cuando los POKéMON crezcan.$"
 
 Route36_Text_Tips2:
-	.string "TRAINER TIPS\n"
-	.string "Use DIG to return to the entrance of\n"
-	.string "any place.\p"
-	.string "It is convenient for exploring\n"
-	.string "caves and other landmarks.$"
+	.string "CONSEJOS PARA ENTRENADORES\n"
+	.string "Usa EXCAVAR para volver a la\n"
+	.string "entrada de cualquier lugar.\p"
+	.string "Es útil para explorar cuevas y\n"
+	.string "otros lugares.$"

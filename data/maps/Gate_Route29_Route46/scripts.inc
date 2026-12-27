@@ -18,12 +18,12 @@ Gate_Route29_Route46_EventScript_Youngster::
 	end
 
 Gate_Route29_Route46_Text_Officer:
-	.string "You can't climb ledges.\p"
-	.string "But you can jump down from\n"
-	.string "them to take a shortcut.$"
+	.string "No puedes escalar los salientes.\p"
+	.string "Pero puedes saltar desde ellos\n"
+	.string "para atajar.$"
 
 Gate_Route29_Route46_Text_Youngster:
-	.string "Different kinds of POKéMON\n"
-	.string "appear past here.\p"
-	.string "If you want to catch them all,\n"
-	.string "you have to look everywhere.$"
+	.string "Más allá aparecen POKéMON\n"
+	.string "de otros tipos.\p"
+	.string "Si quieres atraparlos a todos,\n"
+	.string "tienes que buscar por todas partes.$"

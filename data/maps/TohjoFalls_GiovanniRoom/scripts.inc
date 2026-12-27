@@ -24,8 +24,8 @@ TohjoFalls_GiovanniRoom_EventScript_Radio::
 	end
 
 TohjoFalls_GiovanniRoom_Text_RadioObject::
-	.string "A radio...\n"
-	.string "The battery is dead...$"
+	.string "Una radio...\n"
+	.string "La batería está agotada...$"
 
 TohjoFalls_GiovanniRoom_CancelScene::
 	setvar VAR_TOHJO_FALLS_GIOVANNI_STATE, 0
@@ -191,44 +191,44 @@ TohjoFalls_Movement_GiovanniLeave:
 
 TohjoFalls_GiovanniRoom_Text_Radio:
 	.string "RADIO: ... ...\n"
-	.string "Ahem, we are TEAM ROCKET!\l"
-	.string "After three years of preparation,\l"
-	.string "we have risen again from the ashes!\l"
-	.string "GIOVANNI! Can you hear us?\l"
-	.string "We did it!\l"
-	.string "Where is our boss?\l"
-	.string "Is he listening?$"
+	.string "¡Ejem, somos el EQUIPO ROCKET!\l"
+	.string "Tras tres años de preparación,\l"
+	.string "¡hemos resurgido de las cenizas!\l"
+	.string "¡GIOVANNI! ¿Nos oyes?\l"
+	.string "¡Lo hemos logrado!\l"
+	.string "¿Dónde está nuestro jefe?\l"
+	.string "¿Nos está escuchando?$"
 
 TohjoFalls_GiovanniRoom_Text_GiovanniIntro:
-	.string "GIOVANNI: ...\p"
-	.string "I don't know why you have come\n"
-	.string "here.\p"
-	.string "Anyway, I have to warn you that\n"
-	.string "this is not a place for kids like\l"
-	.string "you.\p"
-	.string "You have a certain look.\n"
-	.string "It reminds me of the kid who stood\l"
-	.string "in front of me three years ago...\p"
-	.string "You have the same eyes...\p"
+	.string "GIOVANNI: ...\pNo sé por qué has venido\n"
+	.string "aquí.\p"
+	.string "En cualquier caso, debo avisarte:\n"
+	.string "este no es lugar para niños\l"
+	.string "como tú.\p"
+	.string "Tienes algo en la mirada.\n"
+	.string "Me recuerdas al niño que se\l"
+	.string "plantó ante mí hace tres años...\p"
+	.string "Tienes los mismos ojos...\p"
 	.string "...\p"
-	.string "I'm on my way to GOLDENROD CITY\n"
-	.string "to answer the call and join my team.\l"
-	.string "Are you going to get in my way?$"
+	.string "Voy camino de Ciudad Trigal\n"
+	.string "para responder a la llamada y\l"
+	.string "unirme a mi equipo.\l"
+	.string "¿Vas a interponerte en mi camino?$"
 
 TohjoFalls_GiovanniRoom_Text_GiovanniBeforeBattle:
-	.string "My old associates need me...\n"
-	.string "We will not repeat the failure of\l"
-	.string "three years ago!$"
+	.string "Mis antiguos socios me necesitan...\n"
+	.string "¡No repetiremos el fracaso de\l"
+	.string "hace tres años!$"
 
 TohjoFalls_GiovanniRoom_Text_GiovanniDefeat:
-	.string "What in the world are you?$"
+	.string "¿Qué demonios eres?$"
 
 TohjoFalls_GiovanniRoom_Text_GiovanniAfter:
-	.string "GIOVANNI: How is this possible...?\n"
-	.string "The past three years have been a\l"
-	.string "waste...?\p"
-	.string "How can a kid like you manage to\n"
-	.string "destroy my dream once again?\p"
-	.string "The precious dream of TEAM ROCKET\n"
-	.string "has become little more than an\l"
-	.string "illusion...$"
+	.string "GIOVANNI: ¿Cómo es posible...?\n"
+	.string "¿Los últimos tres años han\l"
+	.string "sido en vano...?\p"
+	.string "¿Cómo puede un niño como tú\n"
+	.string "destruir mi sueño otra vez?\p"
+	.string "El preciado sueño del EQUIPO\n"
+	.string "ROCKET se ha quedado en poco\l"
+	.string "más que una ilusión...$"

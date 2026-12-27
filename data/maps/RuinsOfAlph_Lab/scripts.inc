@@ -28,19 +28,19 @@ RuinsOfAlph_Lab_EventScript_Fossils::
 	end
 
 RuinsOfAlph_Lab_Text_Scientist1:
-	.string "The RUINS are about 1500 years old.\p"
-	.string "But it's not known why they were\n"
-	.string "built--or by whom.$"
+	.string "Las RUINAS tienen unos 1500 años.\p"
+	.string "Pero no se sabe por qué se\n"
+	.string "construyeron, ni quién lo hizo.$"
 
 RuinsOfAlph_Lab_Text_Scientist2:
-	.string "There are odd patterns drawn on\n"
-	.string "on the walls of the RUINS.\p"
-	.string "They must be the keys for\n"
-	.string "unraveling the RUINS' mystery.$"
+	.string "Hay patrones extraños dibujados\n"
+	.string "en las paredes de las RUINAS.\p"
+	.string "Deben de ser las claves para\n"
+	.string "resolver el misterio de las RUINAS.$"
 
 RuinsOfAlph_Lab_Text_Fossils:
-	.string "Fossils found within the RUINS.\n"
-	.string "Maybe there are more somewhere...$"
+	.string "Fósiles hallados en las RUINAS.\n"
+	.string "Quizá haya más en algún sitio…$"
 
 
 RuinsOfAlph_Lab_EventScript_FossilScientist::
@@ -610,119 +610,119 @@ RuinsOfAlph_Lab_EventScript_WorkOnNext::
 	end
 
 RuinsOfAlph_Lab_Text_DeviceForTalkingToPokemon:
-	.string "We're developing a device for talking\n"
-	.string "with POKéMON.\p"
-	.string "But we haven't had much success…$"
+	.string "Desarrollamos un aparato para hablar\n"
+	.string "con los POKéMON.\p"
+	.string "Pero no hemos tenido mucho éxito…$"
 
 RuinsOfAlph_Lab_Text_DevelopingNewBalls:
-	.string "I'm developing new kinds of\n"
-	.string "POKé BALLS…\p"
-	.string "But I haven't made much headway…$"
+	.string "Estoy desarrollando nuevos tipos\n"
+	.string "de POKé BALLS…\p"
+	.string "Pero no he avanzado mucho…$"
 
 RuinsOfAlph_Lab_Text_WeFinallyMadeNewBalls:
-	.string "We finally made new kinds of\n"
-	.string "POKé BALLS!\p"
-	.string "The REPEAT BALL makes it easier to\n"
-	.string "catch POKéMON you've caught before.\p"
-	.string "The TIMER BALL gets better at catching\n"
-	.string "POKéMON the longer a battle runs.\p"
-	.string "Both are proudly developed by\n"
-	.string "the DEVON CORPORATION.\p"
-	.string "Please give them a try!$"
+	.string "¡Por fin hicimos nuevos tipos\n"
+	.string "de POKé BALLS!\p"
+	.string "La ACOPIO BALL facilita atrapar\n"
+	.string "POKéMON que ya atrapaste antes.\p"
+	.string "La TURNO BALL mejora cuanto más\n"
+	.string "dura el combate.\p"
+	.string "Ambas son orgulloso desarrollo de\n"
+	.string "la CORPORACIÓN DEVON.\p"
+	.string "¡Por favor, pruébalas!$"
 
 RuinsOfAlph_Lab_Text_IMadePokenav:
-	.string "I made the POKéNAV!\p"
-	.string "As an engineer, I feel blessed to have\n"
-	.string "made something so great!$"
+	.string "¡Yo hice el POKéNAV!\p"
+	.string "Como ingeniero, me siento afortunado\n"
+	.string "de haber hecho algo tan genial!$"
 
 RuinsOfAlph_Lab_Text_WowThatsAPokenav:
-	.string "Oh, wow!\n"
-	.string "That's a POKéNAV!\p"
-	.string "It came about as a result of our\n"
-	.string "PRESIDENT's desire to learn about\l"
-	.string "the feelings of POKéMON.\p"
-	.string "Would you like me to describe its\n"
-	.string "features in detail?\p"
-	.string "No, no. I think you'll find out just by\n"
-	.string "trying the POKéNAV out.$"
+	.string "¡Oh, guau!\n"
+	.string "¡Eso es un POKéNAV!\p"
+	.string "Nació del deseo de nuestro\n"
+	.string "PRESIDENTE de conocer los\l"
+	.string "sentimientos de los POKéMON.\p"
+	.string "¿Quieres que te describa sus\n"
+	.string "funciones en detalle?\p"
+	.string "No, no. Creo que lo descubrirás\n"
+	.string "solo probando el POKéNAV.$"
 
 RuinsOfAlph_Lab_Text_DeviceToVisualizePokemonDreams:
-	.string "I'm trying to develop a device that\n"
-	.string "visually reproduces the dreams of\l"
-	.string "POKéMON…\p"
-	.string "But it's not going well.$"
+	.string "Intento desarrollar un aparato que\n"
+	.string "reproduzca visualmente los sueños\l"
+	.string "de los POKéMON…\p"
+	.string "Pero no va bien.$"
 
 RuinsOfAlph_Lab_Text_DevelopDeviceToResurrectFossils:
-	.string "I've been trying to develop a device\n"
-	.string "that resurrects POKéMON from fossils…\p"
-	.string "And, it's working!$"
+	.string "Intentaba desarrollar un aparato\n"
+	.string "que resucita POKéMON de fósiles…\p"
+	.string "¡Y funciona!$"
 
 RuinsOfAlph_Lab_Text_WantToBringFossilBackToLife:
-	.string "Wait! That thing you have there…\n"
-	.string "Is that a POKéMON fossil?\p"
-	.string "Would you like to bring that POKéMON\n"
-	.string "back to life?\p"
-	.string "I can with my newly developed\n"
-	.string "FOSSIL REGENERATOR.$"
+	.string "¡Espera! Eso que llevas ahí…\n"
+	.string "¿Es un fósil de POKéMON?\p"
+	.string "¿Quieres devolverle la vida\n"
+	.string "a ese POKéMON?\p"
+	.string "Puedo hacerlo con mi nuevo\n"
+	.string "REGENERADOR DE FÓSILES.$"
 
 RuinsOfAlph_Lab_Text_OhIsThatSo:
-	.string "Oh, is that so?\p"
-	.string "My technological expertise\n"
-	.string "is outstanding, I tell you.$"
+	.string "Oh, ¿es así?\p"
+	.string "Mi pericia tecnológica\n"
+	.string "es excepcional, te lo digo yo.$"
 
 RuinsOfAlph_Lab_Text_OhIsThatSo2:
-	.string "Oh, you don't have this fossil.\n"
-	.string "Come back if you manage to find it.$"
+	.string "Oh, no tienes este fósil.\n"
+	.string "Vuelve si consigues encontrarlo.$"
 
 RuinsOfAlph_Lab_Text_TwoFossilsPickOne:
-	.string "Oh, now that's a surprise!\n"
-	.string "You have more than one fossil?\p"
-	.string "Unfortunately, my machine can only\n"
-	.string "regenerate one POKéMON at a time.\p"
-	.string "Which fossil would you like to\n"
-	.string "regenerate?$"
+	.string "¡Oh, qué sorpresa!\n"
+	.string "¿Tienes más de un fósil?\p"
+	.string "Por desgracia, mi máquina solo\n"
+	.string "regenera un POKéMON cada vez.\p"
+	.string "¿Qué fósil te gustaría\n"
+	.string "regenerar?$"
 
 RuinsOfAlph_Lab_Text_HandedFossilToResearcher:
-	.string "Excellent!\n"
-	.string "Let's do this right away.\p"
-	.string "{PLAYER} handed the {STR_VAR_1} to\n"
-	.string "the RUINS RESEARCHER.$"
+	.string "¡Excelente!\n"
+	.string "Hagámoslo enseguida.\p"
+	.string "{PLAYER} entregó {STR_VAR_1} al\n"
+	.string "INVESTIGADOR DE LAS RUINAS.$"
 
 RuinsOfAlph_Lab_Text_FossilRegeneratorTakesTime:
-	.string "The FOSSIL REGENERATOR, which I made,\n"
-	.string "is incredible.\p"
-	.string "But it has one drawback--it takes\n"
-	.string "a long time to work.\p"
-	.string "So, uh… How about you go for a stroll\n"
-	.string "and look around for a while?$"
+	.string "El REGENERADOR DE FÓSILES que hice\n"
+	.string "es increíble.\p"
+	.string "Pero tiene un inconveniente: tarda\n"
+	.string "mucho en funcionar.\p"
+	.string "Así que, eh… ¿Por qué no das un\n"
+	.string "paseo y echas un vistazo?$"
 
 RuinsOfAlph_Lab_Text_FossilizedMonBroughtBackToLife:
-	.string "Thanks for waiting!\p"
-	.string "Your fossilized POKéMON has been\n"
-	.string "brought back to life!\p"
-	.string "The fossil was an ancient POKéMON.\n"
-	.string "{STR_VAR_2}, it was!$"
+	.string "¡Gracias por esperar!\p"
+	.string "¡Tu POKéMON fosilizado ha\n"
+	.string "vuelto a la vida!\p"
+	.string "El fósil era un POKéMON antiguo.\n"
+	.string "¡Era {STR_VAR_2}!$"
 
 RuinsOfAlph_Lab_Text_ReceivedMonFromResearcher:
-	.string "{PLAYER} received {STR_VAR_2} from\n"
-	.string "the RESEARCHER.$"
+	.string "{PLAYER} recibió a {STR_VAR_2} del\n"
+	.string "INVESTIGADOR.$"
 
 @ Unused
 RuinsOfAlph_Lab_Text_TooManyPokemon:
-	.string "Uh-oh, you've got too many POKéMON.\n"
-	.string "You have no room for this one.$"
+	.string "Vaya, tienes demasiados POKéMON.\n"
+	.string "No tienes sitio para este.$"
 
 RuinsOfAlph_Lab_Text_DevelopNewPokenavFeature:
-	.string "I'm trying to develop a new feature\n"
-	.string "for the POKéNAV…\p"
-	.string "But it's not going well.$"
+	.string "Desarrollo una función nueva\n"
+	.string "para el POKéNAV…\p"
+	.string "Pero no va bien.$"
 
 RuinsOfAlph_Lab_Text_WhatToWorkOnNext:
-	.string "Well, now what shall I work on\n"
-	.string "developing next?\p"
-	.string "Our company allows us to make our\n"
-	.string "inspirations into reality.\p"
-	.string "One couldn't ask for a better\n"
-	.string "environment as an engineer.$"
+	.string "Bueno, ¿qué desarrollaré\n"
+	.string "ahora?\p"
+	.string "Nuestra empresa nos permite hacer\n"
+	.string "realidad nuestras ideas.\p"
+	.string "No se puede pedir un entorno\n"
+	.string "mejor como ingeniero.$"
 
 

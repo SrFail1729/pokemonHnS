@@ -76,45 +76,45 @@ AzaleaTown_House1_EventScript_Farfetchd::
 
 
 CharcoalKiln_Text_Boss1:
-	.string "All the SLOWPOKE have disappeared\n"
-	.string "from the town.\p"
-	.string "The forest's protector may be\n"
-	.string "angry with us…\p"
-	.string "It may be a bad omen. We should\n"
-	.string "stay in.$"
+	.string "Todos los SLOWPOKE han\n"
+	.string "desaparecido del pueblo.\p"
+	.string "El protector del bosque\n"
+	.string "puede estar enfadado…\p"
+	.string "Puede ser mal presagio.\n"
+	.string "Deberíamos quedarnos dentro.$"
 
 CharcoalKiln_Text_Boss2:
-	.string "The SLOWPOKE have returned…$"
+	.string "Los SLOWPOKE han vuelto…$"
 
 CharcoalKiln_Text_Boss3:
-	.string "The SLOWPOKE have returned…\p"
-	.string "But my APPRENTICE hasn't come back\n"
-	.string "from ILEX FOREST.\p"
-	.string "Where in the world is that lazy guy?$"
+	.string "Los SLOWPOKE han vuelto…\p"
+	.string "Pero mi APRENDIZ no ha vuelto\n"
+	.string "del ENCINAR.\p"
+	.string "¿Dónde estará ese vago?$"
 
 CharcoalKiln_Text_Boss4:
-	.string "You chased off TEAM ROCKET and\n"
-	.string "went to ILEX FOREST alone?\p"
-	.string "That takes guts! I like that.\n"
-	.string "Come train with us.$"
+	.string "¿Ahuyentaste al EQUIPO ROCKET\n"
+	.string "y fuiste solo al ENCINAR?\p"
+	.string "¡Eso es tener agallas!\n"
+	.string "Me gusta. Ven a entrenar\ncon nosotros.$"
 
 CharcoalKiln_Text_Apprentice1:
-	.string "Where have all the SLOWPOKE gone?\p"
-	.string "Are they out playing somewhere?$"
+	.string "¿Dónde han ido todos\nlos SLOWPOKE?\p"
+	.string "¿Están jugando por ahí?$"
 
 CharcoalKiln_Text_Apprentice2:
-	.string "The SLOWPOKE came back!$"
+	.string "¡Los SLOWPOKE han vuelto!$"
 
 CharcoalKiln_Text_Apprentice3:
-	.string "I'm sorry--I forgot to thank you.\p"
-	.string "This is CHARCOAL that I made.\p"
-	.string "FIRE-type POKéMON would be happy\n"
-	.string "to hold that.$"
+	.string "Perdón, olvidé darte\nlas gracias.\p"
+	.string "Esto es CARBÓN que hice yo.\p"
+	.string "A los POKéMON de tipo FUEGO\n"
+	.string "les gustará llevarlo.$"
 
 CharcoalKiln_Text_Apprentice4:
-	.string "The SLOWPOKE came back, and you even\n"
-	.string "found FARFETCH'D.\p"
-	.string "You're the coolest, man!$"
+	.string "Los SLOWPOKE volvieron, y\n"
+	.string "encima encontraste a\n"
+	.string "FARFETCH'D.\p¡Eres el mejor, tío!$"
 
 CharcoalKiln_Text_Farfetchd:
-	.string "FARFETCH'D: Kwaa!$"
+	.string "FARFETCH'D: ¡Kwaa!$"

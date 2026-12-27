@@ -88,101 +88,101 @@ GoldenrodCity_RadioTower_4F4_EventScript_Meowth::
 
 
 GoldenrodCity_RadioTower_4F4_Text_Proton_Seen:
-	.string "PROTON: Now wait just one second!\p"
-	.string "Aren't you the one who got in our\n"
-	.string "way at SLOWPOKE WELL?\p"
-	.string "I see... You're doing all this\n"
-	.string "because you want to make me angry.\l"
-	.string "Be careful!\p"
-	.string "But since you seem to wish it, I'll\n"
-	.string "show you the full extent of a TEAM\l"
-	.string "ROCKET EXECUTIVE's wrath!$"
+	.string "PROTON: ¡Espera un segundo!\p"
+	.string "¿No eres tú quien se interpuso en\n"
+	.string "el POZO SLOWPOKE?\p"
+	.string "Ya veo... Haces todo esto\n"
+	.string "porque quieres hacerme enfadar.\l"
+	.string "¡Ten cuidado!\p"
+	.string "Pero como parece que lo deseas, te\n"
+	.string "enseñaré toda la ira de un\l"
+	.string "COMANDANTE del EQUIPO ROCKET!$"
 
 GoldenrodCity_RadioTower_4F4_Text_Proton_Beaten:
-	.string "Phew...$"
+	.string "Uf...$"
 
 GoldenrodCity_RadioTower_4F4_Text_Proton_After:
-	.string "PROTON: You may have won this\n"
-	.string "time... But all you did was make\p"
-	.string "TEAM ROCKET's wrath grow.$"
+	.string "PROTON: Puede que hayas ganado esta\n"
+	.string "vez... Pero solo has hecho que\p"
+	.string "la ira del EQUIPO ROCKET crezca.$"
 
 GoldenrodCity_RadioTower_4F4_Text_Fisher:
-	.string "I listened to the radio while I was\n"
-	.string "at the RUINS.\p"
-	.string "I heard a strange broadcast there.$"
+	.string "Escuché la radio cuando estaba\n"
+	.string "en las RUINAS.\p"
+	.string "Allí oí una emisión extraña.$"
 
 GoldenrodCity_RadioTower_4F4_Text_DJMary:
-	.string "MARY: Why? Why do I have to suffer\n"
-	.string "through this?\p"
-	.string "MEOWTH, help me!$"
+	.string "ROSA: ¿Por qué? ¿Por qué tengo que\n"
+	.string "sufrir esto?\p"
+	.string "¡MEOWTH, ayúdame!$"
 
 GoldenrodCity_RadioTower_4F4_Text_DJMaryCleared:
-	.string "MARY: Oh! You're my little savior!\p"
-	.string "Will you take this as my thanks?$"
+	.string "ROSA: ¡Oh! ¡Eres mi pequeño salvador!\p"
+	.string "¿Aceptarás esto como agradecimiento?$"
 
 GoldenrodCity_RadioTower_4F4_Text_DJMaryPinkBow:
-	.string "MARY: It's good for dodging the\n"
-	.string "enemy's attacks.$"
+	.string "ROSA: Viene bien para esquivar los\n"
+	.string "ataques enemigos.$"
 
 GoldenrodCity_RadioTower_4F4_Text_DJMaryAfter:
-	.string "MARY: Please tune into me on PROF.\n"
-	.string "OAK'S POKéMON TALK show!$"
+	.string "ROSA: ¡Sintonízame en LA HORA\n"
+	.string "POKéMON del PROF. OAK!$"
 
 GoldenrodCity_RadioTower_4F4_Text_Meowth:
 	.string "MEOWTH: Meowth…$"
 
 GoldenrodCity_RadioTower_4F4_Text_GruntM10Seen:
-	.string "You plan to rescue the DIRECTOR?\p"
-	.string "That won't be possible because I'm\n"
-	.string "going to beat you!$"
+	.string "¿Planeas rescatar al DIRECTOR?\p"
+	.string "Eso no será posible porque voy\n"
+	.string "a vencerte!$"
 
 GoldenrodCity_RadioTower_4F4_Text_GruntM10Beaten:
-	.string "No! Unbelievable!$"
+	.string "¡No! ¡Increíble!$"
 
 GoldenrodCity_RadioTower_4F4_Text_GruntM10After:
-	.string "I don't believe it! I was beaten!$"
+	.string "¡No me lo creo! ¡Me han vencido!$"
 
 GoldenrodCity_RadioTower_4F4_Text_ExecutiveM2Seen:
-	.string "Stop! I'm known as the TEAM ROCKET\n"
-	.string "fortress!\p"
-	.string "You're not taking another step!$"
+	.string "¡Alto! ¡Me conocen como la fortaleza\n"
+	.string "del EQUIPO ROCKET!\p"
+	.string "¡No darás un paso más!$"
 
 GoldenrodCity_RadioTower_4F4_Text_ExecutiveM2Beaten:
-	.string "The fortress came down!$"
+	.string "¡La fortaleza ha caído!$"
 
 GoldenrodCity_RadioTower_4F4_Text_ExecutiveM2After:
-	.string "You've earned my respect, so here's\n"
-	.string "some advice.\p"
-	.string "It's not too late. You can still turn\n"
-	.string "back.$"
+	.string "Te has ganado mi respeto, así que\n"
+	.string "un consejo.\p"
+	.string "No es demasiado tarde. Aún puedes\n"
+	.string "dar media vuelta.$"
 
 GoldenrodCity_RadioTower_4F4_Text_GruntF4Seen:
-	.string "Don't I think POKéMON are cute?\p"
-	.string "I'll think my POKéMON are cute--\p"
-	.string "after they beat yours!$"
+	.string "¿Que si mis POKéMON son monos?\p"
+	.string "Creeré que mis POKéMON son monos--\p"
+	.string "¡después de que venzan a los tuyos!$"
 
 GoldenrodCity_RadioTower_4F4_Text_GruntF4Beaten:
-	.string "Oh, no! They're so useless!$"
+	.string "¡Oh, no! ¡Son tan inútiles!$"
 
 GoldenrodCity_RadioTower_4F4_Text_GruntF4After:
-	.string "I love my beautiful self!\p"
-	.string "Who cares about POKéMON?$"
+	.string "¡Me encanta mi hermoso yo!\p"
+	.string "¿A quién le importan los POKéMON?$"
 
 GoldenrodCity_RadioTower_4F4_Text_ScientistRichSeen:
-	.string "Most excellent.\p"
-	.string "This RADIO TOWER will fulfill our\n"
-	.string "grand design.$"
+	.string "Excelente.\p"
+	.string "Esta TORRE RADIO cumplirá nuestro\n"
+	.string "gran plan.$"
 
 GoldenrodCity_RadioTower_4F4_Text_ScientistRichBeaten:
 	.string "Hmmm…\p"
-	.string "All grand plans come with snags.$"
+	.string "Todo gran plan tiene sus trabas.$"
 
 GoldenrodCity_RadioTower_4F4_Text_ScientistRichAfter:
-	.string "Do you honestly believe you can stop\n"
-	.string "TEAM ROCKET?$"
+	.string "¿De verdad crees que puedes detener\n"
+	.string "al EQUIPO ROCKET?$"
 
 GoldenrodCity_RadioTower_4F4_Text_ProductionSign:
-	.string "4F PRODUCTION$"
+	.string "PLANTA 4 PRODUCCIÓN$"
 
 GoldenrodCity_RadioTower_4F4_Text_Studio2Sign:
-	.string "4F STUDIO 2$"
+	.string "PLANTA 4 ESTUDIO 2$"

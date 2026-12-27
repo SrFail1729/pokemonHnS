@@ -248,72 +248,72 @@ MahoganyTown_Movement_PlayerMerchant2:
 	step_end
 
 MahoganyTown_Text_RageCandyBarMerchantTryOne:
-	.string "Hiya, kid!\p"
-	.string "I see you're new in MAHOGANY TOWN.\p"
-	.string "Since you're new, you should try a\n"
-	.string "yummy RAGECANDYBAR!\p"
-	.string "Right now, it can be yours for just\n"
-	.string "¥300! Want one?$"
+	.string "¡Hola, crío!\p"
+	.string "Veo que eres nuevo en PUEBLO CAOBA.\p"
+	.string "Como eres nuevo, prueba un\n"
+	.string "riquísimo CARAMELO FURIA.\p"
+	.string "Ahora puede ser tuyo por solo\n"
+	.string "300 ¥. ¿Quieres uno?$"
 
 MahoganyTown_Text_RageCandyBarMerchantSavorIt:
-    .string "Good! Savor it!$"
+    .string "¡Bien! ¡Saboréalo!$"
 
 MahoganyTown_Text_RageCandyBarMerchantNotEnoughMoney:
-    .string "You don't have enough money.$"
+    .string "No tienes suficiente dinero.$"
 
 MahoganyTown_Text_RageCandyBarMerchantRefused:
-    .string "Oh, fine then…$"
+    .string "Oh, bueno, vale…$"
 
 MahoganyTown_Text_RageCandyBarMerchantSoldOut:
-    .string "RAGECANDYBAR's sold out.\p"
-    .string "I'm packing up. Don't bother me,\n"
-    .string "kiddo.$"
+    .string "Se acabó el CARAMELO FURIA.\p"
+    .string "Estoy recogiendo. No me molestes,\n"
+    .string "crío.$"
 
 MahoganyTown_Text_Gramps:
-    .string "Are you off to see the GYARADOS\n"
-    .string "rampage at the LAKE?$"
+    .string "¿Vas a ver el alboroto de GYARADOS\n"
+    .string "en el LAGO?$"
 
 MahoganyTown_Text_GrampsClearedRocketHideout:
-    .string "MAGIKARP have returned to LAKE\n"
-    .string "OF RAGE.\p"
-    .string "That should be good news for the\n"
-    .string "anglers there.$"
+    .string "Los MAGIKARP han vuelto al LAGO\n"
+    .string "DE LA FURIA.\p"
+    .string "Eso serán buenas noticias para los\n"
+    .string "pescadores de allí.$"
 
 MahoganyTown_Text_Fisher:
-    .string "Since you came this far, take the\n"
-    .string "time to do some sightseeing.\p"
-    .string "You should head north and check\n"
-    .string "out LAKE OF RAGE right now.$"
+    .string "Ya que has venido hasta aquí, haz\n"
+    .string "un poco de turismo.\p"
+    .string "Ve al norte y echa un vistazo al\n"
+    .string "LAGO DE LA FURIA ahora mismo.$"
 
 MahoganyTown_Text_Lass:
-    .string "Visit Grandma's shop. She sells\n"
-    .string "stuff that nobody else has.$"
+    .string "Visita la tienda de la abuela. Vende\n"
+    .string "cosas que nadie más tiene.$"
 
 MahoganyTown_Text_Sign:
-    .string "MAHOGANY TOWN\p"
-    .string "Welcome to the Home of the Ninja$"
+    .string "PUEBLO CAOBA\p"
+    .string "Bienvenido al hogar de los ninjas$"
 
 MahoganyTown_Text_RagecandybarSign:
-    .string "While visiting MAHOGANY TOWN, try\n"
-    .string "a RAGECANDYBAR!$"
+    .string "Si visitas PUEBLO CAOBA, ¡prueba\n"
+    .string "un CARAMELO FURIA!$"
 
 MahoganyTown_Text_GymSign:
-    .string "MAHOGANY TOWN POKéMON GYM\p"
-    .string "LEADER: PRYCE\p"
-    .string "The Teacher of Winter's Harshness$"
+    .string "GIMNASIO POKéMON DE PUEBLO CAOBA\p"
+    .string "LÍDER: FREDO\p"
+    .string "El maestro de la dureza del invierno$"
 
 ElmPhoneRadioTowerRocketTakeoverText:
-	.string "PROF.ELM: {PLAYER}, how are\n"
-	.string "things going?\p"
-	.string "I called because something weird\n"
-	.string "is happening with the radio\l"
-	.string "broadcasts.\p"
-	.string "They were talking about TEAM\n"
+	.string "PROF. ELM: {PLAYER}, ¿cómo van\n"
+	.string "las cosas?\p"
+	.string "Te llamé porque pasa algo raro\n"
+	.string "con las emisiones de\l"
+	.string "radio.\p"
+	.string "Hablaban del EQUIPO\n"
 	.string "ROCKET.\p"
-	.string "{PLAYER}, do you know anything\n"
-	.string "about it?\p"
-	.string "Maybe TEAM ROCKET has returned.\n"
-	.string "No, that just can't be true.\p"
-	.string "Sorry to bug you.\n"
-	.string "Take care!$"
+	.string "{PLAYER}, ¿sabes algo\n"
+	.string "de eso?\p"
+	.string "Quizá el EQUIPO ROCKET ha vuelto.\n"
+	.string "No, no puede ser verdad.\p"
+	.string "Perdona por molestarte.\n"
+	.string "¡Cuídate!$"
 

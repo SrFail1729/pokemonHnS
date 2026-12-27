@@ -13,13 +13,13 @@ MtSilver_PokemonCenter_EventScript_Meara::
 	end
 
 MtSilver_PokemonCenter_Text_Meara:
-	.string "I'm a researcher from the PEWTER\n"
-	.string "CITY museum.\p"
-	.string "An unusual amount of artifacts have\n"
-	.string "been discovered in this area, so\l"
-	.string "I've come here to investigate.\p"
-	.string "There are no records of a civilization\n"
-	.string "around the mountain, but the\l"
-	.string "artifacts are almost certainly\l"
-	.string "man-made.\p"
-	.string "It is really quite mysterious.$"
+	.string "Soy investigadora del museo de\n"
+	.string "Ciudad Plateada.\p"
+	.string "Se ha descubierto una cantidad\n"
+	.string "inusual de artefactos en esta\l"
+	.string "zona, así que vine a investigar.\p"
+	.string "No hay registros de una\n"
+	.string "civilización en torno a la\l"
+	.string "montaña, pero los artefactos\l"
+	.string "son casi seguro obra humana.\p"
+	.string "Es realmente misterioso.$"

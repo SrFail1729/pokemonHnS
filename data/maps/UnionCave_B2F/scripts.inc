@@ -52,38 +52,38 @@ UnionCave_B2F_EventScript_Item_MaxRevive::
 	end
 
 UnionCave_B2F_Text_CooltrainermNickSeen:
-	.string "There are two kinds of people.\p"
-	.string "Those who have style, and those\n"
-	.string "who don't.\p"
-	.string "What kind of person are you?$"
+	.string "Hay dos tipos de personas.\p"
+	.string "Las que tienen estilo y\n"
+	.string "las que no.\p"
+	.string "¿Qué tipo de persona eres?$"
 
 UnionCave_B2F_Text_CooltrainermNickBeaten:
-	.string "You've got dazzling style!$"
+	.string "¡Tienes un estilo deslumbrante!$"
 
 UnionCave_B2F_Text_CooltrainermNickAfter:
-	.string "Your POKéMON style is stunning and\n"
-	.string "colorful, I admit.\p"
-	.string "You'll just keep getting better!$"
+	.string "Tu estilo POKéMON es\n"
+	.string "impresionante y colorido,\n"
+	.string "lo admito.\p¡Seguirás mejorando!$"
 
 UnionCave_B2F_Text_CooltrainerfGwenSeen:
-	.string "I'm in training. Care for a round?$"
+	.string "Estoy entrenando.\n¿Te apetece un asalto?$"
 
 UnionCave_B2F_Text_CooltrainerfGwenBeaten:
-	.string "Aww, no! You're too good for me.$"
+	.string "¡Ay, no! Eres demasiado\nbueno para mí.$"
 
 UnionCave_B2F_Text_CooltrainerfGwenAfter:
-	.string "I'm going to train by myself until I\n"
-	.string "improve.$"
+	.string "Entrenaré sola hasta\n"
+	.string "mejorar.$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaSeen:
-	.string "If the POKéMON I liked were there,\n"
-	.string "I'd go anywhere.\p"
-	.string "That's what a real trainer does.$"
+	.string "Si los POKéMON que me gustan\n"
+	.string "estuvieran allí, iría a\ncualquier parte.\p"
+	.string "Eso hace un entrenador\nde verdad.$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaBeaten:
-	.string "I'd rather pet my babies than this!$"
+	.string "¡Preferiría acariciar a\nmis bebés que esto!$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaAfter:
-	.string "Just once a week, a POKéMON comes to\n"
-	.string "the water's edge.\p"
-	.string "I wanted to see that POKéMON…$"
+	.string "Solo una vez por semana, un\n"
+	.string "POKéMON viene a la orilla.\p"
+	.string "Quería ver a ese POKéMON…$"

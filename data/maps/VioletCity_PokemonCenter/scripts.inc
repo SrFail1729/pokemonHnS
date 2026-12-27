@@ -93,63 +93,63 @@ VioletCity_PokemonCenter_Text_BookshelfWoman::
 
 
 VioletCity_PokeCenter_Text_ElmsAideFavor:
-	.string "{PLAYER}, long time, no see.\p"
-	.string "PROF.ELM asked me to find you.\p"
-	.string "He has another favor to ask.\p"
-	.string "Would you take the POKéMON EGG?$"
+	.string "{PLAYER}, cuánto tiempo.\p"
+	.string "El PROF. ELM me pidió\nque te buscara.\p"
+	.string "Quiere pedirte otro favor.\p"
+	.string "¿Te llevarías el HUEVO\nPOKéMON?$"
 
 VioletCity_PokeCenter_Text_ElmsAideNoRoom:
-	.string "{PLAYER}, long time, no see.\p"
-	.string "PROF.ELM asked me to find you.\p"
-	.string "He has another favor to ask.\p"
-	.string "Would you take the POKéMON EGG?\p"
-	.string "Oh, wait... You need to make room\n"
-	.string "in your party first.$"
+	.string "{PLAYER}, cuánto tiempo.\p"
+	.string "El PROF. ELM me pidió\nque te buscara.\p"
+	.string "Quiere pedirte otro favor.\p"
+	.string "¿Te llevarías el HUEVO\nPOKéMON?\p"
+	.string "Ah, espera... Primero haz\n"
+	.string "sitio en tu equipo.$"
 
 VioletCity_PokeCenter_Text_ElmsAideGiveEgg:
-	.string "We discovered that a POKéMON won't\n"
-	.string "hatch until it grows in the EGG.\p"
-	.string "It also has to be with other\n"
-	.string "active POKéMON to hatch.\p"
-	.string "{PLAYER}, you're the only person\n"
-	.string "we can rely on.$"
+	.string "Descubrimos que un POKéMON\n"
+	.string "no nace hasta crecer\nen el HUEVO.\p"
+	.string "También debe estar con otros\n"
+	.string "POKéMON activos para nacer.\p"
+	.string "{PLAYER}, eres la única\n"
+	.string "persona en quien confiamos.$"
 
 VioletCity_PokeCenter_Text_ElmsAideGiveItem:
-	.string "Oh, and this might help when it hatches.$"
+	.string "Ah, y esto puede ayudar\ncuando nazca.$"
 
 VioletCity_PokeCenter_Text_ElmsAideFullParty:
-	.string "Oh, no. You can't carry any more\n"
-	.string "POKéMON with you.\p"
-	.string "I'll wait here while you make\n"
-	.string "room for the EGG.$"
+	.string "Ay, no. No puedes llevar\n"
+	.string "más POKéMON contigo.\p"
+	.string "Esperaré aquí mientras haces\n"
+	.string "sitio para el HUEVO.$"
 
 VioletCity_PokeCenter_Text_ElmsAideRefuse:
-	.string "B-but… PROF.ELM asked for you…$"
+	.string "P-pero… El PROF. ELM\npreguntó por ti…$"
 
 VioletCity_PokeCenter_Text_BooksAreGreat:
-	.string "While my POKéMON are recovering\n"
-	.string "I love to read a good book.$"
+	.string "Mientras mis POKéMON se\n"
+	.string "recuperan, leo un buen libro.$"
 
 VioletCity_PokeCenter_Text_MobileAdapter:
-	.string "I just battled a friend in\n"
-	.string "CIANWOOD over a link.\p"
-	.string "If you connect a MOBILE ADAPTER,\n"
-	.string "you can link with a friend far\l"
-	.string "away.$"
+	.string "Acabo de luchar con un amigo\n"
+	.string "de ORQUÍDEA por conexión.\p"
+	.string "Si conectas un ADAPTADOR\n"
+	.string "MÓVIL, podrás enlazar con\l"
+	.string "un amigo lejano.$"
 
 VioletCity_PokeCenter_Text_GameboyKid:
-	.string "A guy named BILL made the\n"
-	.string "POKéMON PC storage system.$"
+	.string "Un tal BILL creó el sistema\n"
+	.string "de almacenamiento PC POKéMON.$"
 
 VioletCity_PokeCenter_Text_Gentleman:
-	.string "It was around three years ago.\p"
-	.string "TEAM ROCKET was up to no good\n"
-	.string "with POKéMON.\p"
-	.string "But justice prevailed--a young\n"
-	.string "kid broke 'em up.$"
+	.string "Fue hace unos tres años.\p"
+	.string "El EQUIPO ROCKET hacía\n"
+	.string "maldades con POKéMON.\p"
+	.string "Pero venció la justicia:\n"
+	.string "un niño acabó con ellos.$"
 
 VioletCity_PokeCenter_Text_Youngster:
-	.string "POKéMON are smart. They won't\n"
-	.string "obey a trainer they don't respect.\p"
-	.string "Without the right GYM BADGES,\n"
-	.string "they will just do as they please.$"
+	.string "Los POKéMON son listos. No\n"
+	.string "obedecen a quien no respetan.\p"
+	.string "Sin las MEDALLAS adecuadas,\n"
+	.string "harán lo que les plazca.$"

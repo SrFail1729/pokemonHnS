@@ -43,37 +43,37 @@ SproutTower_1F_EventScript_ItemParalyzeHeal::
 	end
 
 SproutTower_Text_SageChow_Seen:
-	.string "We stand guard in this tower.\p"
-	.string "Here, we express our gratitude\n"
-	.string "to honor all POKéMON.$"
+	.string "Vigilamos esta torre.\p"
+	.string "Aquí expresamos gratitud\n"
+	.string "para honrar a los POKéMON.$"
 
 SproutTower_Text_SageChow_Beaten:
-	.string "Th-Thank you!$"
+	.string "¡G-gracias!$"
 
 SproutTower_Text_SageChow_AfterBattle:
-	.string "All living beings coexist\n"
-	.string "through cooperation.\p"
-	.string "We must always be thankful\n"
-	.string "for this.$"
+	.string "Todos los seres vivos\n"
+	.string "conviven cooperando.\p"
+	.string "Debemos estar siempre\n"
+	.string "agradecidos por ello.$"
 
 SproutTower_Text_1F_Sage1:
-	.string "Only if you reach the top will\n"
-	.string "you obtain an HM.$"
+	.string "Solo si llegas a lo alto\n"
+	.string "obtendrás una MO.$"
 
 SproutTower_Text_1F_Sage2:
-	.string "SPROUT TOWER was built long ago\n"
-	.string "as a place for POKéMON training.$"
+	.string "La TORRE BELLSPROUT se creó\n"
+	.string "hace mucho como lugar de\nentrenamiento POKéMON.$"
 
 SproutTower_Text_1F_Granny:
-	.string "A BELLSPROUT over 100 feet\n"
-	.string "tall…\p"
-	.string "People say that it became the\n"
-	.string "center pillar here.$"
+	.string "Un BELLSPROUT de más de\n"
+	.string "30 metros…\p"
+	.string "Dicen que se convirtió en\n"
+	.string "el pilar central.$"
 
 SproutTower_Text_1F_Teacher:
-	.string "See the pillar shaking?\p"
-	.string "People are training upstairs.$"
+	.string "¿Ves temblar el pilar?\p"
+	.string "Arriba hay gente entrenando.$"
 
 SproutTower_Text_1F_Statue:
-	.string "A POKéMON statue…\p"
-	.string "It looks very distinguished.$"
+	.string "Una estatua POKéMON…\p"
+	.string "Parece muy distinguida.$"

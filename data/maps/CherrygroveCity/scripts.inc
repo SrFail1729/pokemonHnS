@@ -277,119 +277,119 @@ CherryGroveCity_Silver_AfterBattle::
 	end
 
 CherrygroveCity_Text_GuideGentIntro:
-	.string "You're a rookie trainer,\n"
-	.string "aren't you? I can tell!\p"
-	.string "That's OK! Everyone is a\n"
-	.string "rookie at some point!\p"
-	.string "If you'd like, I can teach\n"
-	.string "you a few things.$"
+	.string "Eres un entrenador novato,\n"
+	.string "¿verdad? ¡Se nota!\p"
+	.string "¡No pasa nada! ¡Todos fuimos\n"
+	.string "novatos alguna vez!\p"
+	.string "Si quieres, puedo enseñarte\n"
+	.string "algunas cosas.$"
 
 CherrygroveCity_Text_GuideGentTourStart:
-	.string "OK, then!\n"
-	.string "Follow me!$"
+	.string "¡Vale, entonces!\n"
+	.string "¡Sígueme!$"
 
 CherrygroveCity_Text_GuideGentPokecenter:
-	.string "This is a POKéMON CENTER.\p"
-	.string "They heal your POKéMON in no\n"
-	.string "time at all.\p"
-	.string "You'll be relying on them a lot,\n"
-	.string "so you better learn about them.$"
+	.string "Esto es un CENTRO POKéMON.\p"
+	.string "Allí curan a tus POKéMON en\n"
+	.string "un santiamén.\p"
+	.string "Los usarás mucho, así que\n"
+	.string "más te vale conocerlos.$"
 
 CherrygroveCity_Text_GuideGentMart:
-	.string "This is a POKéMON MART.\p"
-	.string "They sell BALLS for catching wild\n"
-	.string "POKéMON and other useful items.$"
+	.string "Esto es una TIENDA POKéMON.\p"
+	.string "Venden BALLS para atrapar POKéMON\n"
+	.string "salvajes y otros objetos útiles.$"
 
 CherrygroveCity_Text_GuideGentRoute30:
-	.string "ROUTE 30 is out this way.\p"
-	.string "Trainers will be battling\n"
-	.string "their prized POKéMON there.$"
+	.string "Por aquí se sale a la RUTA 30.\p"
+	.string "Allí los entrenadores luchan con\n"
+	.string "sus POKéMON más preciados.$"
 
 CherrygroveCity_Text_GuideGentSea:
-	.string "This is the sea, as you can see.\p"
-	.string "Some POKéMON are found only in\n"
-	.string "in water.$"
+	.string "Esto es el mar, como ves.\p"
+	.string "Algunos POKéMON solo se\n"
+	.string "encuentran en el agua.$"
 
 CherrygroveCity_Text_GuideGentMap:
-	.string "Here…\p"
-	.string "It's my house! Thanks for\n"
-	.string "your company.\p"
-	.string "Oh, and if you're ever lost, check\n"
-	.string "the MAP on your POKéGEAR!\p"
-	.string "I wish you luck on your journey!$"
+	.string "Aquí…\p"
+	.string "¡Es mi casa! Gracias por\n"
+	.string "tu compañía.\p"
+	.string "Ah, y si te pierdes, mira el\n"
+	.string "MAPA de tu POKéGEAR.\p"
+	.string "¡Te deseo suerte en tu viaje!$"
 
 CherrygroveCity_Text_GuideGentDecline:
-	.string "Oh… It's something I enjoy\n"
-	.string "doing…\p"
-	.string "Fine. Come see me whenever\n"
-	.string "you like.$"
+	.string "Oh… Es algo que me gusta\n"
+	.string "hacer…\p"
+	.string "Vale. Ven a verme cuando\n"
+	.string "quieras.$"
 
 CherrygroveCity_Text_RivalSeen:
 	.string "… … … … … … … …\p"
-	.string "You got a POKéMON at the LAB.\p"
-	.string "What a waste.\n"
-	.string "A wimp like you.\p"
+	.string "Conseguiste un POKéMON en el LAB.\p"
+	.string "Qué desperdicio.\n"
+	.string "Un blandengue como tú.\p"
 	.string "… … … … … … … …\p"
-	.string "Don't you get what I'm saying?\n"
-	.string "Well, I too, have a good POKéMON.\p"
-	.string "I'll show you what I mean!$"
+	.string "¿No entiendes lo que digo?\n"
+	.string "Yo también tengo un buen POKéMON.\p"
+	.string "¡Te enseñaré a qué me refiero!$"
 
 CherrygroveCity_Text_SilverWin:
-	.string "Humph. Are you happy you won?$"
+	.string "Hum. ¿Estás contento por ganar?$"
 
 CherrygroveCity_Text_RivalAfter:
 	.string "… … … … … … … …\p"
-	.string "Do you want to know who I am?\p"
-	.string "I'm going to be the world's\n"
-	.string "greatest POKéMON trainer.$"
+	.string "¿Quieres saber quién soy?\p"
+	.string "Voy a ser el mejor entrenador\n"
+	.string "POKéMON del mundo.$"
 
 CherrygroveCity_Text_RivalID:
-	.string "Give it back!\n"
-	.string "That's my TRAINER CARD!\p"
-	.string "Oh no!\n"
-	.string "You saw my name...$"
+	.string "¡Devuélvemela!\n"
+	.string "¡Es mi TARJETA DE ENTRENADOR!\p"
+	.string "¡Oh, no!\n"
+	.string "Viste mi nombre…$"
 
 CherrygroveCity_Text_TeacherHaveMapCard:
-	.string "When you're with POKéMON,\n"
-	.string "going anywhere is fun.$"
+	.string "Cuando estás con POKéMON,\n"
+	.string "ir a cualquier sitio es divertido.$"
 
 CherrygroveCity_Text_YoungsterNoPokedex:
-	.string "MR. POKéMON's house is still\n"
-	.string "farther up ahead.$"
+	.string "La casa del SR. POKéMON está\n"
+	.string "más adelante.$"
 
 CherrygroveCity_Text_YoungsterHavePokedex:
-	.string "I battled the trainers on the\n"
-	.string "road.\p"
-	.string "My POKéMON lost. They're a\n"
-	.string "mess! I must take them to a\l"
-	.string "POKéMON CENTER.$"
+	.string "Luché contra los entrenadores\n"
+	.string "del camino.\p"
+	.string "Mis POKéMON perdieron. ¡Están\n"
+	.string "hechos polvo! Debo llevarlos\l"
+	.string "al CENTRO POKéMON.$"
 
 CherrygroveCity_Text_MysticWaterGuyBefore:
-	.string "A POKéMON I caught had an\n"
-	.string "item.\p"
-	.string "I think it's MYSTIC WATER.\p"
-	.string "I don't need it, so do you\n"
-	.string "want it?$"
+	.string "Un POKéMON que atrapé llevaba\n"
+	.string "un objeto.\p"
+	.string "Creo que es AGUA MÍSTICA.\p"
+	.string "No lo necesito, así que\n"
+	.string "¿lo quieres?$"
 
 CherrygroveCity_Text_MysticWaterGuyAfter:
-	.string "Back to fishing for me, then.$"
+	.string "Vuelvo a pescar, entonces.$"
 
 CherrygroveCity_Text_CitySign:
-	.string "CHERRYGROVE CITY\p"
-	.string "The City of Cute, Fragrant\n"
-	.string "Flowers$"
+	.string "CIUDAD CEREZO\p"
+	.string "La ciudad de las flores\n"
+	.string "bonitas y fragantes$"
 
 CherrygroveCity_Text_GuideGentsHouseSign:
-	.string "GUIDE GENT'S HOUSE$"
+	.string "CASA DEL ABUELO GUÍA$"
 
 CherryGroveCity_Text_Staryu:
 	.string "STARYU: Yuuuuuuuu.$"
 
 CherryGroveCity_Text_Corsola:
-	.string "CORSOLA: Corsola! La!$"
+	.string "CORSOLA: ¡Corsola! ¡La!$"
 
 CherryGroveCity_Text_Krabby:
-	.string "KRABBY: KOOOOKEEE!$"
+	.string "KRABBY: ¡KOOOOKEEE!$"
 
 CherryGroveCity_Movement_Trigger_Gent:
 	walk_down

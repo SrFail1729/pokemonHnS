@@ -18,20 +18,20 @@ CliffEdgeGate_EventScript_Picnicker::
 	end
 
 CliffEdgeGate_Text_IntroOpen:
-	.string "Did you know? There's a SAFARI ZONE\n"
-	.string "just around the corner.\p"
-	.string "It's really fun!\n"
-	.string "You will see many different kinds of\l"
-	.string "POKéMON, and it's all you can catch!\p"
-	.string "There is no reason not to go, right?\n"
-	.string "Just around the corner.$"
+	.string "¿Sabías que hay una ZONA SAFARI\n"
+	.string "a la vuelta de la esquina?\p"
+	.string "¡Es muy divertida!\n"
+	.string "Verás muchos Pokémon distintos\l"
+	.string "¡y podrás atrapar los que quieras!\p"
+	.string "No hay motivo para no ir, ¿verdad?\n"
+	.string "A la vuelta de la esquina.$"
 
 CliffEdgeGate_Text_Expectations:
-	.string "I appreciate that everybody is looking\n"
-	.string "forward to it.\p"
-	.string "But the lady at the reception seems\n"
-	.string "a bit too dramatic...\p"
-	.string "Don't get your expectations too high!$"
+	.string "Agradezco que todo el mundo la\n"
+	.string "espere con ganas.\p"
+	.string "Pero la señora de recepción parece\n"
+	.string "un poco dramática...\p"
+	.string "¡No te hagas demasiadas ilusiones!$"
 
 CliffEdgeGate_EventScript_CaveSign::
 	lock
@@ -41,8 +41,8 @@ CliffEdgeGate_EventScript_CaveSign::
 	end
 
 CliffEdgeGate_Text_SignOpen:
-	.string "Everything Is Thrilling!\n"
-	.string "Explore to Find Wild POKéMON!\l"
-	.string "Warden BAOBA's SAFARI ZONE\l"
-	.string "Up and Running!$"
+	.string "¡Todo es emocionante!\n"
+	.string "¡Explora y busca Pokémon salvajes!\l"
+	.string "¡La ZONA SAFARI del guarda BAOBA\l"
+	.string "ya está en marcha!$"
 

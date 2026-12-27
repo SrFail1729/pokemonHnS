@@ -216,36 +216,36 @@ MahoganyTown_Pokemart:
 	end
 
 MahoganyTown_Shop_Text_Granny:
-	.string "Please come back another time.\n"
-	.string "The store is... closed\l"
-	.string "right now.$"
+	.string "Vuelve en otro momento.\n"
+	.string "La tienda está... cerrada\l"
+	.string "ahora mismo.$"
 
 MahoganyMart1F_Text_Pharmacist_Lance:
-    .string "ROCKETS have hijacked my basement!$"
+    .string "¡Los ROCKET ocupan mi sótano!$"
 
 MahoganyMart1F_Text_BlackBelt:
-    .string "Heheh! The experi- ment worked like\n"
-    .string "a charm.\p"
-    .string "MAGIKARP are just worthless, but\n"
-    .string "GYARADOS are big moneymakers.$"
+    .string "Je, je. El experimento funcionó de\n"
+    .string "maravilla.\p"
+    .string "Los MAGIKARP no valen nada, pero\n"
+    .string "los GYARADOS dan mucho dinero.$"
 
 MahoganyMart1F_Text_BlackBelt_Lance:
     .string "Urrgh…\p"
-    .string "That guy's POKéMON are tough…$"
+    .string "Los Pokémon de ese tipo son duros…$"
 
 MahoganyMart1F_Text_Lance_HyperBeam:
-    .string "LANCE: DRAGONITE, HYPER BEAM.$"
+    .string "LANCE: DRAGONITE, HIPERRAYO.$"
 
 MahoganyMart1F_Text_Lance_Radio:
-    .string "What took you, {PLAYER}?\p"
-    .string "Just as we thought, that strange\n"
-    .string "radio signal is coming from here.$"
+    .string "¿Qué te ha retenido, {PLAYER}?\p"
+    .string "Como pensábamos, esa extraña\n"
+    .string "señal de radio viene de aquí.$"
 
 MahoganyMart1F_Text_Lance_Stairs:
-    .string "Excellent work finding the stairs,\n"
+    .string "¡Buen trabajo con la escalera,\n"
 	.string "DRAGONITE!$"
 
 MahoganyMart1F_Text_Lance_SplitUp:
-    .string "LANCE: {PLAYER}, we should split up\n"
-    .string "to check this place.\p"
-    .string "I'll go first.$"
+    .string "LANCE: {PLAYER}, separémonos\n"
+    .string "para revisar este sitio.\p"
+    .string "Yo iré primero.$"

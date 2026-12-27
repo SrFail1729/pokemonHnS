@@ -52,16 +52,16 @@ EventScript_CancelCut::
 	end
 
 Text_WantToCut:
-	.string "This tree looks like it can be\n"
-	.string "CUT down!\p"
-	.string "Would you like to CUT it?$"
+	.string "Este árbol parece que se puede\n"
+	.string "talar con CORTE.\p"
+	.string "¿Quieres cortarlo?$"
 
 Text_MonUsedFieldMove:
-	.string "{STR_VAR_1} used {STR_VAR_2}!$"
+	.string "¡{STR_VAR_1} usó {STR_VAR_2}!$"
 
 Text_CantCut:
-	.string "This tree looks like it can be\n"
-	.string "CUT down!$"
+	.string "Este árbol parece que se puede\n"
+	.string "talar con CORTE.$"
 
 @ Use rock smash from party menu
 EventScript_UseRockSmash::
@@ -156,7 +156,7 @@ EventScript_EndHeadbutt::
 	end
 
 Text_MonUsedHeadbutt::
-	.string "{STR_VAR_1} used HEADBUTT!$"
+	.string "¡{STR_VAR_1} usó GOLPE CABEZA!$"
 
 
 EventScript_FollowerFieldMove:
@@ -317,20 +317,20 @@ EventScript_CancelSmash::
 	end
 
 Text_WantToSmash:
-	.string "This rock appears to be breakable.\n"
-	.string "Would you like to use ROCK SMASH?$"
+	.string "Esta roca parece rompible.\n"
+	.string "¿Quieres usar GOLPE ROCA?$"
 
 Text_CantSmash:
-	.string "It's a rugged rock, but a POKéMON\n"
-	.string "may be able to smash it.$"
+	.string "Es una roca dura, pero un POKéMON\n"
+	.string "podría romperla.$"
 
 Text_WantToHeadbutt:
-	.string "This tree may house POKéMON.\n"
-	.string "Would you like to use HEADBUTT?$"
+	.string "Este árbol podría albergar POKéMON.\n"
+	.string "¿Quieres usar GOLPE CABEZA?$"
 
 Text_CantHeadbutt:
-	.string "It's a small tree, but a wild\n"
-	.string "POKéMON may be living within.$"
+	.string "Es un árbol pequeño, pero un\nPOKéMON salvaje podría vivir\l"
+	.string "dentro.$"
 
 EventScript_StrengthBoulder::
 	lockall
@@ -377,20 +377,20 @@ EventScript_CancelStrength::
 	end
 
 Text_WantToStrength:
-	.string "It's a big boulder, but a POKéMON\n"
-	.string "may be able to push it aside.\p"
-	.string "Would you like to use STRENGTH?$"
+	.string "Es una roca grande, pero un\n"
+	.string "POKéMON podría apartarla.\p"
+	.string "¿Quieres usar FUERZA?$"
 
 Text_MonUsedStrength:
-	.string "{STR_VAR_1} used STRENGTH!$"
+	.string "¡{STR_VAR_1} usó FUERZA!$"
 
 Text_CantStrength:
-	.string "It's a big boulder, but a POKéMON\n"
-	.string "may be able to push it aside.$"
+	.string "Es una roca grande, pero un\n"
+	.string "POKéMON podría apartarla.$"
 
 Text_StrengthActivated:
-	.string "STRENGTH made it possible to move\n"
-	.string "boulders around.$"
+	.string "FUERZA permite mover las rocas\n"
+	.string "de alrededor.$"
 
 EventScript_UseWaterfall::
 	lockall
@@ -416,15 +416,15 @@ EventScript_EndWaterfall::
 	end
 
 Text_CantWaterfall:
-	.string "A wall of water is crashing down with\n"
-	.string "a mighty roar.$"
+	.string "Una pared de agua cae con\n"
+	.string "un rugido imponente.$"
 
 Text_WantToWaterfall:
-	.string "It's a large waterfall.\n"
-	.string "Would you like to use WATERFALL?$"
+	.string "Es una cascada grande.\n"
+	.string "¿Quieres usar CASCADA?$"
 
 Text_MonUsedWaterfall:
-	.string "{STR_VAR_1} used WATERFALL.$"
+	.string "{STR_VAR_1} usó CASCADA.$"
 
 EventScript_UseDive::
 	lockall
@@ -542,34 +542,34 @@ Movement_WhirlpoolWest:
 	step_end
 
 Text_CantWhirlpool:
-	.string "The water is swirling and spinning\n"
-	.string "around with a mighty roar.$"
+	.string "El agua gira y gira con un\n"
+	.string "rugido imponente.$"
 
 Text_CantDive:
-	.string "The sea is deep here. A POKéMON\n"
-	.string "may be able to go underwater.$"
+	.string "El mar es profundo aquí. Un\n"
+	.string "POKéMON podría bucear.$"
 
 Text_WantToDive:
-	.string "The sea is deep here.\n"
-	.string "Would you like to use DIVE?$"
+	.string "El mar es profundo aquí.\n"
+	.string "¿Quieres usar BUCEO?$"
 
 Text_MonUsedDive:
-	.string "{STR_VAR_1} used WHIRLPOOL.$"
+	.string "{STR_VAR_1} usó TORBELLINO.$"
 
 Text_CantSurface:
-	.string "Light is filtering down from above.\n"
-	.string "A POKéMON may be able to surface.$"
+	.string "La luz se filtra desde arriba.\nUn POKéMON podría salir a la\l"
+	.string "superficie.$"
 
 Text_WantToSurface:
-	.string "Light is filtering down from above.\n"
-	.string "Would you like to use DIVE?$"
+	.string "La luz se filtra desde arriba.\n"
+	.string "¿Quieres usar BUCEO?$"
 
 EventScript_FailSweetScent::
 	msgbox Text_FailSweetScent, MSGBOX_SIGN
 	end
 
 Text_FailSweetScent:
-	.string "Looks like there's nothing here…$"
+	.string "Parece que aquí no hay nada…$"
 
 SetTimeEncounters::
 	callnative SetTimeBasedEncounters

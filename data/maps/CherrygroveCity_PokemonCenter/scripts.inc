@@ -43,17 +43,17 @@ CherryGrove_Pokecenter_Chansey::
 	end
 
 CherryGrove_Pokecenter_Text_Fisher:
-	.string "It's great. I can store any number\n"
-	.string "of POKéMON, and it's all free.$"
+	.string "Es genial. Puedo guardar los POKéMON\n"
+	.string "que quiera, y todo es gratis.$"
 
 CherryGrove_Pokecenter_Text_Gentleman:
-	.string "That PC is free for any\n"
-	.string "trainer to use.$"
+	.string "Ese PC es gratis para cualquier\n"
+	.string "entrenador que quiera usarlo.$"
 
 CherryGrove_Pokecenter_Text_Lass:
-	.string "They say a watched pot never\n"
-	.string "boils. But watching the clock\l"
-	.string "in the POKéCENTER makes time fly!$"
+	.string "Dicen que esperar se hace eterno.\n"
+	.string "Pero en el CENTRO POKéMON el\l"
+	.string "tiempo vuela mirando el reloj!$"
 
 CherryGrove_Pokecenter_Text_Chansey:
-	.string "CHANSEY: Chaan! Sii!$"
+	.string "CHANSEY: ¡Chaan! ¡Sii!$"

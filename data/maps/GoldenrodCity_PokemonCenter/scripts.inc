@@ -41,60 +41,60 @@ GoldenrodCity_PokemonCenter_EventScript_Lass::
 	end
 
 GoldenrodCity_PokemonCenter_GrannyText:
-    .string "I just love living in the big city!\n"
-    .string "I moved here when I was a young\l"
-    .string "trainer, like you!$"
+    .string "¡Me encanta vivir en la gran ciudad!\n"
+    .string "Me mudé aquí de joven, cuando era\l"
+    .string "entrenadora, como tú!$"
 
 GoldenrodCity_PokemonCenter_GameboyKidText1:
-    .string "This is a special POKéMON CENTER.\n"
-    .string "The roof is made of gold!$"
+    .string "Este es un CENTRO POKéMON especial.\n"
+    .string "¡El tejado es de oro!$"
 
 GoldenrodCity_PokemonCenter_GameboyKidText2:
-    .string "I told my brother that the roof is\n"
-    .string "made of real gold. He'll believe\l"
-	.string "anything!$"
+    .string "Le dije a mi hermano que el tejado\n"
+    .string "es de oro de verdad. ¡Se cree\l"
+	.string "cualquier cosa!$"
 
 GoldenrodCity_PokemonCenter_LassText:
-    .string "A higher level POKéMON doesn't\n"
-    .string "always win.\p"
-    .string "After all, it may have a type\n"
-    .string "disadvantage.\p"
-    .string "I don't think there is a single\n"
-    .string "POKéMON that is the toughest.$"
+    .string "Un POKéMON de nivel más alto no\n"
+    .string "siempre gana.\p"
+    .string "Al fin y al cabo, puede tener\n"
+    .string "desventaja de tipo.\p"
+    .string "No creo que haya un solo\n"
+    .string "POKéMON que sea el más fuerte.$"
 
 GoldenrodPokeCenter_LinkReceptionistPleaseAcceptGSBallText:
-    .string "{PLAYER}, isn't it?\p"
-    .string "Congratulations!\p"
-    .string "As a special deal, a GS BALL has\n"
-    .string "been sent just for you!\p"
-    .string "Please accept it!$"
+    .string "¿Eres {PLAYER}, verdad?\p"
+    .string "¡Enhorabuena!\p"
+    .string "Como oferta especial, te han\n"
+    .string "enviado una GS BALL solo para ti!\p"
+    .string "¡Acéptala, por favor!$"
 
 GoldenrodPokeCenter_LinkReceptionistPleaseDoComeAgainText:
-    .string "Please do come again!$"
+    .string "¡Vuelve cuando quieras, por favor!$"
 
 GoldenrodCity_PokemonCenter_PokefanFDoYouHaveEonMailText:
-    .string "Oh my, your pack looks so heavy!\p"
-    .string "Oh! Do you happen to have\n"
-    .string "something named EON MAIL?\p"
-    .string "My daughter is after one.\p"
-    .string "You can part with one, can't you?$"
+    .string "¡Madre mía, qué pesada va tu mochila!\p"
+    .string "¡Oh! ¿Tienes por casualidad\n"
+    .string "algo llamado CARTA EÓN?\p"
+    .string "Mi hija anda buscando una.\p"
+    .string "Puedes desprenderte de una, ¿no?$"
 
 GoldenrodCity_PokemonCenter_AskGiveAwayAnEonMailText:
-    .string "Give away an EON MAIL?$"
+    .string "¿Regalar una CARTA EÓN?$"
 
 GoldenrodCity_PokemonCenter_PokefanFThisIsForYouText:
-    .string "Oh, that's great! Thank you,\n"
-    .string "honey!\p"
-    .string "Here, this is for you in return!$"
+    .string "¡Oh, genial! ¡Gracias,\n"
+    .string "cariño!\p"
+    .string "¡Toma, esto es para ti a cambio!$"
 
 GoldenrodCity_PokemonCenter_PokefanFDaughterWillBeDelightedText:
-    .string "My daughter will be delighted!$"
+    .string "¡Mi hija se pondrá contentísima!$"
 
 GoldenrodCity_PokemonCenter_PokefanFTooBadText:
-    .string "Oh? You don't have one? Too bad.$"
+    .string "¿Eh? ¿No tienes ninguna? Qué pena.$"
 
 GoldenrodCity_PokemonCenter_PokefanFAnotherTimeThenText:
-    .string "Oh… Well, another time, then.$"
+    .string "Oh… Bueno, en otro momento.$"
 
 GoldenrodCity_PokemonCenter_PlayerGaveAwayTheEonMailText:
-    .string "{PLAYER} gave away the EON MAIL.$"
+    .string "{PLAYER} regaló la CARTA EÓN.$"

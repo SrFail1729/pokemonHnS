@@ -116,25 +116,25 @@ EcruteakCity_Theater_Movement_KimonoGirlMoveBack:
 	step_end
 
 EcruteakCity_Theater_Text_Rocket1:
-	.string "ROCKET: Stop dancing such a serious\n"
-	.string "dance! Show me something like\l"
-	.string "a hula dance!$"
+	.string "ROCKET: ¡Deja de bailar un baile\n"
+	.string "tan serio! ¡Enséñame algo como\l"
+	.string "un baile hula!$"
 
 EcruteakCity_Theater_Text_KimonoRocket1:
-	.string "KIMONO GIRL: ...You mustn't push\n"
-	.string "such a request on me.$"
+	.string "CHICA KIMONO: …No debes pedirme\n"
+	.string "algo así.$"
 
 EcruteakCity_Theater_Text_Rocket2:
-	.string "ROCKET: Huh?\p"
-	.string "Are you telling me you don't\n"
-	.string "respect what the customer\l"
-	.string "wants?$"
+	.string "ROCKET: ¿Eh?\p"
+	.string "¿Me estás diciendo que no\n"
+	.string "respetas lo que quiere el\l"
+	.string "cliente?$"
 
 EcruteakCity_Theater_Text_Rocket3:
-	.string "Well, then I'll show you how\n"
-	.string "to dance. I'll show you a\l"
-	.string "great one.\p"
-	.string "Wahahaha!$"
+	.string "Bueno, pues te enseñaré cómo\n"
+	.string "bailar. Te enseñaré uno\l"
+	.string "genial.\p"
+	.string "¡Guajajaja!$"
 
 EcruteakCity_Theater_EventScript_Rocket::
 	lock
@@ -188,32 +188,32 @@ EcruteakCity_Theater_Movement_RocketLeave:
 	step_end
 
 EcruteakCity_Theater_Text_RocketSeen:
-	.string "Huh? Who are you?\n"
-	.string "You dare to get in my way?$"
+	.string "¿Eh? ¿Quién eres tú?\n"
+	.string "¿Te atreves a interponerte?$"
 
 EcruteakCity_Theater_Text_RocketBeaten:
-	.string "Oh, no!\n"
-	.string "You make me look like a\l"
-	.string "villain!$"
+	.string "¡Oh, no!\n"
+	.string "¡Me haces quedar como un\l"
+	.string "villano!$"
 
 EcruteakCity_Theater_Text_RocketAfter:
-	.string "Oops! I have an important mission!\n"
-	.string "If they find out I was wasting\l"
-	.string "time here, they'll make me start\l"
-	.string "over as the lowest ROCKET GRUNT!\p"
-	.string "I better leave now!$"
+	.string "¡Uy! ¡Tengo una misión importante!\n"
+	.string "Si descubren que perdía el\l"
+	.string "tiempo aquí, ¡me harán empezar\l"
+	.string "como el RECLUTA ROCKET más bajo!\p"
+	.string "¡Será mejor que me vaya!$"
 
 EcruteakCity_Theater_Text_KimonoRocket3:
-	.string "You must be {PLAYER},\n"
-	.string "correct? That was indeed\l"
-	.string "excellent.\p"
-	.string "Kind and strong... Good at\n"
-	.string "raising POKéMON as well...\p"
-	.string "That person does know what\n"
-	.string "to look for in people...\p"
-	.string "Ohoho! That was just me\n"
-	.string "talking to myself.\l"
-	.string "Never mind.$"
+	.string "Debes de ser {PLAYER},\n"
+	.string "¿verdad? Eso ha sido\l"
+	.string "excelente.\p"
+	.string "Amable y fuerte… Bueno criando\n"
+	.string "POKéMON también…\p"
+	.string "Esa persona sí sabe qué buscar\n"
+	.string "en la gente…\p"
+	.string "¡Ojojo! Solo hablaba conmigo\n"
+	.string "misma. No hagas\l"
+	.string "caso.$"
 
 
 EcruteakCity_Theater_EventScript_KimonoGirl::
@@ -255,13 +255,13 @@ EcruteakCity_Theater_EventScript_ZukiDuringRocket::
 	end
 
 EcruteakCity_Theater_Text_Kimono:
-	.string "For KIMONO GIRLS like me,\n"
-	.string "dancing is everything.\p"
-	.string "I have never gone a day\n"
-	.string "without a dance practice.\p"
-	.string "POKéMON are the same.\n"
-	.string "They grow with you little\l"
-	.string "by little each day.$"
+	.string "Para las CHICAS KIMONO como yo,\n"
+	.string "bailar lo es todo.\p"
+	.string "Nunca he pasado un día sin\n"
+	.string "practicar el baile.\p"
+	.string "Con los POKéMON igual.\n"
+	.string "Crecen contigo poco\l"
+	.string "a poco cada día.$"
 
 EcruteakCity_Theater_EventScript_SurfGuy::
 	lock
@@ -410,87 +410,87 @@ EcruteakCity_Theater_Movement_SurfGuy2:
 	step_end
 
 EcruteakCity_Theater_Text_SurfGuyRocket:
-	.string "What's the deal with that\n"
-	.string "Team Rocket Grunt, messing\l"
-	.string "with that KIMONO GIRL?\p"
-	.string "You are a Trainer, right?\n"
-	.string "Please help her!$"
+	.string "¿Qué le pasa a ese recluta del\n"
+	.string "Equipo Rocket, molestando\l"
+	.string "a esa CHICA KIMONO?\p"
+	.string "Eres entrenador, ¿verdad?\n"
+	.string "¡Por favor, ayúdala!$"
 
 EcruteakCity_Theater_Text_SurfGuyGiveSurf:
-	.string "Wonderful! You were so\n"
-	.string "courageous for your age!\p"
-	.string "It was a rare sight to see!\n"
-	.string "I want you to have this.\p"
-	.string "Don't be shy--take it!$"
+	.string "¡Maravilloso! ¡Has sido muy\n"
+	.string "valiente para tu edad!\p"
+	.string "¡Ha sido un espectáculo raro!\n"
+	.string "Quiero darte esto.\p"
+	.string "¡No seas tímido, cógelo!$"
 
 EcruteakCity_Theater_Text_SurfGuyGaveSurf:
-	.string "That's SURF.\n"
-	.string "It's a move that lets POKéMON\l"
-	.string "swim across water with ease.$"
+	.string "Eso es SURF.\n"
+	.string "Es un movimiento que permite a\l"
+	.string "los POKéMON nadar con facilidad.$"
 
 EcruteakCity_Theater_Text_SurfGuyAfter:
-	.string "Not only are the KIMONO GIRLS\n"
-	.string "great dancers, they're also\l"
-	.string "skilled at POKéMON.\p"
-	.string "But they battle only for good\n"
-	.string "reasons.\p"
-	.string "I don't know if you could beat\n"
-	.string "them if they showed their skill...$"
+	.string "Las CHICAS KIMONO no solo bailan\n"
+	.string "genial; también son hábiles con\l"
+	.string "los POKéMON.\p"
+	.string "Pero solo combaten por buenas\n"
+	.string "razones.\p"
+	.string "No sé si podrías vencerlas si\n"
+	.string "mostraran su habilidad…$"
 
 EcruteakCity_Theater_Text_Psyduck:
-	.string "PSYDUCK: Dau dau!$"
+	.string "PSYDUCK: ¡Dau dau!$"
 
 EcruteakCity_Theater_Text_BoyBefore:
-	.string "Eeeeek!$"
+	.string "¡Iiiiii!$"
 
 EcruteakCity_Theater_Text_Boy:
-	.string "I was supposed to be the hero...!\n"
-	.string "So much for getting close to\l"
-	.string "a KIMONO GIRL!$"
+	.string "¡Yo iba a ser el héroe…!\n"
+	.string "¡Adiós a acercarme a una\l"
+	.string "CHICA KIMONO!$"
 
 EcruteakCity_Theater_Text_Granny:
-	.string "That man's always with his\n"
+	.string "Ese hombre siempre va con su\n"
 	.string "PSYDUCK.\p"
-	.string "Says he wants a POKéMON that\n"
-	.string "can SURF and dance.\p"
-	.string "Is he trying to make a POKéMON\n"
-	.string "that stars in synchronized\l"
-	.string "swimming?$"
+	.string "Dice que quiere un POKéMON que\n"
+	.string "sepa SURF y bailar.\p"
+	.string "¿Intenta crear un POKéMON que\n"
+	.string "protagonice la natación\l"
+	.string "sincronizada?$"
 
 EcruteakCity_Theater_Text_GrannyBefore:
-	.string "Oh... Ouch...!\n"
-	.string "This stomachache!\p"
-	.string "I wouldn't let this guy act like\n"
-	.string "that if not for this pain...!$"
+	.string "Oh… ¡Ay…!\n"
+	.string "¡Este dolor de estómago!\p"
+	.string "¡No dejaría que ese tío actuara\n"
+	.string "así si no fuera por este dolor…!$"
 
 EcruteakCity_Theater_Text_Gramps:
-	.string "The KIMONO GIRLS are so\n"
-	.string "beautiful...\p"
-	.string "But they have to go through\n"
-	.string "rigorous training.\p"
-	.string "And they have to learn to follow\n"
-	.string "customs before appearing in\l"
-	.string "public.\p"
-	.string "But if you love something,\n"
-	.string "anything is possible.$"
+	.string "Las CHICAS KIMONO son tan\n"
+	.string "hermosas…\p"
+	.string "Pero tienen que pasar un\n"
+	.string "entrenamiento riguroso.\p"
+	.string "Y aprender a seguir las\n"
+	.string "costumbres antes de salir en\l"
+	.string "público.\p"
+	.string "Pero si amas algo, todo es\n"
+	.string "posible.$"
 
 EcruteakCity_Theater_Text_GrampsBefore:
-	.string "Oh... Ouch...!\n"
-	.string "This back pain!\p"
-	.string "I wouldn't let this guy act like\n"
-	.string "that if not for this pain...!$"
+	.string "Oh… ¡Ay…!\n"
+	.string "¡Este dolor de espalda!\p"
+	.string "¡No dejaría que ese tío actuara\n"
+	.string "así si no fuera por este dolor…!$"
 
 EcruteakCity_Theater_Text_Girl:
-	.string "The KIMONO GIRLS are my big\n"
-	.string "sisters! I'll be like them one\l"
-	.string "day!$"
+	.string "¡Las CHICAS KIMONO son mis\n"
+	.string "hermanas mayores! ¡Seré como\l"
+	.string "ellas algún día!$"
 
 EcruteakCity_Theater_Text_GirlBefore:
-	.string "I like that funny dance!$"
+	.string "¡Me gusta ese baile divertido!$"
 
 EcruteakCity_Theater_Text_FancyPanel:
-	.string "It's a fancy panel that's\n"
-	.string "decorated with flowers.$"
+	.string "Es un panel elegante decorado\n"
+	.string "con flores.$"
 
 EcruteakCity_Theater_Trigger_PreBattleCutsceneLeft::
 	lock
@@ -969,120 +969,120 @@ EcruteakCity_Theater_Movement_KuniWalkBack:
 	step_end
 
 EcruteakCity_Theater_Text_KimonoGirlBeaten:
-	.string "...$"
+	.string "…$"
 
 EcruteakCity_Theater_Text_ZukiSeen:
-	.string "Welcome. My name is ZUKI.\n"
-	.string "I met you previously in VIOLET\l"
-	.string "CITY.\p"
-	.string "To bring back {STR_VAR_1}, we\n"
-	.string "needed someone with the right bond\l"
-	.string "with POKéMON.\p"
-	.string "We asked MR. POKéMON to give this\n"
-	.string "MYSTERY EGG to\l"
-	.string "whoever showed potential.\p"
-	.string "The EGG went from MR. POKéMON\n"
-	.string "to PROF.ELM, then to you.\p"
-	.string "But being pure alone is not enough\n"
-	.string "to face the power of this POKéMON.$"
+	.string "Bienvenido. Me llamo ZUKI.\n"
+	.string "Te conocí antes en CIUDAD\l"
+	.string "MALVA.\p"
+	.string "Para traer de vuelta a {STR_VAR_1},\n"
+	.string "necesitábamos a alguien con el\l"
+	.string "vínculo adecuado con los POKéMON.\p"
+	.string "Pedimos al SR. POKéMON que diera\n"
+	.string "este HUEVO MISTERIOSO a\l"
+	.string "quien mostrara potencial.\p"
+	.string "El HUEVO pasó del SR. POKéMON\n"
+	.string "al PROF. ELM, y luego a ti.\p"
+	.string "Pero ser puro no basta para\n"
+	.string "afrontar el poder de este POKéMON.$"
 
 EcruteakCity_Theater_Text_ZukiSeenAgain:
-	.string "I will test you to see if you are\n"
-	.string "a good Trainer.\p"
-	.string "Are you ready, {PLAYER}?$"
+	.string "Te pondré a prueba para ver si\n"
+	.string "eres buen entrenador.\p"
+	.string "¿Estás listo, {PLAYER}?$"
 
 EcruteakCity_Theater_Text_ZukiNo:
-	.string "That is fine...\n"
-	.string "I will wait for you to get\l"
-	.string "ready.$"
+	.string "Está bien…\n"
+	.string "Esperaré a que estés\l"
+	.string "listo.$"
 
 EcruteakCity_Theater_Text_NaokoSeen:
-	.string "You are quite strong. You helped\n"
-	.string "me in the ILEX FOREST.\p"
-	.string "I'm NAOKO--not so good with\n"
-	.string "directions.\p"
-	.string "I saw you defeat Team Rocket\n"
-	.string "when KURT was in trouble at\l"
-	.string "the SLOWPOKE WELL.\p"
-	.string "Let me challenge you and your\n"
+	.string "Eres muy fuerte. Me ayudaste\n"
+	.string "en el ENCINAR.\p"
+	.string "Soy NAOKO; no se me da bien\n"
+	.string "orientarme.\p"
+	.string "Te vi vencer al Equipo Rocket\n"
+	.string "cuando KURT estaba en apuros en\l"
+	.string "el POZO SLOWPOKE.\p"
+	.string "¡Déjame retarte a ti y a tus\n"
 	.string "POKéMON!$"
 
 EcruteakCity_Theater_Text_MikiSeen:
-	.string "You're quite the Trainer. I\n"
-	.string "remember you chased off that\l"
-	.string "Rocket Grunt from right here.\p"
-	.string "Thank you for that.\p"
-	.string "Though, I'm a Trainer too.\n"
-	.string "She who knows the most speaks\l"
-	.string "the least!\p"
-	.string "I am MIKI--the KIMONO GIRL!\p"
-	.string "Let me challenge you and your\n"
+	.string "Eres todo un entrenador. Recuerdo\n"
+	.string "que echaste a ese recluta Rocket\l"
+	.string "de aquí mismo.\p"
+	.string "Gracias por eso.\p"
+	.string "Aunque yo también soy entrenadora.\n"
+	.string "¡Quien más sabe es quien menos\l"
+	.string "habla!\p"
+	.string "¡Soy MIKI, la CHICA KIMONO!\p"
+	.string "¡Déjame retarte a ti y a tus\n"
 	.string "POKéMON!$"
 
 EcruteakCity_Theater_Text_SayoSeen:
-	.string "Excellent spirit! You got me\n"
-	.string "off the ice by pushing me.\p"
-	.string "I skate in sandals.\n"
-	.string "I am SAYO--the KIMONO GIRL!\p"
-	.string "I listened in the DRAGON'S DEN\n"
-	.string "when you passed the Elder's test.\p"
-	.string "Let me challenge you and your\n"
+	.string "¡Excelente espíritu! Me sacaste\n"
+	.string "del hielo empujándome.\p"
+	.string "Patino en sandalias.\n"
+	.string "¡Soy SAYO, la CHICA KIMONO!\p"
+	.string "Escuché en la GUARIDA DRAGÓN\n"
+	.string "que pasaste la prueba del Anciano.\p"
+	.string "¡Déjame retarte a ti y a tus\n"
 	.string "POKéMON!$"
 
 EcruteakCity_Theater_Text_KuniSeen:
-	.string "I'm the last one.\p"
-	.string "You were dependable at the\n"
-	.string "GOLDENROD TUNNEL.\p"
-	.string "I'm the one who twirls even\n"
-	.string "underground--KUNI!\p"
-	.string "I saw you thwart Rocket's\n"
-	.string "plan to take the Radio Tower.\p"
-	.string "Now show me your strength!\n"
-	.string "Let me challenge you and your\l"
+	.string "Soy la última.\p"
+	.string "Fuiste de fiar en el SUBTERRÁNEO\n"
+	.string "de CIUDAD TRIGAL.\p"
+	.string "¡Soy la que gira incluso bajo\n"
+	.string "tierra: KUNI!\p"
+	.string "Te vi frustrar el plan de Rocket\n"
+	.string "de tomar la TORRE RADIO.\p"
+	.string "¡Ahora enséñame tu fuerza!\n"
+	.string "¡Déjame retarte a ti y a tus\l"
 	.string "POKéMON!$"
 
 EcruteakCity_Theater_Text_ZukiDone:
-	.string "We were not wrong about you.\n"
-	.string "You are indeed worthy of this...\p"
-	.string "Please take it.$"
+	.string "No nos equivocamos contigo.\n"
+	.string "Eres digno de esto…\p"
+	.string "Por favor, tómalo.$"
 
 EcruteakCity_Theater_Text_GirlHooh:
-	.string "Big sisters! I just saw the\n"
-	.string "big shadow of a POKéMON over\l"
-	.string "the TIN TOWER!\p"
-	.string "It could be...$"
+	.string "¡Hermanas! ¡Acabo de ver la gran\n"
+	.string "sombra de un POKéMON sobre la\l"
+	.string "TORRE HOJALATA!\p"
+	.string "Podría ser…$"
 
 EcruteakCity_Theater_Text_GirlLugia:
-	.string "Big sisters! I just saw the\n"
-	.string "big shadow of a POKéMON in the\l"
-	.string "WHIRL ISLANDS' waters!\p"
-	.string "It could be...$"
+	.string "¡Hermanas! ¡Acabo de ver la gran\n"
+	.string "sombra de un POKéMON en las\l"
+	.string "aguas de las ISLAS REMOLINO!\p"
+	.string "Podría ser…$"
 
 EcruteakCity_Theater_Text_ZukiHooh:
-	.string "ZUKI: {PLAYER}!\n"
-	.string "We'll be at the TIN TOWER.\n"
-	.string "See you there!$"
+	.string "ZUKI: ¡{PLAYER}!\n"
+	.string "Estaremos en la TORRE HOJALATA.\n"
+	.string "¡Nos vemos allí!$"
 
 EcruteakCity_Theater_Text_ZukiLugia:
-	.string "ZUKI: {PLAYER}!\n"
-	.string "We'll be at the WHIRL ISLANDS.\l"
-	.string "See you there!$"
+	.string "ZUKI: ¡{PLAYER}!\n"
+	.string "Estaremos en las ISLAS REMOLINO.\l"
+	.string "¡Nos vemos allí!$"
 
 EcruteakCity_Theater_Text_KimonoDone:
-	.string "We are rehearsing a dance.$"
+	.string "Estamos ensayando un baile.$"
 
 EcruteakCity_Theater_Text_ZukiAfterAll:
-	.string "Thank you for your help the\n"
-	.string "other day.\p"
-	.string "You've shown the bond between\n"
-	.string "people can grow with POKéMON...\p"
-	.string "We appreciate how you lived up\n"
-	.string "to our hopes, {PLAYER}!\p"
-	.string "If you learned anything from\n"
-	.string "this, thank MR. POKéMON and\l"
-	.string "PROF.ELM...$"
+	.string "Gracias por tu ayuda el otro\n"
+	.string "día.\p"
+	.string "Has demostrado que el vínculo\n"
+	.string "entre personas crece con POKéMON…\p"
+	.string "Apreciamos que cumplieras\n"
+	.string "nuestras esperanzas, ¡{PLAYER}!\p"
+	.string "Si aprendiste algo de esto, da\n"
+	.string "las gracias al SR. POKéMON y\l"
+	.string "al PROF. ELM…$"
 
 EcruteakCity_Theater_Text_KimonoGirlsBeforeBattle:
-	.string "Talk to ZUKI in the middle\n"
-	.string "when you are ready.$"
+	.string "Habla con ZUKI, la del centro,\n"
+	.string "cuando estés listo.$"
 

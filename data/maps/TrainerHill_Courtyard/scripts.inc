@@ -67,42 +67,42 @@ TrainerHill_Courtyard_EventScript_Sailor::
 	end
 
 BattleTowerOutsideYoungsterText:
-	.string "Wow, the TRAINER HILL is huge!\p"
-	.string "There must be many kinds of\n"
-	.string "POKéMON in there!$"
+	.string "¡La COLINA ENTRENADOR es enorme!\p"
+	.string "¡Seguro que hay POKéMON de\n"
+	.string "todo tipo ahí dentro!$"
 
 BattleTowerOutsideBeautyText:
-	.string "In the BATTLE TENTS, you can\n"
-	.string "use only three POKéMON.\p"
-	.string "It's so hard to decide which\n"
-	.string "three should go into battle…$"
+	.string "En las CARPAS DE COMBATE solo\n"
+	.string "puedes usar tres POKéMON.\p"
+	.string "Es muy difícil decidir qué\n"
+	.string "tres llevar al combate…$"
 
 BattleTowerOutsideSailorText:
-	.string "Hehehe, I snuck out from work.\p"
-	.string "I can't bail out until I've won!\p"
-	.string "I have to win it all. That I must!$"
+	.string "Je, je, me escapé del trabajo.\p"
+	.string "¡No puedo irme hasta ganar!\p"
+	.string "¡Tengo que ganarlo todo!$"
 
 BattleTowerOutsideSignText:
-	.string "{UP_ARROW} TRAINER HILL ENTRANCE\p"
-	.string "“Scale the heights, you hot-blooded\n"
-	.string "TRAINERS!”\p"
-	.string "{RIGHT_ARROW} BATTLE TENTS.$"
+	.string "{UP_ARROW} ENTRADA COLINA ENTRENADOR\p"
+	.string "“¡Subid a lo alto, ENTRENADORES\n"
+	.string "de sangre caliente!”\p"
+	.string "{RIGHT_ARROW} CARPAS DE COMBATE.$"
 
 BattleTower_Battle_Tent_Text_Factory:
-	.string "BATTLE TENT: FACTORY\n"
-	.string "“Find it! The ultimate POKéMON!”$"
+	.string "CARPA DE COMBATE: FÁBRICA\n"
+	.string "“¡El POKéMON definitivo!”$"
 
 BattleTower_Battle_Tent_Text_Palace:
-	.string "BATTLE TENT: PALACE\n"
-	.string "“Feast Your Eyes on Battles!”$"
+	.string "CARPA DE COMBATE: PALACIO\n"
+	.string "“¡Deleita tus ojos con combates!”$"
 
 BattleTower_Battle_Tent_Text_Arena:
-	.string "BATTLE TENT: ARENA\n"
-	.string "“May the Greatest Teams Gather!”$"
+	.string "CARPA DE COMBATE: ARENA\n"
+	.string "“¡Que vengan los mejores equipos!”$"
 
 BattleTowerOutsideText_Closed:
-	.string "The TRAINER HILL is currently\n"
-	.string "closed for repairs.$"
+	.string "La COLINA ENTRENADOR está\n"
+	.string "cerrada por reparaciones.$"
 
 
 TrainerHill_Courtyard_EventScript_LeftMoveTutor::
@@ -450,221 +450,221 @@ TrainerHill_Courtyard_EventScript_ChooseNewMove::
 	end
 
 TrainerHill_Courtyard_Text_LeftTutorIntro:
-	.string "Buhahaha!\p"
-	.string "You couldn't tell it from looking now,\n"
-	.string "but I used to be one tough TRAINER.\p"
-	.string "I had a reputation as the toughest\n"
-	.string "BEAUTY around, I tell you!\p"
+	.string "¡Bua, ja, ja!\p"
+	.string "Ahora no lo parece, pero fui\n"
+	.string "una ENTRENADORA muy dura.\p"
+	.string "Tenía fama de ser la BELLA\n"
+	.string "más dura, ¡te lo digo yo!\p"
 	.string "… … … … … …\p"
-	.string "What is it now?\n"
-	.string "You don't believe me.\p"
-	.string "I'm not like that blowhard woman over\n"
-	.string "there. I'm actually talented!\p"
-	.string "Let me prove it to you.\n"
-	.string "I can teach your POKéMON special and\l"
-	.string "yet cute moves.\p"
-	.string "But my lessons don't come free.\n"
-	.string "How about paying for the moves I teach\l"
-	.string "with a wee bit of Battle Points?$"
+	.string "¿Qué pasa ahora?\n"
+	.string "No me crees.\p"
+	.string "No soy como esa bocazas de\n"
+	.string "allí. ¡Yo sí tengo talento!\p"
+	.string "Déjame demostrártelo.\n"
+	.string "Puedo enseñar a tus POKéMON\l"
+	.string "movimientos especiales y monos.\p"
+	.string "Pero mis clases no son gratis.\n"
+	.string "¿Qué tal si pagas los movimientos\l"
+	.string "con unos Puntos de Batalla?$"
 
 TrainerHill_Courtyard_Text_LeftTutorWelcomeBack:
-	.string "Buhahaha!\p"
-	.string "Are you back to learn special and\n"
-	.string "yet cute POKéMON moves?$"
+	.string "¡Bua, ja, ja!\p"
+	.string "¿Vuelves a aprender movimientos\n"
+	.string "especiales y monos?$"
 
 TrainerHill_Courtyard_Text_TeachWhichMove:
-	.string "Fine, fine, look here!\n"
-	.string "Which move should I teach?$"
+	.string "¡Bien, bien, mira aquí!\n"
+	.string "¿Qué movimiento enseño?$"
 
 TrainerHill_Courtyard_Text_MoveWillBeXBattlePoints:
-	.string "The move {STR_VAR_1}, is it?\n"
-	.string "That will be {STR_VAR_2} Battle Points, okay?$"
+	.string "El movimiento {STR_VAR_1}, ¿eh?\n"
+	.string "Serán {STR_VAR_2} Puntos de Batalla.$"
 
 TrainerHill_Courtyard_Text_TeachMoveToWhichMon:
-	.string "Fine, fine, now pick the POKéMON\n"
-	.string "I should teach the move to.$"
+	.string "Bien, bien, elige el POKéMON\n"
+	.string "al que enseñar el movimiento.$"
 
 TrainerHill_Courtyard_Text_HaventGotEnoughPoints:
-	.string "What the…\n"
-	.string "You haven't got enough Battle Points!$"
+	.string "¿Cómo…?\n"
+	.string "¡Te faltan Puntos de Batalla!$"
 
 TrainerHill_Courtyard_Text_IllTakeBattlePoints:
-	.string "Do you see how skilled I am now?\n"
-	.string "I'll take your Battle Points, thanks!$"
+	.string "¿Ya ves lo hábil que soy?\n"
+	.string "Me quedo tus Puntos, ¡gracias!$"
 
 TrainerHill_Courtyard_Text_YouDontWantTo:
-	.string "What's that?\n"
-	.string "You don't want to…\p"
-	.string "If you want to see how skilled I am,\n"
-	.string "you come see me anytime!$"
+	.string "¿Cómo?\n"
+	.string "¿No quieres…?\p"
+	.string "Si quieres ver lo hábil que soy,\n"
+	.string "¡ven a verme cuando quieras!$"
 
 TrainerHill_Courtyard_Text_RightTutorIntro:
-	.string "Ihihihi!\p"
-	.string "I know it's hard to see now, but I used\n"
-	.string "to be one fantastic TRAINER.\p"
-	.string "I had a reputation as the most\n"
-	.string "invincible SWIMMER around, I tell you!\p"
+	.string "¡Iji, ji, ji!\p"
+	.string "Sé que ahora no se ve, pero fui\n"
+	.string "una ENTRENADORA fantástica.\p"
+	.string "Tenía fama de ser la NADADORA\n"
+	.string "más invencible, ¡te lo digo yo!\p"
 	.string "… … … … … …\p"
-	.string "What's wrong?\n"
-	.string "You don't believe me.\p"
-	.string "I'm not like that buffoonish woman over\n"
-	.string "there. I'm actually experienced!\p"
-	.string "I can prove it to you.\n"
-	.string "I can teach your POKéMON hard and\l"
-	.string "yet pretty moves.\p"
-	.string "But my lessons don't come free.\n"
-	.string "How about paying for the moves I teach\l"
-	.string "with a wee bit of Battle Points?$"
+	.string "¿Qué pasa?\n"
+	.string "No me crees.\p"
+	.string "No soy como esa bufona de\n"
+	.string "allí. ¡Yo sí tengo experiencia!\p"
+	.string "Puedo demostrártelo.\n"
+	.string "Puedo enseñar a tus POKéMON\l"
+	.string "movimientos duros y bonitos.\p"
+	.string "Pero mis clases no son gratis.\n"
+	.string "¿Qué tal si pagas los movimientos\l"
+	.string "con unos Puntos de Batalla?$"
 
 TrainerHill_Courtyard_Text_RightTutorWelcomeBack:
-	.string "Ihihihi!\p"
-	.string "Have you come to learn hard and\n"
-	.string "yet pretty POKéMON moves?$"
+	.string "¡Iji, ji, ji!\p"
+	.string "¿Vienes a aprender movimientos\n"
+	.string "duros y bonitos?$"
 
 TrainerHill_Courtyard_Text_ThinkLadiesDontGetAlong:
-	.string "Those ladies, the way they bad-mouth\n"
-	.string "each other, you probably think that\l"
-	.string "they don't get along.\p"
-	.string "But if that were true, they wouldn't\n"
-	.string "stay out here together, would they?$"
+	.string "Esas señoras, con lo mal que hablan\n"
+	.string "la una de la otra, pensarías que\l"
+	.string "no se llevan bien.\p"
+	.string "Pero si fuera así, no seguirían\n"
+	.string "juntas aquí fuera, ¿verdad?$"
 
 TrainerHill_Courtyard_Text_LadiesWereStrongAndBeautiful:
-	.string "When I was just a wee YOUNGSTER,\n"
-	.string "those ladies were strong and beautiful.\p"
-	.string "They were idols among us TRAINERS.\p"
-	.string "Even now, age hasn't dulled their\n"
-	.string "abilities.\p"
-	.string "In fact, their POKéMON moves have\n"
-	.string "grown even more polished.\p"
-	.string "But… For some reason, I can't help\n"
-	.string "but feel this…\p"
-	.string "Time is so cruel…$"
+	.string "Cuando yo era un JOVEN,\n"
+	.string "esas señoras eran fuertes y bellas.\p"
+	.string "Eran ídolos entre los ENTRENADORES.\p"
+	.string "Ni la edad ha apagado sus\n"
+	.string "habilidades.\p"
+	.string "De hecho, sus movimientos POKéMON\n"
+	.string "son aún más refinados.\p"
+	.string "Pero… Por alguna razón, no puedo\n"
+	.string "evitar sentir esto…\p"
+	.string "El tiempo es tan cruel…$"
 
 TrainerHill_Courtyard_Text_SoftboiledDesc::
-	.string "Recovers up to\n"
-	.string "half the user's\n"
-	.string "maximum HP.$"
+	.string "Restaura hasta\n"
+	.string "la mitad de los\n"
+	.string "PS máximos.$"
 
 TrainerHill_Courtyard_Text_SeismicTossDesc::
-	.string "Inflicts damage\n"
-	.string "identical to the\n"
-	.string "user's level.$"
+	.string "Causa un daño\n"
+	.string "igual al nivel\n"
+	.string "del usuario.$"
 
 TrainerHill_Courtyard_Text_DreamEaterDesc::
-	.string "Recovers half the\n"
-	.string "damage inflicted\n"
-	.string "on a sleeping foe.$"
+	.string "Restaura la mitad\n"
+	.string "del daño causado\n"
+	.string "a un rival dormido.$"
 
 TrainerHill_Courtyard_Text_MegaPunchDesc::
-	.string "A strong punch\n"
-	.string "thrown with\n"
-	.string "incredible power.$"
+	.string "Un puñetazo fuerte\n"
+	.string "lanzado con una\n"
+	.string "potencia increíble.$"
 
 TrainerHill_Courtyard_Text_MegaKickDesc::
-	.string "An extremely\n"
-	.string "powerful kick with\n"
-	.string "intense force.$"
+	.string "Una patada muy\n"
+	.string "potente con una\n"
+	.string "fuerza intensa.$"
 
 TrainerHill_Courtyard_Text_BodySlamDesc::
-	.string "A full-body slam\n"
-	.string "that may cause\n"
-	.string "paralysis.$"
+	.string "Un golpe con todo\n"
+	.string "el cuerpo que puede\n"
+	.string "paralizar.$"
 
 TrainerHill_Courtyard_Text_RockSlideDesc::
-	.string "Large boulders\n"
-	.string "are hurled. May\n"
-	.string "cause flinching.$"
+	.string "Lanza rocas grandes.\n"
+	.string "Puede amedrentar\n"
+	.string "al rival.$"
 
 TrainerHill_Courtyard_Text_CounterDesc::
-	.string "Retaliates any\n"
-	.string "physical hit with\n"
-	.string "double the power.$"
+	.string "Devuelve cualquier\n"
+	.string "golpe físico con\n"
+	.string "el doble de fuerza.$"
 
 TrainerHill_Courtyard_Text_ThunderWaveDesc::
-	.string "A weak jolt of\n"
-	.string "electricity that\n"
-	.string "paralyzes the foe.$"
+	.string "Una débil descarga\n"
+	.string "eléctrica que\n"
+	.string "paraliza al rival.$"
 
 TrainerHill_Courtyard_Text_SwordsDanceDesc::
-	.string "A fighting dance\n"
-	.string "that sharply\n"
-	.string "raises ATTACK.$"
+	.string "Una danza de lucha\n"
+	.string "que sube mucho\n"
+	.string "el ATAQUE.$"
 
 TrainerHill_Courtyard_Text_DefenseCurlDesc::
-	.string "Curls up to con-\n"
-	.string "ceal weak spots\n"
-	.string "and raise DEFENSE.$"
+	.string "Se enrosca para\n"
+	.string "ocultar puntos débiles\n"
+	.string "y subir la DEFENSA.$"
 
 TrainerHill_Courtyard_Text_SnoreDesc::
-	.string "A loud attack\n"
-	.string "that can be used\n"
-	.string "only while asleep.$"
+	.string "Un ataque ruidoso\n"
+	.string "que solo se usa\n"
+	.string "estando dormido.$"
 
 TrainerHill_Courtyard_Text_MudSlapDesc::
-	.string "Hurls mud in the\n"
-	.string "foe's face to re-\n"
-	.string "duce its accuracy.$"
+	.string "Lanza lodo a la\n"
+	.string "cara del rival y\n"
+	.string "baja su precisión.$"
 
 TrainerHill_Courtyard_Text_SwiftDesc::
-	.string "Sprays star-\n"
-	.string "shaped rays\n"
-	.string "that never miss.$"
+	.string "Lanza rayos con\n"
+	.string "forma de estrella\n"
+	.string "que nunca fallan.$"
 
 TrainerHill_Courtyard_Text_IcyWindDesc::
-	.string "A chilling attack\n"
-	.string "that lowers the\n"
-	.string "foe's SPEED.$"
+	.string "Un ataque helado\n"
+	.string "que baja la\n"
+	.string "VELOCIDAD rival.$"
 
 TrainerHill_Courtyard_Text_EndureDesc::
-	.string "Endures any at-\n"
-	.string "tack for 1 turn,\n"
-	.string "leaving 1HP.$"
+	.string "Aguanta cualquier\n"
+	.string "ataque 1 turno,\n"
+	.string "quedando con 1 PS.$"
 
 TrainerHill_Courtyard_Text_PsychUpDesc::
-	.string "Copies the foe's\n"
-	.string "effect(s) and\n"
-	.string "gives to the user.$"
+	.string "Copia los efectos\n"
+	.string "del rival y se\n"
+	.string "los aplica.$"
 
 TrainerHill_Courtyard_Text_IcePunchDesc::
-	.string "An icy punch\n"
-	.string "that may\n"
-	.string "freeze the foe.$"
+	.string "Un puñetazo helado\n"
+	.string "que puede\n"
+	.string "congelar al rival.$"
 
 TrainerHill_Courtyard_Text_ThunderPunchDesc::
-	.string "An electrified\n"
-	.string "punch that may\n"
-	.string "paralyze the foe.$"
+	.string "Un puñetazo eléctrico\n"
+	.string "que puede\n"
+	.string "paralizar al rival.$"
 
 TrainerHill_Courtyard_Text_FirePunchDesc::
-	.string "A fiery punch\n"
-	.string "that may burn\n"
-	.string "the foe.$"
+	.string "Un puñetazo ígneo\n"
+	.string "que puede quemar\n"
+	.string "al rival.$"
 
 TrainerHill_Courtyard_Text_ElementalTutorIntro::
 	.string "Zzzzzz…\p"
-	.string "What, how, what?\p"
-	.string "Oh, sorry, I was snoozing a bit.\p"
-	.string "I'm the ELEMENTAL TUTOR.\p"
-	.string "I have the power to teach the most\n"
-	.string "powerful moves to GRASS, FIRE and\l"
-	.string "WATER TYPE POKéMON.\p"
-	.string "Did you come to learn such a strong\n"
-	.string "power?$"
+	.string "¿Qué, cómo, qué?\p"
+	.string "Oh, perdona, estaba dormido.\p"
+	.string "Soy el TUTOR ELEMENTAL.\p"
+	.string "Puedo enseñar los movimientos\n"
+	.string "más potentes a POKéMON de tipo\l"
+	.string "Planta, Fuego y Agua.\p"
+	.string "¿Vienes a aprender un poder\n"
+	.string "tan fuerte?$"
 
 TrainerHill_Courtyard_Text_ElementalTutorWelcomeBack:
 	.string "Zzzzzz…\p"
-	.string "What, how, what, who?\p"
-	.string "Oh, did you come to learn the\n"
-	.string "power of my strongest moves?$"
+	.string "¿Qué, cómo, qué, quién?\p"
+	.string "Oh, ¿vienes a aprender el\n"
+	.string "poder de mis movimientos?$"
 
 TrainerHill_Courtyard_Text_TeachWhichMoveElemental::
-	.string "Which move do you think is suitable\n"
-	.string "for your POKéMON?$"
+	.string "¿Qué movimiento crees que le va\n"
+	.string "a tu POKéMON?$"
 
 TrainerHill_Courtyard_Text_StrongElementalMoveDesc::
-	.string "Powerful, but\n"
-	.string "leaves the user\n"
-	.string "immobile one turn.$"
+	.string "Potente, pero\n"
+	.string "deja al usuario\n"
+	.string "inmóvil un turno.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_EventScript_ClerkWelcome::
 	msgbox TrainerHill_Courtyard_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize, MSGBOX_DEFAULT
@@ -1110,299 +1110,299 @@ TrainerHill_Courtyard_ExchangeServiceCorner_EventScript_OldWTMan::
 	end
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_YouAlreadyHaveThis:
-	.string "You already have this item.$"
+	.string "Ya tienes este objeto.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_EventScript_OldWTMan_Text:
-	.string "Hi! If you are looking for the\n"
-	.string "WONDERTRADE, they're now located in\l"
-	.string "every POKéMON CENTER. Have fun!$"
+	.string "¡Hola! Si buscas el\n"
+	.string "Intercambio prodigioso, está en\l"
+	.string "cada Centro Pokémon. ¡Diviértete!$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
-	.string "Hello, this is the EXCHANGE SERVICE\n"
-	.string "CORNER.\p"
-	.string "We exchange the Battle Points you\n"
-	.string "have collected for lovely prizes.\p"
-	.string "Please choose a prize from this list.$"
+	.string "Hola, esto es el MOSTRADOR DE\n"
+	.string "CANJE.\p"
+	.string "Cambiamos los Puntos de Batalla\n"
+	.string "que has reunido por premios.\p"
+	.string "Elige un premio de la lista.$"
 
 @ Unused
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_PleaseChoosePrize:
-	.string "Please choose a prize from this list.$"
+	.string "Elige un premio de la lista.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmKissPoster:
-	.string "You've chosen the KISS POSTER.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el PÓSTER BESO.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmKissCushion:
-	.string "You've chosen the KISS CUSHION.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el COJÍN BESO.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmSmoochumDoll:
-	.string "You've chosen the SMOOCHUM DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑECO SMOOCHUM.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmTogepiDoll:
-	.string "You've chosen the TOGEPI DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑECO TOGEPI.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmMeowthDoll:
-	.string "You've chosen the MEOWTH DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑECO MEOWTH.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmClefairyDoll:
-	.string "You've chosen the CLEFAIRY DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑECO CLEFAIRY.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmDittoDoll:
-	.string "You've chosen the DITTO DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑECO DITTO.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmCyndaquilDoll:
-	.string "You've chosen the CYNDAQUIL DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑ. CYNDAQUIL.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmChikoritaDoll:
-	.string "You've chosen the CHIKORITA DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑ. CHIKORITA.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmTotodileDoll:
-	.string "You've chosen the TOTODILE DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑECO TOTODILE.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmLaprasDoll:
-	.string "You've chosen the LAPRAS DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑECO LAPRAS.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmSnorlaxDoll:
-	.string "You've chosen the SNORLAX DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑECO SNORLAX.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmVenusaurDoll:
-	.string "You've chosen the VENUSAUR DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑECO VENUSAUR.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmCharizardDoll:
-	.string "You've chosen the CHARIZARD DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑ. CHARIZARD.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmBlastoiseDoll:
-	.string "You've chosen the BLASTOISE DOLL.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MUÑ. BLASTOISE.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmProtein:
-	.string "You've chosen the PROTEIN.\n"
-	.string "Is that correct?$"
+	.string "Has elegido la PROTEÍNA.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmCalcium:
-	.string "You've chosen the CALCIUM.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el CALCIO.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmIron:
-	.string "You've chosen the IRON.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el HIERRO.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmZinc:
-	.string "You've chosen the ZINC.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el ZINC.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmCarbos:
-	.string "You've chosen the CARBOS.\n"
-	.string "Is that correct?$"
+	.string "Has elegido los CARBOHIDRATOS.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmHpUp:
-	.string "You've chosen the HP UP.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el MÁS PS.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmBrightpowder:
-	.string "You've chosen the BRIGHTPOWDER.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el POLVO BRILLO.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmWhiteHerb:
-	.string "You've chosen the WHITE HERB.\n"
-	.string "Is that correct?$"
+	.string "Has elegido la HIERBA BLANCA.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmQuickClaw:
-	.string "You've chosen the QUICK CLAW.\n"
-	.string "Is that correct?$"
+	.string "Has elegido la GARRA RÁPIDA.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmMentalHerb:
-	.string "You've chosen the MENTAL HERB.\n"
-	.string "Is that correct?$"
+	.string "Has elegido la HIERBA MENTAL.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmChoiceBand:
-	.string "You've chosen the CHOICE BAND.\n"
-	.string "Is that correct?$"
+	.string "Has elegido la CINTA ELEGIDA.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmKingsRock:
-	.string "You've chosen the KING'S ROCK.\n"
-	.string "Is that correct?$"
+	.string "Has elegido la ROCA DEL REY.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmFocusBand:
-	.string "You've chosen the FOCUS BAND.\n"
-	.string "Is that correct?$"
+	.string "Has elegido la CINTA AGUANTE.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmScopeLens:
-	.string "You've chosen the SCOPE LENS.\n"
-	.string "Is that correct?$"
+	.string "Has elegido el PERISCOPIO.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ConfirmLeftovers:
-	.string "You've chosen the LEFTOVERS.\n"
-	.string "Is that correct?$"
+	.string "Has elegido los RESTOS.\n"
+	.string "¿Es correcto?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_WellSendItToPC:
-	.string "Thank you!\n"
-	.string "We'll send it to your PC at home.$"
+	.string "¡Gracias!\n"
+	.string "Lo enviaremos a tu PC de casa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_HereIsYourPrize:
-	.string "Here is your prize!$"
+	.string "¡Aquí tienes tu premio!$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_DontHaveEnoughPoints:
-	.string "I'm so sorry…\n"
-	.string "You don't have enough Battle Points…$"
+	.string "Lo siento mucho…\n"
+	.string "Te faltan Puntos de Batalla…$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_PCIsFull:
-	.string "I'm so sorry…\n"
-	.string "Your PC appears to be full…$"
+	.string "Lo siento mucho…\n"
+	.string "Parece que tu PC está lleno…$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt:
-	.string "I'm so sorry…\n"
-	.string "You don't have space to hold it…$"
+	.string "Lo siento mucho…\n"
+	.string "No tienes espacio para llevarlo…$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:
-	.string "Thank you very much.\p"
-	.string "Please visit us when you have\n"
-	.string "saved up Battle Points.$"
+	.string "Muchas gracias.\p"
+	.string "Ven a vernos cuando hayas\n"
+	.string "ahorrado Puntos de Batalla.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_WishIHadAllDolls:
-	.string "Oh, they're so nice!\n"
-	.string "I wish I had them!\l"
-	.string "Cute cushions!\l"
-	.string "Big plush DOLLS!\l"
-	.string "Little plush DOLLS!\l"
-	.string "I wish I had them all!$"
+	.string "¡Oh, qué bonitos!\n"
+	.string "¡Ojalá los tuviera!\l"
+	.string "¡Cojines monos!\l"
+	.string "¡MUÑECOS de peluche grandes!\l"
+	.string "¡MUÑECOS de peluche pequeños!\l"
+	.string "¡Ojalá los tuviera todos!$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
-	.string "Leave it to your mommy!\p"
-	.string "If it's anything you want, I'll go\n"
-	.string "through anything to get it, honey!$"
+	.string "¡Déjaselo a tu mamá!\p"
+	.string "Si hay algo que quieras, haré\n"
+	.string "lo que sea por conseguirlo, cariño.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
-	.string "If I can get hold of the items here,\n"
-	.string "my POKéMON will get tougher.\p"
-	.string "You bet they will!\n"
-	.string "No question about it!$"
+	.string "Si consigo los objetos de aquí,\n"
+	.string "mi POKéMON se hará más duro.\p"
+	.string "¡Seguro que sí!\n"
+	.string "¡Sin ninguna duda!$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
-	.string "Hah?\n"
-	.string "What are you gawking at?\p"
-	.string "I don't like you staring at my plush\n"
-	.string "doll like that.\p"
-	.string "If you want it, go get one yourself!\n"
-	.string "Isn't that right, SMOOCHUM?$"
+	.string "¿Eh?\n"
+	.string "¿Qué miras?\p"
+	.string "No me gusta que mires así mi\n"
+	.string "muñeco de peluche.\p"
+	.string "¡Si lo quieres, consigue uno tú!\n"
+	.string "¿Verdad, SMOOCHUM?$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
-	.string "Did you know?\p"
-	.string "If you stretch your record at any of\n"
-	.string "the BATTLE facilities, they start\l"
-	.string "giving you more and more Battle Points.$"
+	.string "¿Sabías esto?\p"
+	.string "Si mejoras tu récord en alguna\n"
+	.string "instalación de COMBATE, te dan\l"
+	.string "cada vez más Puntos de Batalla.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_KissPosterDesc::
-	.string "A large poster with a SMOOCHUM print.$"
+	.string "Un póster grande con SMOOCHUM.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_KissCushionDesc::
-	.string "A SMOOCHUM cushion.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un cojín SMOOCHUM.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_SmoochumDollDesc::
-	.string "A SMOOCHUM DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO SMOOCHUM.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_TogepiDollDesc::
-	.string "A TOGEPI DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO TOGEPI.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_MeowthDollDesc::
-	.string "A MEOWTH DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO MEOWTH.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ClefairyDollDesc::
-	.string "A CLEFAIRY DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO CLEFAIRY.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_DittoDollDesc::
-	.string "A DITTO DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO DITTO.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_CyndaquilDollDesc::
-	.string "A CYNDAQUIL DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO CYNDAQUIL.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ChikoritaDollDesc::
-	.string "A CHIKORITA DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO CHIKORITA.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_TotodileDollDesc::
-	.string "A TOTODILE DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO TOTODILE.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_LargeDollDesc::
-	.string "A large DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO grande.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ProteinDesc::
-	.string "A strange ticket that will get\n"
-	.string "you to an abandoned island.$"
+	.string "Un ticket raro que te llevará\n"
+	.string "a una isla abandonada.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_CalciumDesc::
-	.string "A strange ticket that will get\n"
-	.string "you to an abandoned island.$"
+	.string "Un ticket raro que te llevará\n"
+	.string "a una isla abandonada.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_IronDesc::
-	.string "A strange ticket that will get\n"
-	.string "you to an abandoned island.$"
+	.string "Un ticket raro que te llevará\n"
+	.string "a una isla abandonada.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ZincDesc::
-	.string "An… old map? Maybe\n"
-	.string "it will get you somewhere.$"
+	.string "¿Un… mapa viejo? Quizá\n"
+	.string "te lleve a algún sitio.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_CarbosDesc::
-	.string "x10 EV gain, but halves speed.$"
+	.string "EV x10, pero mitad de velocidad.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "A peculiar box made\n"
-	.string "by SILPH CO.$"  
+	.string "Una caja peculiar hecha\n"
+	.string "por Silph S.A.$"  
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_LeftoversDesc::
-	.string "A hold item that gradually restores\n"
-	.string "HP in battle.$"
+	.string "Objeto equipado que restaura\n"
+	.string "PS poco a poco en combate.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_WhiteHerbDesc::
-	.string "A hold item that restores any\n"
-	.string "lowered stat.$"
+	.string "Objeto equipado que restaura\n"
+	.string "cualquier característica bajada.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_QuickClawDesc::
-	.string "A hold item that occasionally allows\n"
-	.string "the first strike.$"
+	.string "Objeto equipado que a veces\n"
+	.string "permite atacar primero.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_MentalHerbDesc::
-	.string "A hold item that snaps POKéMON out\n"
-	.string "of infatuation.$"
+	.string "Objeto equipado que cura el\n"
+	.string "enamoramiento.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_BrightpowderDesc::
-	.string "A hold item that casts a glare to\n"
-	.string "reduce accuracy.$"
+	.string "Objeto equipado que deslumbra\n"
+	.string "y baja la precisión.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ChoiceBandDesc::
-	.string "Raises a move's power, but permits\n"
-	.string "only that move.$"
+	.string "Sube la potencia de un movimiento,\n"
+	.string "pero solo permite usar ese.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_KingsRockDesc::
-	.string "A hold item that may cause flinching\n"
-	.string "when the foe is hit.$"
+	.string "Objeto equipado que puede amedrentar\n"
+	.string "al rival al golpearlo.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_FocusBandDesc::
-	.string "A hold item that occasionally\n"
-	.string "prevents fainting.$"
+	.string "Objeto equipado que a veces\n"
+	.string "evita debilitarse.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ScopeLensDesc::
-	.string "A hold item that raises the\n"
-	.string "critical-hit rate.$"
+	.string "Objeto equipado que sube la\n"
+	.string "probabilidad de golpe crítico.$"

@@ -53,20 +53,20 @@ RuinsOfAlph_PuzzleAndRewardChambers_EventScript_GSBALL::
 	end
 
 RuinsOfAlph_B1F_Text_Presence:
-	.string "There is a strange presence here.$"
+	.string "Hay una presencia extraña aquí.$"
 
 RuinsOfAlph_B1F_Text_Hiker:
-	.string "This is a big room, but there's\n"
-	.string "nothing here.$"
+	.string "Es una sala grande, pero no\n"
+	.string "hay nada aquí.$"
 
 RuinsOfAlph_B1F_Text_Teacher:
-	.string "This place has a mystical\n"
-	.string "quality to it.\p"
-	.string "It feels sort of ethereal\n"
-	.string "even.$"
+	.string "Este lugar tiene algo\n"
+	.string "místico.\p"
+	.string "Hasta parece etéreo,\n"
+	.string "en cierto modo.$"
 
 RuinsOfAlph_B1F_Text_Gramps:
-	.string "Ancient buildings are often\n"
-	.string "tombs of kings.\p"
-	.string "Like the pyramids, for\n"
-	.string "instance.$"
+	.string "Los edificios antiguos suelen ser\n"
+	.string "tumbas de reyes.\p"
+	.string "Como las pirámides, por\n"
+	.string "ejemplo.$"

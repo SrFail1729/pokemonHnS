@@ -71,63 +71,63 @@ UnionCave_1F_EventScript_Item_Awakening::
 	end
 
 UnionCave_1F_Text_HikerRussellSeen:
-	.string "You're headed to AZALEA, are you?\p"
-	.string "Let my POKéMON see if you are good\n"
-	.string "enough to battle.$"
+	.string "Vas a AZALEA, ¿verdad?\p"
+	.string "Deja que mis POKéMON vean\n"
+	.string "si vales para luchar.$"
 
 UnionCave_1F_Text_HikerRussellBeaten:
-	.string "Oh, oh, oh!$"
+	.string "¡Oh, oh, oh!$"
 
 UnionCave_1F_Text_HikerRussellAfter:
-	.string "All right, then! I've decided.\p"
-	.string "I'm not leaving until my POKéMON\n"
-	.string "get tougher!$"
+	.string "¡Muy bien, decidido!\p"
+	.string "¡No me iré hasta que mis\n"
+	.string "POKéMON sean más duros!$"
 
 UnionCave_1F_Text_PokemaniacLarrySeen:
-	.string "I roam far and wide in search of\n"
-	.string "POKéMON.\p"
-	.string "Are you looking for POKéMON too?\p"
-	.string "Then you're my collecting rival!$"
+	.string "Recorro todas partes en\n"
+	.string "busca de POKéMON.\p"
+	.string "¿Tú también buscas POKéMON?\p"
+	.string "¡Entonces eres mi rival\ncoleccionista!$"
 
 UnionCave_1F_Text_PokemaniacLarryBeaten:
-	.string "Ugh. My poor POKéMON…$"
+	.string "Uf. Mis pobres POKéMON…$"
 
 UnionCave_1F_Text_PokemaniacLarryAfter:
-	.string "Every Friday, you can hear POKéMON\n"
-	.string "roars from deep inside the cave.$"
+	.string "Cada viernes se oyen rugidos\n"
+	.string "POKéMON desde lo profundo\nde la cueva.$"
 
 UnionCave_1F_Text_HikerDanielSeen:
-	.string "Whoa! What a surprise!\p"
-	.string "I didn't expect to see anyone here!$"
+	.string "¡Guau! ¡Qué sorpresa!\p"
+	.string "¡No esperaba ver a nadie\naquí!$"
 
 UnionCave_1F_Text_HikerDanielBeaten:
-	.string "Whoa! I'm beaten big time!$"
+	.string "¡Guau! ¡Me han vencido\nde lo lindo!$"
 
 UnionCave_1F_Text_HikerDanielAfter:
-	.string "I was conned into buying a\n"
-	.string "SLOWPOKETAIL.\p"
-	.string "I feel sorry for the poor POKéMON.$"
+	.string "Me timaron para que comprara\n"
+	.string "una COLA SLOWPOKE.\p"
+	.string "Me da pena el pobre POKéMON.$"
 
 UnionCave_1F_Text_FirebreatherBillSeen:
-	.string "ZUBAT's SUPERSONIC keeps confusing\n"
-	.string "my POKéMON.\p"
-	.string "I'm seriously upset about that!$"
+	.string "El SUPERSÓNICO de ZUBAT\n"
+	.string "confunde a mis POKéMON.\p"
+	.string "¡Estoy muy enfadado por eso!$"
 
 UnionCave_1F_Text_FirebreatherBillBeaten:
-	.string "I flamed out!$"
+	.string "¡Me he apagado!$"
 
 UnionCave_1F_Text_FirebreatherBillAfter:
-	.string "On weekends, you can hear strange\n"
-	.string "roars from deep in the cave.$"
+	.string "Los fines de semana se oyen\n"
+	.string "rugidos extraños desde lo\nprofundo de la cueva.$"
 
 UnionCave_1F_Text_FirebreatherRaySeen:
-	.string "If it's light, a cave isn't scary.\p"
-	.string "If you're strong, POKéMON aren't\n"
-	.string "scary.$"
+	.string "Si hay luz, una cueva no\nda miedo.\p"
+	.string "Si eres fuerte, los POKéMON\n"
+	.string "no dan miedo.$"
 
 UnionCave_1F_Text_FirebreatherRayBeaten:
-	.string "FLASH!$"
+	.string "¡DESTELLO!$"
 
 UnionCave_1F_Text_FirebreatherRayAfter:
-	.string "It's my POKéMON's fire that lights\n"
-	.string "up this cave.$"
+	.string "El fuego de mi POKéMON\n"
+	.string "ilumina esta cueva.$"

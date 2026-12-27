@@ -27,16 +27,16 @@ GoldenrodDeptStore3_EventScript_Rocker::
 	end
 
 GoldenrodDeptStore_Text_3FSuperNerd:
-    .string "I, I, I'm really impatient!\p"
-    .string "I use X SPEED in battle to speed up\n"
-    .string "my POKéMON.$"
+    .string "¡Yo, yo, soy muy impaciente!\p"
+    .string "Uso VELOCIDAD X en combate para\n"
+    .string "acelerar a mi POKéMON.$"
 
 GoldenrodDeptStore_Text_3FRocker:
-    .string "Hey! When you battle, do you use X\n"
-    .string "SPECIAL?\p"
-    .string "It's awesome. It really jacks up\n"
-    .string "SPECIAL ATTACK!$"
+    .string "¡Eh! Cuando combates, ¿usas\n"
+    .string "ESPECIAL X?\p"
+    .string "Es increíble. ¡Sube muchísimo el\n"
+    .string "ATAQUE ESPECIAL!$"
 
 GoldenrodDeptStore_Text_3FDirectory:
-    .string "For Victory Seekers\p"
-    .string "3F BATTLE COLLECTION$"
+    .string "Para los que buscan la victoria\p"
+    .string "PLANTA 3 COLECCIÓN DE COMBATE$"

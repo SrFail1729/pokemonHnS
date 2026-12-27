@@ -77,146 +77,146 @@ EcruteakCity_Gym_EventScript_Statue2::
 	end
 
 EcruteakCity_Gym_Text_GymStatue:
-	.string "ECRUTEAK CITY POKéMON GYM$"
+	.string "GIMNASIO POKéMON DE CIUDAD IRIS$"
 
 EcruteakCity_Gym_Text_GymStatueCertified:
-	.string "ECRUTEAK CITY POKéMON GYM\p"
-	.string "MORTY'S CERTIFIED TRAINERS:\n"
+	.string "GIMNASIO POKéMON DE CIUDAD IRIS\p"
+	.string "ENTRENADORES CERTIFICADOS POR MORTI:\n"
 	.string "{PLAYER}$"
 
 MortyIntroText:
-	.string "Good of you to have come.\p"
-	.string "Here in ECRUTEAK, POKéMON have\n"
-	.string "always been revered.\p"
-	.string "It's said that a rainbow-colored\n"
-	.string "POKéMON will come down to\l"
-	.string "appear before a true Trainer.\p"
-	.string "I believed that tale, so I've\n"
-	.string "trained here in secret.\p"
-	.string "As a result, I can now see what\n"
-	.string "others cannot.\p"
-	.string "Just a bit more...\p"
-	.string "With a little more, I could see\n"
-	.string "a future where I meet the\l"
-	.string "rainbow-colored POKéMON.\p"
-	.string "You're going to help me reach\n"
-	.string "that level!$"
+	.string "Me alegra que hayas venido.\p"
+	.string "Aquí en CIUDAD IRIS, los POKéMON\n"
+	.string "siempre han sido venerados.\p"
+	.string "Dicen que un POKéMON de colores\n"
+	.string "arcoíris bajará para aparecer\l"
+	.string "ante un entrenador de verdad.\p"
+	.string "Creí esa historia, así que he\n"
+	.string "entrenado aquí en secreto.\p"
+	.string "Como resultado, ahora puedo ver\n"
+	.string "lo que otros no pueden.\p"
+	.string "Solo un poco más…\p"
+	.string "Con un poco más, podría ver un\n"
+	.string "futuro donde conozca al POKéMON\l"
+	.string "de colores arcoíris.\p"
+	.string "¡Tú me ayudarás a alcanzar ese\n"
+	.string "nivel!$"
 
 MortyWinLossText:
-	.string "I'm not good enough yet...\p"
-	.string "All right. This BADGE is yours.$"
+	.string "Todavía no soy lo bastante bueno…\p"
+	.string "Vale. Esta MEDALLA es tuya.$"
 
 Text_ReceivedFogBadge:
-	.string "{PLAYER} received the FOGBADGE.$"
+	.string "¡{PLAYER} recibió la MEDALLA NIEBLA!$"
 
 MortyText_FogBadgeSpeech:
-	.string "With the FOGBADGE, POKéMON up\n"
-	.string "to Level 50 will obey you.\p"
-	.string "Also, any POKéMON that knows\n"
-	.string "SURF will be able to use it\l"
-	.string "anytime.\p"
-	.string "I want you to have this too.$"
+	.string "Con la MEDALLA NIEBLA, los\n"
+	.string "POKéMON hasta el Nv. 50 te\lobedecerán.\p"
+	.string "Además, cualquier POKéMON que\n"
+	.string "conozca SURF podrá usarlo en\l"
+	.string "cualquier momento.\p"
+	.string "Quiero darte esto también.$"
 
 MortyText_ShadowBallSpeech:
-	.string "That's SHADOW BALL.\n"
-	.string "It causes damage and may\l"
-	.string "lower SP. DEF.\p"
-	.string "Use it if it suits you.$"
+	.string "Eso es BOLA SOMBRA.\n"
+	.string "Causa daño y puede bajar la\l"
+	.string "DEF. ESP.\p"
+	.string "Úsala si te conviene.$"
 
 MortyFightDoneText:
-	.string "I see...\p"
-	.string "Your journey has taken you to\n"
-	.string "far-off places.\p"
-	.string "You've witnessed more than I\n"
-	.string "ever have.\p"
-	.string "I envy you for that...$"
+	.string "Ya veo…\p"
+	.string "Tu viaje te ha llevado a lugares\n"
+	.string "lejanos.\p"
+	.string "Has presenciado más de lo que yo\n"
+	.string "jamás he visto.\p"
+	.string "Te envidio por eso…$"
 
 MortyRematchText:
-	.string "Ah, the JOHTO CHAMPION!\n"
-	.string "Good of you to come.\p"
-	.string "You've shown strength and skill,\n"
-	.string "but have you grown since we\l"
-	.string "last battled?\p"
-	.string "I've trained with my GHOST-type\n"
-	.string "POKéMON ever since.\p"
-	.string "Let's see if you can overcome\n"
-	.string "the shadows again.\p"
-	.string "Want to have a rematch?$"
+	.string "¡Ah, el CAMPEÓN DE JOHTO!\n"
+	.string "Me alegra que hayas venido.\p"
+	.string "Has demostrado fuerza y habilidad,\n"
+	.string "pero ¿has crecido desde nuestro\l"
+	.string "último combate?\p"
+	.string "He entrenado con mis POKéMON de\n"
+	.string "tipo FANTASMA desde entonces.\p"
+	.string "Veamos si puedes superar las\n"
+	.string "sombras otra vez.\p"
+	.string "¿Quieres la revancha?$"
 
 Morty_RematchDefeatText:
-	.string "I'm not good enough yet...\p"
-	.string "You've witnessed more than I\n"
-	.string "ever have.\p"
-	.string "I envy you for that...$"
+	.string "Todavía no soy lo bastante bueno…\p"
+	.string "Has presenciado más de lo que yo\n"
+	.string "jamás he visto.\p"
+	.string "Te envidio por eso…$"
 
 SageJeffreySeenText:
-	.string "I spent the spring with my\n"
+	.string "Pasé la primavera con mis\n"
 	.string "POKéMON.\p"
-	.string "Then summer, fall, and winter...\p"
-	.string "Then spring came again.\n"
-	.string "We've been together a long time.$"
+	.string "Luego el verano, el otoño y el\ninvierno…\p"
+	.string "Y luego llegó otra primavera.\n"
+	.string "Llevamos mucho tiempo juntos.$"
 
 SageJeffreyBeatenText:
-	.string "Wins and losses--I've known\n"
-	.string "them both.$"
+	.string "Victorias y derrotas: he\n"
+	.string "conocido ambas.$"
 
 SageJeffreyAfterBattleText:
-	.string "Where did POKéMON come from?$"
+	.string "¿De dónde vinieron los POKéMON?$"
 
 SagePingSeenText:
-	.string "Can you inflict any damage\n"
-	.string "on our POKéMON?$"
+	.string "¿Puedes infligir algún daño a\n"
+	.string "nuestros POKéMON?$"
 
 SagePingBeatenText:
-	.string "Ah! Well done!$"
+	.string "¡Ah! ¡Bien hecho!$"
 
 SagePingAfterBattleText:
-	.string "We use GHOST-type POKéMON.\p"
-	.string "No NORMAL-type attacks can\n"
-	.string "harm them!$"
+	.string "Usamos POKéMON de tipo FANTASMA.\p"
+	.string "¡Ningún ataque de tipo NORMAL\n"
+	.string "puede dañarlos!$"
 
 MediumMarthaSeenText:
-	.string "I shall win!$"
+	.string "¡Voy a ganar!$"
 
 MediumMarthaBeatenText:
-	.string "I... I... I lost!$"
+	.string "Yo… Yo… ¡He perdido!$"
 
 MediumMarthaAfterBattleText:
-	.string "The one who wants to win the\n"
-	.string "most is the one who will!$"
+	.string "¡Quien más quiere ganar es\n"
+	.string "quien ganará!$"
 
 MediumGraceSeenText:
-	.string "Stumped by our dark corridors?\n"
-	.string "Defeat me if you want a hint!$"
+	.string "¿Atascado en nuestros pasillos\n"
+	.string "oscuros? ¡Vénceme por una pista!$"
 
 MediumGraceBeatenText:
-	.string "Wha-what?$"
+	.string "¿Q-qué?$"
 
 MediumGraceAfterBattleText:
-	.string "Fine. I'll tell you the secret\n"
-	.string "of the shadows.\p"
-	.string "The path is right in front of\n"
-	.string "your eyes!$"
+	.string "Vale. Te contaré el secreto de\n"
+	.string "las sombras.\p"
+	.string "¡El camino está justo delante de\n"
+	.string "tus ojos!$"
 
 EcruteakCity_GymGuideText:
-	.string "Hey CHAMP! You're almost\n"
-	.string "halfway there!\p"
-	.string "Trainers here use GHOST and\n"
-	.string "DARK-type POKéMON.\p"
-	.string "While MORTY is a GHOST-type\n"
-	.string "expert, be wary of his mystic\l"
-	.string "deer.\p"
-	.string "It's said to cause strange\n"
-	.string "nightmares...$"
+	.string "¡Eh, CAMPEÓN! ¡Ya vas casi por\n"
+	.string "la mitad!\p"
+	.string "Los entrenadores de aquí usan\n"
+	.string "POKéMON FANTASMA y SINIESTRO.\p"
+	.string "Mientras MORTI es experto en tipo\n"
+	.string "FANTASMA, cuidado con su ciervo\l"
+	.string "místico.\p"
+	.string "Dicen que causa pesadillas\n"
+	.string "extrañas…$"
 
 EcruteakCity_GymGuideWinText:
-	.string "Whew, {PLAYER}. You did great!\p"
-	.string "I was cowering in the corner\n"
-	.string "out of pure terror!$"
+	.string "Uf, {PLAYER}. ¡Lo has hecho genial!\p"
+	.string "Estaba acurrucado en un rincón,\n"
+	.string "muerto de miedo.$"
 
 EcruteakCity_GymClosedText:
-	.string "MORTY, the GYM LEADER, is\n"
-	.string "absent.\p"
-	.string "Sorry, but you'll have to\n"
-	.string "leave.\p"
-	.string "Hohohoho.$"
+	.string "MORTI, el LÍDER DE GIMNASIO,\n"
+	.string "está ausente.\p"
+	.string "Lo siento, pero tendrás que\n"
+	.string "irte.\p"
+	.string "Jo, jo, jo, jo.$"

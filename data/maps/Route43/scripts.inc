@@ -51,94 +51,94 @@ Route43_EventScript_Item_Max_Ether::
 	end
 
 Route43_Text_PokemaniacBenSeen:
-    .string "I love POKéMON!\p"
-    .string "That's why I started--and why I'll\n"
-    .string "keep on collecting POKéMON!$"
+    .string "¡Me encantan los Pokémon!\p"
+    .string "¡Por eso empecé a coleccionarlos,\n"
+    .string "y seguiré haciéndolo!$"
 
 Route43_Text_PokemaniacBenBeaten:
-    .string "How could you do this to me?$"
+    .string "¿Cómo pudiste hacerme esto?$"
 
 Route43_Text_PokemaniacBenAfter:
-    .string "What else do I like besides\n"
-    .string "POKéMON?\p"
-    .string "MARY on the radio. I bet she's\n"
-    .string "cute!$"
+    .string "¿Qué más me gusta aparte de\n"
+    .string "los Pokémon?\p"
+    .string "ROSA, de la radio. ¡Seguro que es\n"
+    .string "mona!$"
 
 Route43_Text_PokemaniacBrentSeen:
-    .string "Hey! Do you have any rare\n"
-    .string "POKéMON?$"
+    .string "¡Eh! ¿Tienes algún Pokémon\n"
+    .string "raro?$"
 
 Route43_Text_PokemaniacBrentBeaten:
-    .string "Oh, my poor POKéMON! Darlings!$"
+    .string "¡Oh, mis pobres Pokémon! ¡tesoros!$"
 
 Route43_Text_PokemaniacBrentAfter:
-    .string "I'd be happy just to own a single\n"
-    .string "rare POKéMON.$"
+    .string "Me bastaría con tener un solo\n"
+    .string "Pokémon raro.$"
 
 Route43_Text_PokemaniacRonSeen:
-    .string "Would you get this?\p"
-    .string "Some {RIVAL} guy made fun of my\n"
-    .string "POKéMON!\p"
-    .string "Darn it! My POKéMON's great!$"
+    .string "¿Te lo puedes creer?\p"
+    .string "¡Un tal {RIVAL} se burló de mi\n"
+    .string "Pokémon!\p"
+    .string "¡Maldita sea! ¡Mi Pokémon es genial!$"
 
 Route43_Text_PokemaniacRonBeaten:
-    .string "My NIDOKING did pretty right on!$"
+    .string "¡Mi NIDOKING lo hizo bastante bien!$"
 
 Route43_Text_PokemaniacRonAfter:
-    .string "It's okay for people to like\n"
-    .string "different types of POKéMON.\p"
-    .string "POKéMON isn't just about having the\n"
-    .string "most powerful one.$"
+    .string "Está bien que a la gente le gusten\n"
+    .string "distintos tipos de Pokémon.\p"
+    .string "Los Pokémon no son solo tener el\n"
+    .string "más poderoso.$"
 
 Route43_Text_FisherMarvinSeen:
-    .string "I'm in a slump.\p"
-    .string "Maybe it's the gear I'm using.\p"
-    .string "Let's battle for a change of pace!$"
+    .string "Estoy en mala racha.\p"
+    .string "Quizá sea el equipo que uso.\p"
+    .string "¡Luchemos para cambiar de aires!$"
 
 Route43_Text_FisherMarvinBeaten:
-    .string "I lost, but I feel better anyway.$"
+    .string "Perdí, pero me siento mejor.$"
 
 Route43_Text_FisherMarvinAfter:
-    .string "KURT's LURE BALL is the best for\n"
-    .string "catching hooked POKéMON.\p"
-    .string "It's much more effective than a\n"
+    .string "La CEBO BALL de KURT es la mejor\n"
+    .string "para atrapar Pokémon pescados.\p"
+    .string "Es mucho más eficaz que una\n"
     .string "ULTRA BALL.$"
 
 Route43_Text_CamperSpencerSeen:
-    .string "I can do so much with my\n"
-    .string "POKéMON--it's super-fun!$"
+    .string "¡Puedo hacer mucho con mi\n"
+    .string "Pokémon! ¡Es superdivertido!$"
 
 Route43_Text_CamperSpencerBeaten:
-    .string "Losing isn't fun at all…$"
+    .string "Perder no es nada divertido…$"
 
 Route43_Text_CamperSpencerAfter:
-    .string "What is going on at LAKE OF RAGE?\p"
-    .string "We were planning to camp there.$"
+    .string "¿Qué pasa en el LAGO DE LA FURIA?\p"
+    .string "Pensábamos acampar allí.$"
 
 Route43_Text_PicnickerTiffanySeen:
-    .string "Are you going to LAKE OF RAGE too?\p"
-    .string "Let's play for a little while!$"
+    .string "¿Tú también vas al LAGO DE LA FURIA?\p"
+    .string "¡Juguemos un rato!$"
 
 Route43_Text_PicnickerTiffanyBeaten:
-    .string "I played too much!$"
+    .string "¡Jugué demasiado!$"
 
 Route43_Text_PicnickerTiffanyWantsPicnic:
-    .string "I'm having a picnic with POKéMON.\p"
-    .string "Won't you join us?$"
+    .string "Estoy de pícnic con los Pokémon.\p"
+    .string "¿No quieres unirte?$"
 
 Route43_Sign1:
-    .string "ROUTE 43\p"
-    .string "LAKE OF RAGE - MAHOGANY TOWN$"
+    .string "RUTA 43\p"
+    .string "LAGO DE LA FURIA - PUEBLO CAOBA$"
 
 Route43_Sign2:
-    .string "ROUTE 43\p"
-    .string "LAKE OF RAGE - MAHOGANY TOWN$"
+    .string "RUTA 43\p"
+    .string "LAGO DE LA FURIA - PUEBLO CAOBA$"
 
 Route43_TrainerTips:
-    .string "TRAINER TIPS\p"
-    .string "All POKéMON have pros and cons\n"
-    .string "depending on their types.\p"
-    .string "If their types differ, a higher-\n"
-    .string "level POKéMON may lose in battle.\p"
-    .string "Learn which types are strong and\n"
-    .string "weak against your POKéMON's type.$"
+    .string "CONSEJOS PARA ENTRENADORES\p"
+    .string "Todos los Pokémon tienen ventajas\n"
+    .string "e inconvenientes según su tipo.\p"
+    .string "Si sus tipos difieren, un Pokémon\n"
+    .string "de mayor nivel puede perder.\p"
+    .string "Aprende qué tipos son fuertes y\n"
+    .string "débiles contra el de tu Pokémon.$"

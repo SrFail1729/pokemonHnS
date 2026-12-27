@@ -25,14 +25,14 @@ OlivineCity_EventScript_Teacher::
 	end
 
 OlivineCity_Text_PokecenterFisher:
-	.string "The SAILOR in the OLIVINE CAFE\n"
-	.string "next door is really generous.\p"
-	.string "He taught my POKéMON STRENGTH.\p"
-	.string "Now it can move big boulders\n"
-	.string "without breaking a sweat.$"
+	.string "El MARINERO del CAFÉ OLIVO\n"
+	.string "de al lado es muy generoso.\p"
+	.string "Enseñó FUERZA a mi POKéMON.\p"
+	.string "Ahora puede mover rocas enormes\n"
+	.string "sin sudar ni una gota.$"
 
 OlivineCity_Text_PokecenterTeacher:
-	.string "There's a person in CIANWOOD\n"
-	.string "CITY across the sea.\p"
-	.string "I heard him bragging about his\n"
-	.string "rare POKéMON all the time.$"
+	.string "Hay una persona en Ciudad\n"
+	.string "Orquídea, al otro lado del mar.\p"
+	.string "Lo he oído presumir de su\n"
+	.string "POKéMON raro todo el rato.$"

@@ -89,14 +89,14 @@ RocketHideout_B3F_Movement_DragoniteLeave:
 	step_end
 
 RocketHideout_B3F_Text_LanceGetPassword:
-    .string "LANCE: It takes two passwords\n"
-    .string "to get into the boss' quarters.\p"
-    .string "Those passwords are known only\n"
-    .string "to a few ROCKETS.\p"
-    .string "That ROCKET there very graciously\n"
-    .string "told me so.\p"
-    .string "{PLAYER}, let's go get the\n"
-    .string "passwords.$"
+    .string "LANCE: Hacen falta dos contraseñas\n"
+    .string "para entrar en el cuarto del jefe.\p"
+    .string "Esas contraseñas solo las conocen\n"
+    .string "unos pocos ROCKET.\p"
+    .string "Ese ROCKET de ahí me lo dijo\n"
+    .string "muy amablemente.\p"
+    .string "{PLAYER}, vamos a por las\n"
+    .string "contraseñas.$"
 
 RocketHideout_B3F_EventScript_RocketKO::
 	lock
@@ -106,8 +106,8 @@ RocketHideout_B3F_EventScript_RocketKO::
 	end
 
 RocketHideout_B3F_Text_B3FRocket:
-    .string "Urrggh… The guy in the cape is\n"
-    .string "incredibly tough…$"
+    .string "Urrggh… El tipo de la capa es\n"
+    .string "increíblemente duro…$"
 
 
 RocketHideout_B3F_Trigger_MurkrowStairs::
@@ -276,34 +276,34 @@ RocketHideout_B3F_EventScript_Item_HyperPotion::
 	end
 
 RocketHideout_B3F_Text_B3FLockedDoorNeedsPassword:
-    .string "The door's closed…\p"
-    .string "It needs two passwords to open.$"
+    .string "La puerta está cerrada…\p"
+    .string "Pide dos contraseñas para abrirse.$"
 
 RocketHideout_B3F_Text_B3FLockedDoorOpenSesame:
-    .string "The door's closed…\p"
-    .string "{PLAYER} entered the two passwords.\p"
-    .string "The door opened!$"
+    .string "La puerta está cerrada…\p"
+    .string "{PLAYER} puso las dos contraseñas.\p"
+    .string "¡La puerta se abrió!$"
 
 RocketHideout_B3F_Text_Rival:
     .string "…\p"
-    .string "Didn't I tell you that I was\n"
-    .string "going to destroy TEAM ROCKET?\p"
-    .string "…Tell me, who was the guy in the\n"
-    .string "cape who used dragon POKéMON?\p"
-    .string "My POKéMON were no match at all.\p"
-    .string "It's what he said that bothers\n"
-    .string "me…\p"
-    .string "He told me that I don't love and\n"
-    .string "trust my POKéMON enough.\p"
-    .string "It's not my fault my team is so\n"
-    .string "useless.\p"
-    .string "I'm furious that I lost to a\n"
-    .string "bleeding heart like him.\p"
-    .string "But it makes me question myself.\p"
-    .string "Is there something I'm doing\n"
-    .string "wrong?\p"
-    .string "Could it be that love made his\n"
-    .string "team so powerful?$"
+    .string "¿No te dije que iba a\n"
+    .string "destruir al EQUIPO ROCKET?\p"
+    .string "…Dime, ¿quién era el tipo de la\n"
+    .string "capa que usaba Pokémon dragón?\p"
+    .string "Mis Pokémon no fueron rival.\p"
+    .string "Es lo que dijo lo que me\n"
+    .string "molesta…\p"
+    .string "Me dijo que no amo ni\n"
+    .string "confío lo bastante en mis Pokémon.\p"
+    .string "No es culpa mía que mi equipo sea\n"
+    .string "tan inútil.\p"
+    .string "Me enfurece haber perdido contra un\n"
+    .string "blandengue como él.\p"
+    .string "Pero me hace cuestionarme.\p"
+    .string "¿Hay algo que estoy haciendo\n"
+    .string "mal?\p"
+    .string "¿Podría ser el amor lo que hizo a su\n"
+    .string "equipo tan poderoso?$"
 
 @=======[PETREL]==============================================================================================================================
 
@@ -567,52 +567,52 @@ RocketHideout_B3F_Movement_Spin2:
 	step_end
 
 RocketHideout_B3F_Text_PetrelIntro:
-    .string "Muhahaha, we've been waiting\n"
-    .string "for you. So, you are {PLAYER}...\p"
-    .string "Me? You don't know who I am?\n"
-    .string "It is me, GIOVANNI.\p"
-    .string "The majestic GIOVANNI himself!\n"
-    .string "Wahahaha!$"
+    .string "Muajaja, te estábamos esperando.\n"
+    .string "Así que eres {PLAYER}...\p"
+    .string "¿Yo? ¿No sabes quién soy?\n"
+    .string "Soy yo, GIOVANNI.\p"
+    .string "¡El majestuoso GIOVANNI en persona!\n"
+    .string "¡Guajajaja!$"
 
 RocketHideout_B3F_Text_PetrelDisbelief:
-    .string "...Huh?\n"
-    .string "I don't sound anything like\l"
+    .string "...¿Eh?\n"
+    .string "¿No sueno nada como\l"
     .string "GIOVANNI?\p"
-    .string "I don't even look like GIOVANNI?\n"
-    .string "How come? I've worked so hard\l"
-    .string "to mimic him!$"
+    .string "¿Ni siquiera me parezco a GIOVANNI?\n"
+    .string "¿Cómo? ¡Me he esforzado mucho\l"
+    .string "en imitarlo!$"
 
 RocketHideout_B3F_Text_PetrelReveal:
-    .string "PETREL: I am a Team Rocket\n"
-    .string "Executive!\p"
-    .string "You must be trying to sneak into\n"
-    .string "the radio-transmitter room.\p"
-    .string "Well, that's not going to happen.\n"
-    .string "That room is protected with a\l"
-    .string "special password.\p"
-    .string "The password is “Hail GIOVANNI.”\n"
-    .string "Surprised to hear it from me?\p"
-    .string "Knowing the password won't help\n"
-    .string "you though.\p"
-    .string "The door won't open unless I say\n"
-    .string "the password. It only reacts to\l"
-    .string "my voice.$"
+    .string "PETREL: ¡Soy un ejecutivo del\n"
+    .string "Equipo Rocket!\p"
+    .string "Debes de intentar colarte en\n"
+    .string "la sala del transmisor de radio.\p"
+    .string "Bueno, eso no va a pasar.\n"
+    .string "Esa sala está protegida con una\l"
+    .string "contraseña especial.\p"
+    .string "La contraseña es “Viva GIOVANNI”.\n"
+    .string "¿Te sorprende oírla de mí?\p"
+    .string "Pero saber la contraseña no te\n"
+    .string "ayudará.\p"
+    .string "La puerta no se abrirá si no digo yo\n"
+    .string "la contraseña. Solo reacciona a\l"
+    .string "mi voz.$"
 
 RocketHideout_B3F_Text_PetrelBeaten:
-    .string "I… I couldn't do a thing…\p"
-    .string "GIOVANNI, please forgive me…$"
+    .string "Yo… no pude hacer nada…\p"
+    .string "GIOVANNI, perdóname…$"
 
 RocketHideout_B3F_Text_PetrelAfterBattle:
-    .string "PETREL: Since disbanding Team\n"
-    .string "Rocket three years ago, our\l"
-    .string "GIOVANNI has been missing.\p"
-    .string "But we're certain he's been\n"
-    .string "waiting for the right time for\l"
-    .string "our revival... Wahahaha!\p"
-    .string "Losing to you won't change the\n"
-    .string "fact that you are unable to get\l"
-    .string "in the radio-transmitter room!\p"
-    .string "You need my voice to unlock it!$"
+    .string "PETREL: Desde que el Equipo Rocket\n"
+    .string "se disolvió hace tres años, nuestro\l"
+    .string "GIOVANNI está desaparecido.\p"
+    .string "Pero estamos seguros de que espera\n"
+    .string "el momento adecuado para\l"
+    .string "nuestro regreso... ¡Guajajaja!\p"
+    .string "Perder contra ti no cambia que\n"
+    .string "no puedas entrar en la sala\l"
+    .string "del transmisor de radio.\p"
+    .string "¡Necesitas mi voz para desbloquearla!$"
 
 RocketHideout_B3F_EventScript_Murkrow::
 	lock
@@ -625,78 +625,78 @@ RocketHideout_B3F_EventScript_Murkrow::
 	end
 
 RocketHideout_B3F_Text_MurkrowSpeak1:
-    .string "MURKROW: Hail GIOVANNI.$"
+    .string "MURKROW: Viva GIOVANNI.$"
 
 RocketHideout_B3F_Text_MurkrowMimic:
-    .string "MURKROW is mimicking\n"
-    .string "the voice of PETREL!\p"
-    .string "You may be able to...!?$"
+    .string "MURKROW está imitando\n"
+    .string "¡la voz de PETREL!\p"
+    .string "Quizá puedas...!?$"
 
 RocketHideout_B3F_Text_Murkrow:
-    .string "MURKROW: The password is…\p"
-    .string "HAIL GIOVANNI.$"
+    .string "MURKROW: La contraseña es…\p"
+    .string "VIVA GIOVANNI.$"
 
 RocketHideout_B3F_Text_GruntF5Seen:
-    .string "Do I know the password?\p"
-    .string "Maybe.\p"
-    .string "But no weakling's going to get\n"
-    .string "it!$"
+    .string "¿Sé la contraseña?\p"
+    .string "Quizá.\p"
+    .string "¡Pero ningún debilucho la\n"
+    .string "conseguirá!$"
 
 RocketHideout_B3F_Text_GruntF5Beaten:
-    .string "All right. Stop. I'll tell you.$"
+    .string "Vale. Para. Te la diré.$"
 
 RocketHideout_B3F_Text_GruntF5After:
-    .string "The password to the boss' room\n"
-    .string "is SLOWPOKETAIL.\p"
-    .string "But it's useless unless you have\n"
-    .string "two passwords.$"
+    .string "La contraseña del cuarto del jefe\n"
+    .string "es COLASLOWPOKE.\p"
+    .string "Pero no sirve si no tienes\n"
+    .string "dos contraseñas.$"
 
 RocketHideout_B3F_Text_GruntM28Seen:
-    .string "Hyuck-hyuck-hyuck!\p"
-    .string "I remember you from the well!\p"
-    .string "You're challenging me again?\p"
-    .string "Hah! You're nuts, but you have\n"
-    .string "guts!\p"
-    .string "I'll warn you, I got better!\p"
-    .string "If you can beat me, I'll tell\l"
-    .string "you a password to the boss'\n"
-    .string "room!$"
+    .string "¡Jiuck, jiuck, jiuck!\p"
+    .string "¡Te recuerdo del pozo!\p"
+    .string "¿Me retas otra vez?\p"
+    .string "¡Ja! ¡Estás loco, pero tienes\n"
+    .string "agallas!\p"
+    .string "Te advierto que he mejorado.\p"
+    .string "Si me vences, te diré\l"
+    .string "una contraseña del cuarto del\l"
+    .string "jefe.$"
 
 RocketHideout_B3F_Text_GruntM28Beaten:
-    .string "Hyuck-hyuck-hyuck! You're good!$"
+    .string "¡Jiuck, jiuck, jiuck! ¡Eres bueno!$"
 
 RocketHideout_B3F_Text_GruntM28After:
-    .string "Hyuck-hyuck-hyuck!\p"
-    .string "The password to the boss' room…\p"
-    .string "Uh…, I think it is RATICATE TAIL.$"
+    .string "¡Jiuck, jiuck, jiuck!\p"
+    .string "La contraseña del cuarto del jefe…\p"
+    .string "Eh…, creo que es COLA RATICATE.$"
 
 RocketHideout_B3F_Text_ScientistRossSeen:
-    .string "I used to work for SILPH, but now\n"
-    .string "I run research for TEAM ROCKET.\p"
-    .string "A meddlesome child like you needs\n"
-    .string "to be punished.$"
+    .string "Trabajé para SILPH, pero ahora\n"
+    .string "investigo para el EQUIPO ROCKET.\p"
+    .string "Un niño entrometido como tú debe\n"
+    .string "ser castigado.$"
 
 RocketHideout_B3F_Text_ScientistRossBeaten:
-    .string "A mere tactical error cost me…$"
+    .string "Un simple error táctico me costó…$"
 
 RocketHideout_B3F_Text_ScientistRossAfter:
-    .string "A radio signal that drives\n"
-    .string "POKéMON mad…\p"
-    .string "My experiment is a complete\n"
-    .string "success.\p"
-    .string "My promotion is assured. This\n"
-    .string "loss means absolutely nothing.$"
+    .string "Una señal de radio que vuelve\n"
+    .string "locos a los Pokémon…\p"
+    .string "Mi experimento es un éxito\n"
+    .string "total.\p"
+    .string "Mi ascenso está asegurado. Esta\n"
+    .string "derrota no significa nada.$"
 
 RocketHideout_B3F_Text_ScientistMitchSeen:
-    .string "I don't care that POKéMON are hurt\n"
-    .string "by our experiment.$"
+    .string "No me importa que los Pokémon sufran\n"
+    .string "por nuestro experimento.$"
 
 RocketHideout_B3F_Text_ScientistMitchBeaten:
-    .string "Thinking is my strong suit, not\n"
-    .string "battling.$"
+    .string "Pensar es mi fuerte, no\n"
+    .string "combatir.$"
 
 RocketHideout_B3F_Text_ScientistMitchAfter:
-    .string "If we turn up the power of our\n"
-    .string "radio signal for broadcast\l"
-    .string "nationwide…\p"
-    .string "The very thought excites me!$"
+    .string "Si subimos la potencia de nuestra\n"
+    .string "señal de radio para emitirla\l"
+    .string "a todo el país…\p"
+    .string "¡Solo pensarlo me emociona!$"

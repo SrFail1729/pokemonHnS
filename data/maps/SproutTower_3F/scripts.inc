@@ -161,95 +161,95 @@ SproutTower_3F_Movement_EscapeRope:
 	step_end
 
 SproutTower_Text_ElderLecturesRival:
-	.string "ELDER: You are indeed skilled\n"
-	.string "as a trainer.\p"
-	.string "As promised, here is your HM.\p"
-	.string "But let me say this: You should\n"
-	.string "treat your POKéMON better.\p"
-	.string "The way you battle is far too\n"
-	.string "harsh.\p"
-	.string "POKéMON are not tools of war…$"
+	.string "ANSELMO: Eres hábil como\n"
+	.string "entrenador, sin duda.\p"
+	.string "Como prometí, aquí tienes\ntu MO.\p"
+	.string "Pero déjame decirte esto:\n"
+	.string "trata mejor a tus POKéMON.\p"
+	.string "Tu forma de luchar es\n"
+	.string "demasiado dura.\pLos POKéMON no son\n"
+	.string "instrumentos de guerra…$"
 
 SproutTower_Text_RivalOnlyCaresStrong:
-	.string "…\n"
-	.string "…Humph!\p"
-	.string "He claims to be the ELDER but\n"
-	.string "he's weak.\p"
-	.string "It stands to reason.\p"
-	.string "I'd never lose to fools who babble\n"
-	.string "about being nice to POKéMON.\p"
-	.string "I only care about strong\n"
-	.string "POKéMON that can win.\p"
-	.string "I really couldn't care less\n"
-	.string "about weak POKéMON.$"
+	.string "…\n…¡Bah!\p"
+	.string "Dice ser el ANCIANO, pero\n"
+	.string "es débil.\p"
+	.string "Es lógico.\p"
+	.string "Nunca perderé ante necios\n"
+	.string "que hablan de ser amables\n"
+	.string "con los POKéMON.\p"
+	.string "Solo me importan los\n"
+	.string "POKéMON fuertes que ganan.\p"
+	.string "Los POKéMON débiles me\n"
+	.string "dan igual.$"
 
 SproutTower_Text_RivalUsedEscapeRope:
-	.string "{RIVAL} used an ESCAPE ROPE!$"
+	.string "¡{RIVAL} usó una CUERDA HUIDA!$"
 
 SproutTower_Text_SageLi_Seen:
-	.string "So good of you to come here!\p"
-	.string "SPROUT TOWER is a place of\n"
-	.string "training.\p"
-	.string "People and POKéMON test their\n"
-	.string "bonds to build a bright future\l"
-	.string "together.\p"
-	.string "I am the final test.\p"
-	.string "Allow me to check the ties\n"
-	.string "between your POKéMON and you!$"
+	.string "¡Qué bien que hayas venido!\p"
+	.string "La TORRE BELLSPROUT es un\n"
+	.string "lugar de entrenamiento.\p"
+	.string "Personas y POKéMON ponen\n"
+	.string "a prueba sus lazos para\n"
+	.string "crear un futuro brillante\l"
+	.string "juntos.\pSoy la prueba final.\p"
+	.string "¡Permíteme comprobar los\n"
+	.string "lazos entre tus POKéMON\ny tú!$"
 
 SproutTower_Text_SageLi_Beaten:
-	.string "Ah, excellent!$"
+	.string "¡Ah, excelente!$"
 
 SproutTower_Text_SageLi_TakeFlash:
-	.string "You and your POKéMON should\n"
-	.string "have no problem using this move.\p"
-	.string "Take this FLASH HM.$"
+	.string "Tú y tus POKéMON no deberíais\n"
+	.string "tener problema con esto.\p"
+	.string "Toma esta MO DESTELLO.$"
 
 SproutTower_Text_SageLi_FlashExplain:
-	.string "FLASH illuminates even the\n"
-	.string "darkest of all places.\p"
-	.string "But to use it out of battle, you\n"
-	.string "need the BADGE from VIOLET's GYM.$"
+	.string "DESTELLO ilumina hasta el\nlugar más oscuro.\p"
+	.string "Pero para usarlo fuera de\n"
+	.string "combate, necesitas la\n"
+	.string "MEDALLA del GIMNASIO de\nMALVA.$"
 
 SproutTower_Text_SageLi_AfterBattle:
-	.string "I hope you learn and grow from\n"
-	.string "your journey.$"
+	.string "Espero que aprendas y\n"
+	.string "crezcas en tu viaje.$"
 
 SproutTower_Text_SageJin_Seen:
-	.string "I train to find enlightenment\n"
-	.string "in POKéMON!$"
+	.string "¡Entreno para hallar la\n"
+	.string "iluminación en los POKéMON!$"
 
 SproutTower_Text_SageJin_Beaten:
-	.string "My training is incomplete…$"
+	.string "Mi entrenamiento está\nincompleto…$"
 
 SproutTower_Text_SageJin_AfterBattle:
-	.string "As POKéMON grow stronger,\n"
-	.string "so does the trainer.\p"
-	.string "No, wait. As the trainer\n"
-	.string "grows stronger, so do the\l"
-	.string "POKéMON.$"
+	.string "A medida que los POKéMON se\n"
+	.string "hacen fuertes, también el\nentrenador.\p"
+	.string "No, espera. A medida que el\n"
+	.string "entrenador se hace fuerte,\l"
+	.string "también los POKéMON.$"
 
 SproutTower_Text_SageTroy_Seen:
-	.string "Let me see how much you trust\n"
-	.string "your POKéMON.$"
+	.string "Déjame ver cuánto confías\n"
+	.string "en tus POKéMON.$"
 
 SproutTower_Text_SageTroy_Beaten:
-	.string "Yes, your trust is real!$"
+	.string "¡Sí, tu confianza es real!$"
 
 SproutTower_Text_SageTroy_AfterBattle:
-	.string "It is not far to the ELDER.$"
+	.string "El ANCIANO no está lejos.$"
 
 SproutTower_Text_SageNeal_Seen:
-	.string "The ELDER's HM lights even\n"
-	.string "pitch-black darkness.$"
+	.string "La MO del ANCIANO ilumina\n"
+	.string "hasta la oscuridad total.$"
 
 SproutTower_Text_SageNeal_Beaten:
-	.string "It is my head that is bright!$"
+	.string "¡Es mi cabeza la que brilla!$"
 
 SproutTower_Text_SageNeal_AfterBattle:
-	.string "Let there be light on your\n"
-	.string "journey.$"
+	.string "Que haya luz "
+	.string "en tu viaje.$"
 
 SproutTower_Text_3F_Painting:
-	.string "It's a powerful painting of a\n"
-	.string "BELLSPROUT.$"
+	.string "Es un cuadro poderoso de\n"
+	.string "un BELLSPROUT.$"

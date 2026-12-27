@@ -38,24 +38,24 @@ IndigoPlateau_EventScript_ShigyNinja::
 	end
 
 IndigoPlateau_Text_ShigyNinja:
-	.string "Congrats on making it here!\p"
-	.string "I've seen tons of trainers come\n"
-	.string "through here over the years, and\l"
-	.string "all of them are wonderfully unique.\p"
-	.string "You should be proud of yourself\n"
-	.string "for getting this far!\p"
-	.string "Now, go get 'em!$"
+	.string "¡Felicidades por llegar aquí!\p"
+	.string "He visto pasar a montones de\n"
+	.string "ENTRENADORES a lo largo de los\l"
+	.string "años, y todos son únicos.\p"
+	.string "Deberías sentir orgullo por\n"
+	.string "haber llegado tan lejos.\p"
+	.string "¡Ahora, a por ellos!$"
 
 IndigoPlateau_Text_Blackbelt:
-	.string "The POKéMON LEAGUE is not taking\n"
-	.string "new challengers at the moment.\p"
-	.string "Please check back later.$"
+	.string "La Liga Pokémon no acepta\n"
+	.string "nuevos aspirantes por ahora.\p"
+	.string "Vuelve más tarde, por favor.$"
 
 IndigoPlateau_Text_CooltrainerM:
-    .string "At the POKéMON LEAGUE, you'll get\n"
-    .string "tested by the ELITE FOUR.\p"
-    .string "You have to beat them all. If you\n"
-    .string "lose, you have to start all over!$"
+    .string "En la Liga Pokémon te pondrá\n"
+    .string "a prueba el Alto Mando.\p"
+    .string "Tienes que ganarles a todos.\n"
+    .string "¡Si pierdes, empiezas de nuevo!$"
 
 IndigoPlateau_EventScript_Silver::
 	lock
@@ -89,24 +89,24 @@ IndigoPlateau_Silver_Battle_Chikorita::
 	return
 
 IndigoPlateau_Text_RivalEntrance1:
-    .string "Hold it.\p"
-    .string "You're going to take the POKéMON\n"
-    .string "LEAGUE challenge now?\p"
-    .string "That's not going to happen.\p"
-    .string "My super-well-trained POKéMON\n"
-    .string "are going to pound you.\p"
-    .string "{PLAYER}!\n"
-    .string "I challenge you!$"
+    .string "Alto ahí.\p"
+    .string "¿Vas a desafiar ahora a la\n"
+    .string "Liga Pokémon?\p"
+    .string "Eso no va a pasar.\p"
+    .string "Mis POKéMON, súper bien\n"
+    .string "entrenados, te van a aplastar.\p"
+    .string "¡{PLAYER}!\n"
+    .string "¡Te desafío!$"
 
 IndigoPlateau_Text_RivalWin:
     .string "…\p"
-    .string "OK--I lost…$"
+    .string "Vale… He perdido…$"
 
 IndigoPlateau_Text_RivalAfter:
-    .string "…Darn… I still can't win…\p"
-    .string "I… I have to think more about my\n"
+    .string "…Maldita sea… Sigo sin poder\nganar…\p"
+    .string "Tengo que pensar más en mis\n"
     .string "POKéMON…\p"
-    .string "Humph! Try not to lose!$"
+    .string "¡Bah! ¡Procura no perder!$"
 
 IndigoPlateau_EventScript_Psychic::
 	lock
@@ -148,19 +148,19 @@ IndigoPlateau_EventScript_Abra::
 	end
 
 IndigoPlateau_Text_TeleportGuy1:
-    .string "Ah! You're challenging the ELITE\n"
-    .string "FOUR? Are you sure you're ready?\p"
-    .string "If you need to train some more,\n"
-    .string "my ABRA can help you.\p"
-    .string "It can TELEPORT you home.\p"
-    .string "Would you like to go home now?$"
+    .string "¡Ah! ¿Vas a desafiar al Alto\nMando? ¿Seguro que estás a punto?\p"
+    .string "Si necesitas entrenar un poco\n"
+    .string "más, mi ABRA puede ayudarte.\p"
+    .string "Puede llevarte a casa con\n"
+    .string "TELETRANSP.\p"
+    .string "¿Quieres ir a casa ahora?$"
 
 IndigoPlateau_Text_TeleportGuyYes:
-    .string "OK, OK. Picture your house in your\n"
-    .string "mind…$"
+    .string "Vale, vale. Imagina tu casa\n"
+    .string "en tu mente…$"
 
 IndigoPlateau_Text_TeleportGuyNo:
-    .string "OK, OK. The best of luck to you!$"
+    .string "Vale, vale. ¡Mucha suerte!$"
 
 IndigoPlateau_Text_Abra:
     .string "ABRA: Aabra…$"

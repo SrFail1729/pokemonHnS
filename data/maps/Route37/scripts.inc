@@ -81,76 +81,76 @@ Route37_EventScript_Sign::
 	end
 
 Route37_Text_TwinsAnnAndAnne1_Seen:
-	.string "ANN: ANNE and I are in this\n"
-	.string "together!$"
+	.string "ANN: ¡ANNE y yo estamos en\n"
+	.string "esto juntas!$"
 
 Route37_Text_TwinsAnnAndAnne1_Beaten:
-	.string "ANN & ANNE: Nnn… A little too\n"
-	.string "strong.$"
+	.string "ANN Y ANNE: Nnn… Un poco\n"
+	.string "demasiado fuerte.$"
 
 Route37_Text_TwinsAnnAndAnne1_After:
-	.string "ANN: I can tell what my sister and\n"
-	.string "my POKéMON are thinking.$"
+	.string "ANN: Sé lo que piensan mi\n"
+	.string "hermana y mi POKéMON.$"
 
 Route37_Text_TwinsAnnAndAnne2_Seen:
-	.string "ANNE: ANN and I are in this\n"
-	.string "together!$"
+	.string "ANNE: ¡ANN y yo estamos en\n"
+	.string "esto juntas!$"
 
 Route37_Text_TwinsAnnAndAnne2_Beaten:
-	.string "ANN & ANNE: Nnn… A little too\n"
-	.string "strong.$"
+	.string "ANN Y ANNE: Nnn… Un poco\n"
+	.string "demasiado fuerte.$"
 
 Route37_Text_TwinsAnnAndAnne2_After:
-	.string "ANNE: We share the same feelings as\n"
-	.string "our POKéMON.$"
+	.string "ANNE: Compartimos los mismos\n"
+	.string "sentimientos que nuestros POKéMON.$"
 
 Route37_Text_PsychicGreg_Seen:
-	.string "POKéMON can't do a thing if they are\n"
-	.string "asleep.\p"
-	.string "I'll show you how scary that is!$"
+	.string "Los POKéMON no pueden hacer nada\n"
+	.string "si están dormidos.\p"
+	.string "¡Te enseñaré lo aterrador que es!$"
 
 Route37_Text_PsychicGreg_Beaten:
-	.string "I lost. That's pretty sad…$"
+	.string "Perdí. Qué triste…$"
 
 Route37_Text_PsychicGreg_After:
-	.string "Putting POKéMON to sleep or paralyz-\n"
-	.string "ing them are good battle techniques.$"
+	.string "Dormir o paralizar POKéMON son\n"
+	.string "buenas técnicas de combate.$"
 
 Route37_Text_Sunny_Meet:
-	.string "SUNNY: Hi!\p"
-	.string "I'm SUNNY of the WEEKDAY family!\p"
-	.string "If you can guess my favorite day,\n"
-	.string "I'll give you a reward.$"
+	.string "DOMINGO: ¡Hola!\p"
+	.string "¡Soy DOMINGO, de la familia SEMANAL!\p"
+	.string "Si adivinas mi día favorito,\n"
+	.string "te daré una recompensa.$"
 
 Route37_Text_Sunny_GiveGift1:
-	.string "I was told to give you this if I saw\n"
-	.string "you!$"
+	.string "¡Me dijeron que te diera esto\n"
+	.string "si te veía!$"
 
 Route37_Text_Sunny_GiveGift2:
-	.string "I was told to give you this if I saw\n"
-	.string "you!$"
+	.string "¡Me dijeron que te diera esto\n"
+	.string "si te veía!$"
 
 Route37_Text_Sunny_GaveGift:
-	.string "SUNNY: That thing…\p"
-	.string "Um…\p"
-	.string "… What was it now…\p"
+	.string "DOMINGO: Esa cosa…\p"
+	.string "Eh…\p"
+	.string "… ¿Qué era?\p"
 	.string "…\p"
-	.string "Oh! I remember now!\p"
-	.string "A POKéMON that knows electric\n"
-	.string "moves should hold it.\p"
-	.string "My sis MONICA said it powers up\n"
-	.string "electric moves!$"
+	.string "¡Ah! ¡Ya me acuerdo!\p"
+	.string "Un POKéMON con movimientos\n"
+	.string "eléctricos debería llevarlo.\p"
+	.string "Mi hermana LUNA dijo que potencia\n"
+	.string "los movimientos eléctricos.$"
 
 Route37_Text_Sunny_Sunday:
-	.string "SUNNY: My sisters and brothers are\n"
-	.string "MONICA, TUSCANY, WESLEY, ARTHUR,\l"
-	.string "FRIEDA and SANTOS.\p"
-	.string "They're all older than me!$"
+	.string "DOMINGO: Mis hermanas y hermanos\n"
+	.string "son LUNA, MARTA, MIGUEL, JOSUÉ,\l"
+	.string "VICKI y SABINO.\p"
+	.string "¡Todos son mayores que yo!$"
 
 Route37_Text_Sunny_NotSunday:
-	.string "SUNNY: Isn't today Sunday?\n"
-	.string "Um… I forgot!$"
+	.string "DOMINGO: ¿Hoy no es domingo?\n"
+	.string "Eh… ¡Se me olvidó!$"
 
 Route37_Text_Sign:
-	.string "ROUTE 37\n"
-	.string "ECRUTEAK CITY AHEAD$"
+	.string "RUTA 37\n"
+	.string "CIUDAD IRIS MÁS ADELANTE$"

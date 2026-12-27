@@ -17,11 +17,11 @@ MahoganyTown_Gym_EventScript_Statue2::
 	end
 
 MahoganyTown_Gym_Text_GymStatue:
-	.string "MAHOGANY TOWN POKéMON GYM$"
+	.string "GIMNASIO POKéMON DE PUEBLO CAOBA$"
 
 MahoganyTown_Gym_Text_GymStatueCertified:
-	.string "MAHOGANY TOWN POKéMON GYM\p"
-	.string "PRYCE'S CERTIFIED TRAINERS:\n"
+	.string "GIMNASIO POKéMON DE PUEBLO CAOBA\p"
+	.string "ENTRENADORES CERTIFICADOS POR FREDO:\n"
 	.string "{PLAYER}$"
 
 
@@ -118,138 +118,138 @@ MahoganyTown_Gym_EventScript_Pryce_Defeated::
 	end
 
 MahoganyTown_Gym_Text_PryceIntro:
-    .string "POKéMON have many experiences\n"
-    .string "in their lives, just like we do.\p"
-    .string "I, too, have seen and suffered\n"
-    .string "much in my life.\p"
-    .string "Since I am your elder, let me\n"
-    .string "show you what I mean.\p"
-    .string "I have been with POKéMON since\n"
-    .string "before you were born.\p"
-    .string "I do not lose easily.\p"
-    .string "I, PRYCE--the winter trainer--\n"
-    .string "shall demonstrate my power!$"
+    .string "Los Pokémon viven muchas experiencias\n"
+    .string "en su vida, igual que nosotros.\p"
+    .string "Yo también he visto y sufrido\n"
+    .string "mucho en mi vida.\p"
+    .string "Como soy mayor que tú, deja que te\n"
+    .string "enseñe a qué me refiero.\p"
+    .string "Llevo con los Pokémon desde\n"
+    .string "antes de que nacieras.\p"
+    .string "No pierdo fácilmente.\p"
+    .string "Yo, FREDO, entrenador del invierno,\n"
+    .string "¡demostraré mi poder!$"
 
 MahoganyTown_Gym_Text_PryceImpressed:
-    .string "Ah, I am impressed by your\n"
-    .string "prowess.\p"
-    .string "With your strong will, I know you\n"
-    .string "will overcome all life's obstacles.\p"
-    .string "You are worthy of this BADGE!$"
+    .string "Ah, me impresiona tu\n"
+    .string "destreza.\p"
+    .string "Con tu fuerte voluntad, sé que\n"
+    .string "superarás los obstáculos de la vida.\p"
+    .string "¡Mereces esta MEDALLA!$"
 
 MahoganyTown_Gym_Text_ReceivedBadge:
-    .string "{PLAYER} received GLACIERBADGE.$"
+    .string "{PLAYER} recibió la MEDALLA GLACIAR.$"
 
 MahoganyTown_Gym_Text_GlacierBadgeSpeech:
-    .string "That BADGE will raise the SPECIAL\n"
-    .string "ATTACK of POKéMON.\p"
-    .string "It also lets your POKéMON use\n"
-    .string "WHIRLPOOL to get across\l"
-    .string "real whirlpools.\p"
-    .string "And this… This is a gift from me!$"
+    .string "Esa MEDALLA subirá el ATAQUE\n"
+    .string "ESPECIAL de los Pokémon.\p"
+    .string "También permite a tus Pokémon usar\n"
+    .string "TORBELLINO para cruzar\l"
+    .string "remolinos de verdad.\p"
+    .string "Y esto… ¡Es un regalo mío!$"
 
 MahoganyTown_Gym_Text_HailSpeech:
-    .string "That TM contains HAIL.\p"
-    .string "It inflicts damage every\n"
-    .string "turn for 5 turns.\p"
-    .string "It demonstrates the harshness\n"
-    .string "of winter.$"
+    .string "Esa MT contiene GRANIZO.\p"
+    .string "Inflige daño cada\n"
+    .string "turno durante 5 turnos.\p"
+    .string "Demuestra la dureza\n"
+    .string "del invierno.$"
 
 MahoganyTown_Gym_Text_CherishPokemon:
-    .string "When the ice and snow melt,\n"
-    .string "spring arrives.\p"
-    .string "You and your POKéMON will be\n"
-    .string "together for many years to come.\p"
-    .string "Cherish your time together!$"
+    .string "Cuando el hielo y la nieve se funden,\n"
+    .string "llega la primavera.\p"
+    .string "Tú y tus Pokémon estaréis\n"
+    .string "juntos muchos años.\p"
+    .string "¡Atesora vuestro tiempo juntos!$"
 
 MahoganyTown_Gym_Text_PryceRematch:
-    .string "Ah, JOHTO CHAMPION!\p"
-    .string "Your skills are indeed\n"
-    .string "remarkable.\p"
-    .string "I am impressed.\p"
-    .string "But even now, there is much to\n"
-    .string "learn from each other.\p"
-    .string "I, PRYCE--the winter trainer--\n"
-    .string "still have a few tricks left.\p"
-    .string "Want to have a rematch with me?$"
+    .string "¡Ah, CAMPEÓN DE JOHTO!\p"
+    .string "Tu habilidad es sin duda\n"
+    .string "notable.\p"
+    .string "Estoy impresionado.\p"
+    .string "Pero aún podemos aprender mucho\n"
+    .string "el uno del otro.\p"
+    .string "Yo, FREDO, entrenador del invierno,\n"
+    .string "aún guardo algunos trucos.\p"
+    .string "¿Quieres la revancha conmigo?$"
 
 MahoganyTown_Gym_Text_PryceRematchDefeat:
-    .string "Ah, yet again I'm impressed by\n"
-    .string "your prowess.\p"
-    .string "With your strong will, I know you\n"
-    .string "will overcome all life's obstacles.$"
+    .string "Ah, de nuevo me impresiona tu\n"
+    .string "destreza.\p"
+    .string "Con tu fuerte voluntad, sé que\n"
+    .string "superarás los obstáculos de la vida.$"
 
 MahoganyTown_Gym_Text_Guide:
-    .string "PRYCE is a veteran who has\n"
-    .string "trained POKéMON for some 50 years.\p"
-    .string "He's got a solid lineup of\n"
-    .string "POKéMON to cover whatever\l"
-    .string "you bring his way.\p"
-    .string "Fire is a good place to start,\n"
-    .string "but watch out for the rain!$"
+    .string "FREDO es un veterano que lleva\n"
+    .string "unos 50 años entrenando Pokémon.\p"
+    .string "Tiene un equipo sólido de\n"
+    .string "Pokémon para contrarrestar lo que\l"
+    .string "le lleves.\p"
+    .string "El fuego es un buen comienzo,\n"
+    .string "¡pero cuidado con la lluvia!$"
 
 MahoganyTown_Gym_Text_GuideWin:
-    .string "PRYCE is something, but you're\n"
-    .string "something else!\p"
-    .string "That was a hot battle that\n"
-    .string "bridged the generation gap!$"
+    .string "¡FREDO es mucho, pero tú eres\n"
+    .string "otra cosa!\p"
+    .string "¡Fue un combate ardiente que\n"
+    .string "unió a las generaciones!$"
 
 MahoganyTown_Gym_Text_BoarderRonaldSeen:
-    .string "I'll freeze your POKéMON,\n"
-    .string "so you can't do a thing!$"
+    .string "¡Congelaré a tus Pokémon\n"
+    .string "y no podrás hacer nada!$"
 
 MahoganyTown_Gym_Text_BoarderRonaldBeaten:
-    .string "Darn. I couldn't do a thing.$"
+    .string "Maldita sea. No pude hacer nada.$"
 
 MahoganyTown_Gym_Text_BoarderRonaldAfter:
-    .string "I think there's a move a\n"
-    .string "POKéMON can use while it's\l"
-    .string "frozen.$"
+    .string "Creo que hay un movimiento que un\n"
+    .string "Pokémon puede usar mientras está\l"
+    .string "congelado.$"
 
 MahoganyTown_Gym_Text_BoarderBradSeen:
-    .string "This GYM has a slippery floor.\p"
-    .string "It's fun, isn't it?\p"
-    .string "But hey--we're not playing\n"
-    .string "games here!$"
+    .string "Este GIMNASIO resbala mucho.\p"
+    .string "Es divertido, ¿verdad?\p"
+    .string "Pero oye, ¡aquí no estamos\n"
+    .string "jugando!$"
 
 MahoganyTown_Gym_Text_BoarderBradBeaten:
-    .string "Do you see how serious we are?$"
+    .string "¿Ves lo serios que somos?$"
 
 MahoganyTown_Gym_Text_BoarderBradAfter:
-    .string "This GYM is great.\n"
-    .string "I love boarding with my\l"
-    .string "POKéMON!$"
+    .string "Este GIMNASIO es genial.\n"
+    .string "¡Me encanta hacer snowboard con mis\l"
+    .string "Pokémon!$"
 
 MahoganyTown_Gym_Text_BoarderDouglasSeen:
-    .string "I know PRYCE's secret.$"
+    .string "Conozco el secreto de FREDO.$"
 
 MahoganyTown_Gym_Text_BoarderDouglasBeaten:
-    .string "OK. I'll tell you PRYCE's secret.$"
+    .string "Vale. Te contaré el secreto de FREDO.$"
 
 MahoganyTown_Gym_Text_BoarderDouglasAfter:
-    .string "The secret behind PRYCE's power…\p"
-    .string "He meditates under a waterfall\n"
-    .string "daily to strengthen his mind\l"
-    .string "and body.$"
+    .string "El secreto del poder de FREDO…\p"
+    .string "Medita bajo una cascada\n"
+    .string "a diario para fortalecer su mente\l"
+    .string "y su cuerpo.$"
 
 MahoganyTown_Gym_Text_SkierRoxanneSeen:
-    .string "To get to PRYCE, our GYM LEADER,\n"
-    .string "you need to think before you skate.$"
+    .string "Para llegar a FREDO, nuestro LÍDER,\n"
+    .string "piensa antes de patinar.$"
 
 MahoganyTown_Gym_Text_SkierRoxanneBeaten:
-    .string "I wouldn't lose to you in skiing!$"
+    .string "¡Esquiando no perdería contra ti!$"
 
 MahoganyTown_Gym_Text_SkierRoxanneAfter:
-    .string "If you don't skate with precision,\n"
-    .string "you won't get far in this GYM.$"
+    .string "Si no patinas con precisión,\n"
+    .string "no llegarás lejos en este GIMNASIO.$"
 
 MahoganyTown_Gym_Text_SkierClarissaSeen:
-    .string "Check out my parallel turn!$"
+    .string "¡Mira mi giro en paralelo!$"
 
 MahoganyTown_Gym_Text_SkierClarissaBeaten:
-    .string "No! You made me wipe out!$"
+    .string "¡No! ¡Me has hecho caer!$"
 
 MahoganyTown_Gym_Text_SkierClarissaAfter:
-    .string "I shouldn't have been bragging\n"
-    .string "about my skiing…$"
+    .string "No debería haber presumido\n"
+    .string "de mi esquí…$"
 

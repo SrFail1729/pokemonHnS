@@ -136,29 +136,29 @@ Route42_Movement_Eusine2:
 
 Route42_Text_EusineAdmireSuicune:
 	.string "EUSINE: SUICUNE...\n"
-	.string "How brave it is!\p"
-	.string "How refreshing it is!\n"
-	.string "How beautiful it is!\p"
-	.string "And how quickly it moves!$"
+	.string "¡Qué valiente es!\p"
+	.string "¡Qué refrescante es!\n"
+	.string "¡Qué hermoso es!\p"
+	.string "¡Y qué rápido se mueve!$"
 
 Route42_Text_EusineJealous:
-	.string "{PLAYER}!\p"
-	.string "You seem to be around where\n"
-	.string "SUICUNE would appear.\p"
-	.string "Well, that's OK.\l"
-	.string "My desire to search for\n"
-	.string "SUICUNE is far beyond yours...\p"
-	.string "My grandpa was... quite into\n"
-	.string "myths.\p"
-	.string "I've heard so many stories\n"
-	.string "about SUICUNE from him.$"
+	.string "¡{PLAYER}!\p"
+	.string "Parece que siempre estás donde\n"
+	.string "podría aparecer SUICUNE.\p"
+	.string "Bueno, está bien.\l"
+	.string "Mi deseo de buscar a\n"
+	.string "SUICUNE supera con creces el tuyo...\p"
+	.string "Mi abuelo era... muy aficionado a\n"
+	.string "los mitos.\p"
+	.string "He oído muchas historias\n"
+	.string "sobre SUICUNE de él.$"
 
 Route42_Text_EusineWontGiveUp:
 	.string "SUICUNE...\n"
-	.string "I won't stop following you\l"
-	.string "until I've found out what\l"
-	.string "you're after...\p"
-	.string "You hear me!$"
+	.string "No dejaré de seguirte\l"
+	.string "hasta saber qué\l"
+	.string "buscas...\p"
+	.string "¡¿Me oyes?!$"
 
 
 Route42_EventScript_Tully::
@@ -201,51 +201,51 @@ Route42_EventScript_Item_UltraBall::
 	end
 
 Route42_Text_FisherTullySeen:
-	.string "Let me demonstrate the power\n"
-	.string "of the POKéMON I caught!$"
+	.string "¡Deja que te enseñe el poder\n"
+	.string "de los Pokémon que atrapé!$"
 
 Route42_Text_FisherTullyBeaten:
-	.string "What? That's not right.\n"
-	.string "I can't believe this!$"
+	.string "¿Qué? Eso no está bien.\n"
+	.string "¡No puedo creerlo!$"
 
 Route42_Text_FisherTullyAfter:
-	.string "I want to become the trainer\n"
-	.string "CHAMP using the POKéMON I\l"
-	.string "caught myself.\p"
-	.string "That's the best part of fishing!$"
+	.string "Quiero ser el entrenador\n"
+	.string "CAMPEÓN usando los Pokémon que\l"
+	.string "atrapé yo mismo.\p"
+	.string "¡Eso es lo mejor de pescar!$"
 
 Route42_Text_HikerBenjaminSeen:
-	.string "Ah, it's good to be outside!\n"
-	.string "I feel so free!$"
+	.string "¡Ah, qué bien se está fuera!\n"
+	.string "¡Me siento libre!$"
 
 Route42_Text_HikerBenjaminBeaten:
-	.string "Gahahah! That was a good\n"
-	.string "battle!$"
+	.string "¡Gaja, ja, ja! ¡Fue un buen\n"
+	.string "combate!$"
 
 Route42_Text_HikerBenjaminAfter:
-	.string "Losing feels insignificant\n"
-	.string "if you look up at the big sky!$"
+	.string "¡Perder parece insignificante\n"
+	.string "si miras al cielo inmenso!$"
 
 Route42_Text_PokemaniacShaneSeen:
-	.string "HEY!\p"
-	.string "This is my secret place!\n"
-	.string "Get lost, you outsider!$"
+	.string "¡EH!\p"
+	.string "¡Este es mi sitio secreto!\n"
+	.string "¡Lárgate, forastero!$"
 
 Route42_Text_PokemaniacShaneBeaten:
-	.string "I should have used my\n"
-	.string "MOON STONE…$"
+	.string "Debería haber usado mi\n"
+	.string "PIEDRA LUNAR…$"
 
 Route42_Text_PokemaniacShaneAfter:
-	.string "You're working on a POKéDEX?\p"
-	.string "Wow, you must know some\n"
-	.string "pretty rare POKéMON!\p"
-	.string "May I please see it?\n"
-	.string "Please?$"
+	.string "¿Estás completando la Pokédex?\p"
+	.string "¡Guau, debes conocer Pokémon\n"
+	.string "muy raros!\p"
+	.string "¿Puedo verla, por favor?\n"
+	.string "¿Por favor?$"
 
 Route42_Text_Sign1:
-	.string "ROUTE 42\p"
-	.string "ECRUTEAK CITY - MAHOGANY TOWN$"
+	.string "RUTA 42\p"
+	.string "CIUDAD IRIS - PUEBLO CAOBA$"
 
 Route42_Text_MtMortarSign1:
-	.string "MT.MORTAR\p"
-	.string "WATERFALL CAVE INSIDE$"
+	.string "MONTE MORTERO\p"
+	.string "CUEVA CON CASCADA EN EL INTERIOR$"

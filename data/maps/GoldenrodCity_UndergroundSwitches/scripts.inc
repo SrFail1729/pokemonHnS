@@ -486,130 +486,130 @@ GoldenrodCity_UndergroundSwitches_EventScript_Item_SmokeBall::
 	end
 
 GoldenrodUnderground_Text_SilverBefore:
-    .string "Hold it!\p"
-    .string "I saw you, so I tailed you.\p"
-    .string "I don't need you underfoot while I\n"
-    .string "take care of TEAM ROCKET.\p"
-    .string "…Wait a second. You beat me before,\n"
-    .string "didn't you?\p"
-    .string "That was just a fluke.\p"
-    .string "I've been training my team and now\n"
-    .string "I will repay my debts!$"
+    .string "¡Alto ahí!\p"
+    .string "Te vi, así que te seguí.\p"
+    .string "No quiero que te metas en medio\n"
+    .string "mientras acabo con el EQUIPO ROCKET.\p"
+    .string "…Un momento. Me venciste antes,\n"
+    .string "¿verdad?\p"
+    .string "Fue solo suerte.\p"
+    .string "He entrenado a mi equipo y ahora\n"
+    .string "¡saldaré mis deudas!$"
 
 GoldenrodUnderground_Text_SilverWin:
-    .string "…Why… Why do I lose?\p"
-    .string "I've assembled the toughest POKéMON.\p"
-    .string "I didn't ease up on the gas.\p"
-    .string "So why do I lose?$"
+    .string "…¿Por qué…? ¿Por qué pierdo?\p"
+    .string "He reunido a los POKéMON más duros.\p"
+    .string "No he aflojado ni un momento.\p"
+    .string "Entonces, ¿por qué pierdo?$"
 
 GoldenrodUnderground_Text_SilverAfter:
-    .string "…I don't understand…\p"
-    .string "Is what that LANCE guy said true?\p"
-    .string "That I don't treat POKéMON properly?\p"
-    .string "Love…\p"
-    .string "Trust…\p"
-    .string "Are they really what I lack?\p"
-    .string "Are they keeping me from winning?\p"
-    .string "I… I just don't understand.\p"
-    .string "But it's not going to end here.\p"
-    .string "Not now. Not because of this.\p"
-    .string "I won't give up my dream of becoming\n"
-    .string "the world's best POKéMON trainer!$"
+    .string "…No lo entiendo…\p"
+    .string "¿Es verdad lo que dijo ese tal LANCE?\p"
+    .string "¿Que no trato bien a los POKéMON?\p"
+    .string "Amor…\p"
+    .string "Confianza…\p"
+    .string "¿De verdad me falta eso?\p"
+    .string "¿Eso me impide ganar?\p"
+    .string "Yo… Es que no lo entiendo.\p"
+    .string "Pero esto no acabará aquí.\p"
+    .string "Ahora no. No por esto.\p"
+    .string "No renunciaré a mi sueño de ser\n"
+    .string "¡el mejor entrenador del mundo!$"
 
 GoldenrodUnderground_Text_SilverLoss:
-    .string "Humph. This is my real power, wimp.\p"
-    .string "I'll make TEAM ROCKET history.\p"
-    .string "And I'm going to grind that LANCE\n"
-    .string "under my heels.$"
+    .string "Je. Este es mi poder real, flojo.\p"
+    .string "Acabaré con el EQUIPO ROCKET.\p"
+    .string "Y aplastaré a ese LANCE\n"
+    .string "bajo mis talones.$"
 
 GoldenrodUnderground_Text_GruntM11Seen:
-    .string "Open one shutter, another closes.\p"
-    .string "Bet you can't get where you want!$"
+    .string "Abres una persiana y se cierra otra.\p"
+    .string "¡No llegarás adonde quieres!$"
 
 GoldenrodUnderground_Text_GruntM11Beaten:
-    .string "Drat! I was sunk by indecision!$"
+    .string "¡Maldición! ¡Me hundió la indecisión!$"
 
 GoldenrodUnderground_Text_GruntM11After:
-    .string "I'm confused too… The switch on the\n"
-    .string "end is the one to press first, but…$"
+    .string "Yo también estoy confundido… El\n"
+    .string "interruptor del extremo va primero…$"
 
 GoldenrodUnderground_Text_GruntM25Seen:
-    .string "Kwahaha!\p"
-    .string "Confounded by the shutters, are we?\p"
-    .string "I'll let you in on a secret if you\n"
-    .string "can beat me!$"
+    .string "¡Cuajaja!\p"
+    .string "¿Confundido por las persianas?\p"
+    .string "Te contaré un secreto si\n"
+    .string "puedes vencerme!$"
 
 GoldenrodUnderground_Text_GruntM25Beaten:
-    .string "Uwww… I blew it.$"
+    .string "Ufff… La fastidié.$"
 
 GoldenrodUnderground_Text_GruntM25After:
-    .string "All right. A hint!\p"
-    .string "Change the order of switching.\p"
-    .string "That'll change the ways the shutters\n"
-    .string "open and close.$"
+    .string "Muy bien. ¡Una pista!\p"
+    .string "Cambia el orden de los interruptores.\p"
+    .string "Eso cambiará cómo se abren y\n"
+    .string "cierran las persianas.$"
 
 GoldenrodUnderground_Text_BurglarDuncanSeen:
-    .string "Fork over your goodies!$"
+    .string "¡Suelta todo lo que llevas!$"
 
 GoldenrodUnderground_Text_BurglarDuncanBeaten:
-    .string "Mercy!$"
+    .string "¡Piedad!$"
 
 GoldenrodUnderground_Text_BurglarDuncanAfter:
-    .string "Steal and sell! That's basic in\n"
-    .string "crime, kid!$"
+    .string "¡Robar y vender! ¡Eso es lo básico\n"
+    .string "del crimen, niño!$"
 
 GoldenrodUnderground_Text_BurglarEddieSeen:
-    .string "They ditched this project before they\n"
-    .string "finished.\p"
-    .string "I'm searching for leftover loot.$"
+    .string "Abandonaron este proyecto antes de\n"
+    .string "terminarlo.\p"
+    .string "Estoy buscando el botín que quede.$"
 
 GoldenrodUnderground_Text_BurglarEddieBeaten:
-    .string "Over the top!$"
+    .string "¡Me pasé de listo!$"
 
 GoldenrodUnderground_Text_BurglarEddieAfter:
-    .string "UNDERGROUND WAREHOUSE?\p"
-    .string "What do you want to go there for?\p"
-    .string "There's nothing down there.$"
+    .string "¿ALMACÉN SUBTERRÁNEO?\p"
+    .string "¿Para qué quieres ir ahí?\p"
+    .string "No hay nada ahí abajo.$"
 
 GoldenrodUnderground_Text_GruntM13Seen:
-    .string "I don't care if you're lost.\p"
-    .string "You show up here, you're nothing but\n"
-    .string "a victim!$"
+    .string "No me importa si estás perdido.\p"
+    .string "Si apareces por aquí, no eres más\n"
+    .string "que una víctima!$"
 
 GoldenrodUnderground_Text_GruntM13Beaten:
-    .string "Urk! Yeah, think you're cool, huh?$"
+    .string "¡Uf! Sí, te crees muy guay, ¿eh?$"
 
 GoldenrodUnderground_Text_GruntM13After:
-    .string "You must have ice in your veins to\n"
-    .string "dis TEAM ROCKET.$"
+    .string "Debes de tener hielo en las venas\n"
+    .string "para desafiar al EQUIPO ROCKET.$"
 
 GoldenrodUnderground_Text_GruntF3Seen:
-    .string "Are you lost? No, you can't be.\p"
-    .string "You don't have that scared look.\p"
-    .string "I'll give you something to be\n"
-    .string "scared about!$"
+    .string "¿Estás perdido? No, no puede ser.\p"
+    .string "No tienes cara de asustado.\p"
+    .string "¡Te daré un motivo para\n"
+    .string "asustarte!$"
 
 GoldenrodUnderground_Text_GruntF3Beaten:
-    .string "How could you?$"
+    .string "¿Cómo has podido?$"
 
 GoldenrodUnderground_Text_GruntF3After:
-    .string "Go wherever you'd like! Get lost!\n"
-    .string "See if I care!$"
+    .string "¡Ve adonde quieras! ¡Piérdete!\n"
+    .string "¡Me da igual!$"
 
 GoldenrodUnderground_Text_Switch1:
-    .string "SWITCH 1 activated.$"
+    .string "INTERRUPTOR 1 activado.$"
 
 GoldenrodUnderground_Text_Switch2:
-    .string "SWITCH 2 activated.$"
+    .string "INTERRUPTOR 2 activado.$"
 
 GoldenrodUnderground_Text_Switch3:
-    .string "SWITCH 3 activated.$"
+    .string "INTERRUPTOR 3 activado.$"
 
 GoldenrodUnderground_Text_Switch1Off:
-    .string "SWITCH 1 deactivated.$"
+    .string "INTERRUPTOR 1 desactivado.$"
 
 GoldenrodUnderground_Text_Switch2Off:
-    .string "SWITCH 2 deactivated.$"
+    .string "INTERRUPTOR 2 desactivado.$"
 
 GoldenrodUnderground_Text_Switch3Off:
-    .string "SWITCH 3 deactivated.$"
+    .string "INTERRUPTOR 3 desactivado.$"

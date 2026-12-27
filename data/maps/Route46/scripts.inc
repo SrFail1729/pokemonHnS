@@ -34,49 +34,49 @@ Route46_EventScript_Item_Revive::
 	end
 
 Route46_Text_HikerBaileySeen:
-	.string "Awright! I'll show you the\n"
-	.string "power of mountain POKéMON!$"
+	.string "¡Muy bien! ¡Te enseñaré el\n"
+	.string "poder de los POKéMON de montaña!$"
 
 Route46_Text_HikerBaileyBeaten:
-	.string "Mercy! You showed me your\n"
-	.string "power!$"
+	.string "¡Piedad! ¡Me has enseñado tu\n"
+	.string "poder!$"
 
 Route46_Text_HikerBaileyAfterBattle:
-	.string "It's over. I don't mind.\n"
-	.string "We HIKERS are like that.$"
+	.string "Se acabó. No me importa.\n"
+	.string "Los MONTAÑEROS somos así.$"
 
 Route46_Text_CamperTedSeen:
-	.string "I'm raising POKéMON too!\p"
-	.string "Will you battle with me?$"
+	.string "¡Yo también crío POKéMON!\p"
+	.string "¿Quieres combatir conmigo?$"
 
 Route46_Text_CamperTedBeaten:
-	.string "Wha…?$"
+	.string "¿Qué…?$"
 
 Route46_Text_CamperTedAfterBattle:
-	.string "I did my best but came up\n"
-	.string "short.\p"
-	.string "No excuses--I admit I lost.$"
+	.string "Lo di todo, pero no fue\n"
+	.string "suficiente.\p"
+	.string "Sin excusas: admito que perdí.$"
 
 Route46_Text_PicnickerErinSeen:
-	.string "I raise POKéMON too!\p"
-	.string "Will you battle with me?$"
+	.string "¡Yo también crío POKéMON!\p"
+	.string "¿Quieres combatir conmigo?$"
 
 Route46_Text_PicnickerErinBeaten:
-	.string "Oh, rats!$"
+	.string "¡Oh, maldita sea!$"
 
 Route46_Text_PicnickerErinAfterBattle:
-	.string "I've been to many GYMS, but the\n"
-	.string "GYM in GOLDENROD is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "He estado en muchos Gimnasios, pero\n"
+	.string "mi favorito es el de Ciudad Trigal.\p"
+	.string "¡Está lleno de flores preciosas!$"
 
 Route46_Text_PicnickerErin2Beaten:
-	.string "Aww… I keep losing all the time!\p"
-	.string "I'll just have to try harder!\n"
-	.string "Anyway, thanks for battling\n"
-	.string "me again and again.\p"
-	.string "Here's that present from the\n"
-	.string "other time.$"
+	.string "Jo… ¡Siempre pierdo!\p"
+	.string "Tendré que esforzarme más.\n"
+	.string "En fin, gracias por combatir\n"
+	.string "conmigo una y otra vez.\p"
+	.string "Aquí tienes el regalo de la\n"
+	.string "otra vez.$"
 
 Route46_Text_Sign:
-	.string "ROUTE 46\n"
-	.string "MOUNTAIN RD. AHEAD$"
+	.string "RUTA 46\n"
+	.string "CAMINO DE MONTAÑA MÁS ADELANTE$"

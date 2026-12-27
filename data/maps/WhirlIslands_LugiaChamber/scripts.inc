@@ -296,20 +296,20 @@ WhirlIslands_LugiaChamber_EventScript_KuniAfter::
 	end
 
 WhirlIslands_LugiaChamber_Text_Kimono_AfterNotCaught:
-	.string "You have not only made LUGIA\n"
-	.string "appear, but you have also defeated\l"
-	.string "it...\p"
-	.string "There is nothing more for us to\n"
-	.string "say. Take care of yourself in your\l"
-	.string "journey...$"	
+	.string "No solo hiciste aparecer a LUGIA,\n"
+	.string "sino que también lo\l"
+	.string "derrotaste...\p"
+	.string "No tenemos nada más que\n"
+	.string "decir. Cuídate en tu\l"
+	.string "viaje...$"	
 
 WhirlIslands_LugiaChamber_Text_Kimono_AfterCaught:
-	.string "You have not only made LUGIA\n"
-	.string "appear, but you have also caught\l"
-	.string "it...\p"
-	.string "There is nothing more for us to\n"
-	.string "say. Take care of yourself in your\l"
-	.string "journey...$"
+	.string "No solo hiciste aparecer a LUGIA,\n"
+	.string "sino que también lo\l"
+	.string "atrapaste...\p"
+	.string "No tenemos nada más que\n"
+	.string "decir. Cuídate en tu\l"
+	.string "viaje...$"
 
 WhirlIslands_LugiaChamber_Movement_CameraPanUp:
 	walk_up
@@ -567,39 +567,39 @@ WhirlIslands_LugiaChamber_Movement_Kimono_Dance_Shift_Right2:
 	step_end
 
 WhirlIslands_LugiaChamber_Text_Zuki_Before::
-	.string "ZUKI: Go, face LUGIA. $"
+	.string "Zuki: Ve, enfréntate a LUGIA. $"
 WhirlIslands_LugiaChamber_Text_Naoko_Before::
-	.string "NAOKO: Go, face LUGIA. $"
+	.string "Naoko: Ve, enfréntate a LUGIA. $"
 WhirlIslands_LugiaChamber_Text_Miki_Before::
-	.string "MIKI: Go, face LUGIA. $"
+	.string "Miki: Ve, enfréntate a LUGIA. $"
 WhirlIslands_LugiaChamber_Text_Sayo_Before::
-	.string "SAYO: Go, face LUGIA. $"
+	.string "Sayo: Ve, enfréntate a LUGIA. $"
 WhirlIslands_LugiaChamber_Text_Kuni_Before::
-	.string "KUNI: Go, face LUGIA. $"
+	.string "Kuni: Ve, enfréntate a LUGIA. $"
 
 WhirlIslands_LugiaChamber_Text_Kimono_Opening::
-	.string "KIMONO GIRL: That's right.\n"
-	.string "This is where we welcome LUGIA.\p"
-	.string "When the dance we practiced many\n"
-	.string "days becomes one with the sound of the\l"
-	.string "Tidal Bell we entrusted to you, then\l"
-	.string "LUGIA shall come out from deep within\l"
-	.string "the waterfall basin once again. $"
+	.string "CHICA KIMONO: Eso es.\n"
+	.string "Aquí es donde recibimos a LUGIA.\p"
+	.string "Cuando el baile que practicamos\n"
+	.string "tantos días se una al sonido de la\l"
+	.string "Campana Oleaje que te confiamos,\l"
+	.string "LUGIA saldrá de lo profundo de\l"
+	.string "la poza de la cascada una vez más. $"
 
 WhirlIslands_LugiaChamber_Text_Kimono_Closing1::
-	.string "That is indeed LUGIA...\n"
-	.string "The guardian of these islands from\l"
-	.string "ancient times... \p"
-	.string "So many have tried again and again,\n"
-	.string "only to fail...\p"
-	.string "{PLAYER}, your heart in complete\n"
-	.string "harmony with the Tidal Bell has finally\l"
-	.string "allowed it to appear...\n"
-	.string "{PLAYER}, don't you see?\p"
-	.string "LUGIA... It must have been waiting for\n"
-	.string "someone like you all this time.\p"
-	.string "Wouldn't you agree? $"
+	.string "Ese es LUGIA, sin duda...\n"
+	.string "El guardián de estas islas desde\l"
+	.string "tiempos antiguos... \p"
+	.string "Tantos lo intentaron una y otra vez,\n"
+	.string "solo para fracasar...\p"
+	.string "{PLAYER}, tu corazón en completa\n"
+	.string "armonía con la Campana Oleaje\l"
+	.string "ha permitido que aparezca...\n"
+	.string "{PLAYER}, ¿no lo ves?\p"
+	.string "LUGIA... Debió de estar esperando\n"
+	.string "a alguien como tú todo este tiempo.\p"
+	.string "¿No crees? $"
 
 WhirlIslands_LugiaChamber_Text_Kimono_After::
-	.string "KIMONO GIRL: You've proven yourself\n"
-	.string "today, {PLAYER}.$"
+	.string "CHICA KIMONO: Hoy has demostrado\n"
+	.string "tu valía, {PLAYER}.$"
