@@ -14,6 +14,7 @@
 #include "constants/trainers.h"
 #include "battle_interface.h"
 #include "battle_anim.h"
+#include "battle_bg.h"
 #include "data.h"
 
 // this file's functions
@@ -157,6 +158,10 @@ static void CB2_ReshowBattleScreenAfterMenu(void)
         }
         break;
     default:
+        // La tarea del fondo rico muere al abrir el menu de equipo
+        // (ResetTasks): rearrancarla o se pierden banda, charco y
+        // sombras, y vuelve la sombra original oscura del rival.
+        StartBattleRichBg();
         SetVBlankCallback(VBlankCB_Battle);
         ClearBattleBgCntBaseBlocks();
         BeginHardwarePaletteFade(0xFF, 0, 0x10, 0, 1);

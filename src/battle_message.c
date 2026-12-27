@@ -412,15 +412,34 @@ static const u8 sText_PkmnGoodComeBack[] = _("¡{B_BUFF1}, bien!\n¡Vuelve!");
 static const u8 sText_Trainer1WithdrewPkmn[] = _("¡{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\nretiró a {B_BUFF1}!");
 static const u8 sText_LinkTrainer1WithdrewPkmn[] = _("¡{B_LINK_OPPONENT1_NAME} retiró a\n{B_BUFF1}!");
 static const u8 sText_LinkTrainer2WithdrewPkmn[] = _("¡{B_LINK_SCR_TRAINER_NAME} retiró a\n{B_BUFF1}!");
-static const u8 sText_WildPkmnPrefix[] = _("salvaje ");
-static const u8 sText_FoePkmnPrefix[] = _("enemigo ");
+// Spanish puts the adjective after the name: "HOOTHOOT salvaje", "CHIKORITA enemigo".
+static const u8 sText_WildPkmnSuffix[] = _(" salvaje");
+static const u8 sText_FoePkmnSuffix[] = _(" enemigo");
+static const u8 sText_AllyPkmnSuffix[] = _(" aliado");
 static const u8 sText_EmptyString8[] = _("");
-static const u8 sText_FoePkmnPrefix2[] = _("enemigo");
-static const u8 sText_AllyPkmnPrefix[] = _("aliado");
-static const u8 sText_FoePkmnPrefix3[] = _("enemigo");
-static const u8 sText_AllyPkmnPrefix2[] = _("aliado");
-static const u8 sText_FoePkmnPrefix4[] = _("enemigo");
-static const u8 sText_AllyPkmnPrefix3[] = _("aliado");
+// Side-only subject for B_TXT_*_PREFIX1/2/3 (no name in the string).
+static const u8 sText_WildPkmnSubject[] = _("El salvaje");
+static const u8 sText_FoePkmnSubject[] = _("El enemigo");
+static const u8 sText_AllyPkmnSubject[] = _("El aliado");
+static const u8 sText_YourPkmnSubject[] = _("Tu POKéMON");
+
+static const u8 *GetBattlerNameSuffix(u8 battlerId)
+{
+    if (GetBattlerSide(battlerId) != B_SIDE_PLAYER)
+        return (gBattleTypeFlags & BATTLE_TYPE_TRAINER) ? sText_FoePkmnSuffix : sText_WildPkmnSuffix;
+    if ((gBattleTypeFlags & BATTLE_TYPE_MULTI) && GetBattlerPosition(battlerId) == B_POSITION_PLAYER_RIGHT)
+        return sText_AllyPkmnSuffix;
+    return sText_EmptyString8;
+}
+
+static const u8 *GetBattlerSideSubject(u8 battlerId)
+{
+    if (GetBattlerSide(battlerId) != B_SIDE_PLAYER)
+        return (gBattleTypeFlags & BATTLE_TYPE_TRAINER) ? sText_FoePkmnSubject : sText_WildPkmnSubject;
+    if ((gBattleTypeFlags & BATTLE_TYPE_MULTI) && GetBattlerPosition(battlerId) == B_POSITION_PLAYER_RIGHT)
+        return sText_AllyPkmnSubject;
+    return sText_YourPkmnSubject;
+}
 static const u8 sText_AttackerUsedX[] = _("¡{B_ATK_NAME_WITH_PREFIX} usó\n{B_BUFF2}");
 static const u8 sText_ExclamationMark[] = _("!");
 static const u8 sText_ExclamationMark2[] = _("!");
@@ -1347,26 +1366,27 @@ static const u8 sText_ApostropheS[] = _(" de");
 
 // For displaying names of invalid moves.
 // This is large enough that the text for TYPE_ELECTRIC will exceed TEXT_BUFF_ARRAY_COUNT.
+// Entries must fit TEXT_BUFF_ARRAY_COUNT (16) when copied to gBattleTextBuff2.
 static const u8 sATypeMove_Table[NUMBER_OF_MON_TYPES][17] =
 {
-    [TYPE_NORMAL]   = _("un movimiento de tipo NORMAL"),
-    [TYPE_FIGHTING] = _("un movimiento de tipo LUCHA"),
-    [TYPE_FLYING]   = _("un movimiento de tipo VOLADOR"),
-    [TYPE_POISON]   = _("un movimiento de tipo VENENO"),
-    [TYPE_GROUND]   = _("un movimiento de tipo TIERRA"),
-    [TYPE_ROCK]     = _("un movimiento de tipo ROCA"),
-    [TYPE_BUG]      = _("un movimiento de tipo BICHO"),
-    [TYPE_GHOST]    = _("un movimiento de tipo FANTASMA"),
-    [TYPE_STEEL]    = _("un movimiento de tipo ACERO"),
-    [TYPE_MYSTERY]  = _("un movimiento de tipo ???"),
-    [TYPE_FIRE]     = _("un movimiento de tipo FUEGO"),
-    [TYPE_WATER]    = _("un movimiento de tipo AGUA"),
-    [TYPE_GRASS]    = _("un movimiento de tipo PLANTA"),
-    [TYPE_ELECTRIC] = _("un movimiento de tipo ELÉCTRICO"),
-    [TYPE_PSYCHIC]  = _("un movimiento de tipo PSÍQUICO"),
-    [TYPE_ICE]      = _("un movimiento de tipo HIELO"),
-    [TYPE_DRAGON]   = _("un movimiento de tipo DRAGÓN"),
-    [TYPE_DARK]     = _("un movimiento de tipo SINIESTRO")
+    [TYPE_NORMAL]   = _("mov. NORMAL"),
+    [TYPE_FIGHTING] = _("mov. LUCHA"),
+    [TYPE_FLYING]   = _("mov. VOLADOR"),
+    [TYPE_POISON]   = _("mov. VENENO"),
+    [TYPE_GROUND]   = _("mov. TIERRA"),
+    [TYPE_ROCK]     = _("mov. ROCA"),
+    [TYPE_BUG]      = _("mov. BICHO"),
+    [TYPE_GHOST]    = _("mov. FANTASMA"),
+    [TYPE_STEEL]    = _("mov. ACERO"),
+    [TYPE_MYSTERY]  = _("mov. ???"),
+    [TYPE_FIRE]     = _("mov. FUEGO"),
+    [TYPE_WATER]    = _("mov. AGUA"),
+    [TYPE_GRASS]    = _("mov. PLANTA"),
+    [TYPE_ELECTRIC] = _("mov. ELÉCTRICO"),
+    [TYPE_PSYCHIC]  = _("mov. PSÍQUICO"),
+    [TYPE_ICE]      = _("mov. HIELO"),
+    [TYPE_DRAGON]   = _("mov. DRAGÓN"),
+    [TYPE_DARK]     = _("mov. SINIESTRO")
 };
 
 const u8 gText_BattleTourney[] = _("TORNEO DE COMBATE");
@@ -2425,26 +2445,14 @@ static const u8 *TryGetStatusString(u8 *src)
     return NULL;
 }
 
+// Name first, then the Spanish adjective suffix (" salvaje"/" enemigo"/" aliado").
 #define HANDLE_NICKNAME_STRING_CASE(battlerId, monIndex)                \
     if (GetBattlerSide(battlerId) != B_SIDE_PLAYER)                     \
-    {                                                                   \
-        if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)                     \
-            toCpy = sText_FoePkmnPrefix;                                \
-        else                                                            \
-            toCpy = sText_WildPkmnPrefix;                               \
-        while (*toCpy != EOS)                                           \
-        {                                                               \
-            dst[dstID] = *toCpy;                                        \
-            dstID++;                                                    \
-            toCpy++;                                                    \
-        }                                                               \
         GetMonData(&gEnemyParty[monIndex], MON_DATA_NICKNAME, text);    \
-    }                                                                   \
     else                                                                \
-    {                                                                   \
         GetMonData(&gPlayerParty[monIndex], MON_DATA_NICKNAME, text);   \
-    }                                                                   \
     StringGet_Nickname(text);                                           \
+    StringAppend(text, GetBattlerNameSuffix(battlerId));                \
     toCpy = text;
 
 // Ensure the defined length for an item name can contain the full defined length of a berry name.
@@ -2774,40 +2782,14 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst)
                     toCpy = sText_Someones;
                 break;
             case B_TXT_ATK_PREFIX2:
-                if (GetBattlerSide(gBattlerAttacker) == B_SIDE_PLAYER)
-                    toCpy = sText_AllyPkmnPrefix2;
-                else
-                    toCpy = sText_FoePkmnPrefix3;
+            case B_TXT_ATK_PREFIX1:
+            case B_TXT_ATK_PREFIX3:
+                toCpy = GetBattlerSideSubject(gBattlerAttacker);
                 break;
             case B_TXT_DEF_PREFIX2:
-                if (GetBattlerSide(gBattlerTarget) == B_SIDE_PLAYER)
-                    toCpy = sText_AllyPkmnPrefix2;
-                else
-                    toCpy = sText_FoePkmnPrefix3;
-                break;
-            case B_TXT_ATK_PREFIX1:
-                if (GetBattlerSide(gBattlerAttacker) == B_SIDE_PLAYER)
-                    toCpy = sText_AllyPkmnPrefix;
-                else
-                    toCpy = sText_FoePkmnPrefix2;
-                break;
             case B_TXT_DEF_PREFIX1:
-                if (GetBattlerSide(gBattlerTarget) == B_SIDE_PLAYER)
-                    toCpy = sText_AllyPkmnPrefix;
-                else
-                    toCpy = sText_FoePkmnPrefix2;
-                break;
-            case B_TXT_ATK_PREFIX3:
-                if (GetBattlerSide(gBattlerAttacker) == B_SIDE_PLAYER)
-                    toCpy = sText_AllyPkmnPrefix3;
-                else
-                    toCpy = sText_FoePkmnPrefix4;
-                break;
             case B_TXT_DEF_PREFIX3:
-                if (GetBattlerSide(gBattlerTarget) == B_SIDE_PLAYER)
-                    toCpy = sText_AllyPkmnPrefix3;
-                else
-                    toCpy = sText_FoePkmnPrefix4;
+                toCpy = GetBattlerSideSubject(gBattlerTarget);
                 break;
             case B_TXT_TRAINER2_CLASS:
                 if (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
@@ -2944,22 +2926,14 @@ static void ExpandBattleTextBuffPlaceholders(const u8 *src, u8 *dst)
             StringAppend(dst, gTypeNames[src[srcID + 1]]);
             srcID += 2;
             break;
-        case B_BUFF_MON_NICK_WITH_PREFIX: // poke nick with prefix
+        case B_BUFF_MON_NICK_WITH_PREFIX: // poke nick with Spanish adjective suffix
             if (GetBattlerSide(src[srcID + 1]) == B_SIDE_PLAYER)
-            {
                 GetMonData(&gPlayerParty[src[srcID + 2]], MON_DATA_NICKNAME, nickname);
-            }
             else
-            {
-                if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
-                    StringAppend(dst, sText_FoePkmnPrefix);
-                else
-                    StringAppend(dst, sText_WildPkmnPrefix);
-
                 GetMonData(&gEnemyParty[src[srcID + 2]], MON_DATA_NICKNAME, nickname);
-            }
             StringGet_Nickname(nickname);
             StringAppend(dst, nickname);
+            StringAppend(dst, GetBattlerNameSuffix(src[srcID + 1]));
             srcID += 3;
             break;
         case B_BUFF_STAT: // stats

@@ -2540,6 +2540,11 @@ static void PlayerHandleSwitchInAnim(void)
 // have it slide in instead of being thrown
 static bool8 ShouldDoSlideInAnim(void) {
     struct ObjectEvent *followerObj = GetFollowerObject();
+    // Contra salvajes, lanzamiento de Poke Ball como en el oficial,
+    // aunque el Pokemon enviado sea el que sigue al jugador: si no,
+    // entra deslizandose y no se ve lanzamiento alguno.
+    if (!(gBattleTypeFlags & BATTLE_TYPE_TRAINER))
+        return FALSE;
     if (!followerObj || followerObj->invisible)
         return FALSE;
     if (gBattleTypeFlags & (

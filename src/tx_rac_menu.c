@@ -1298,7 +1298,7 @@ static void DrawDescriptionText(void)
     color_gray[2] = TEXT_COLOR_OPTIONS_GRAY_SHADOW;
         
     FillWindowPixelBuffer(WIN_DESCRIPTION, PIXEL_FILL(1));
-    AddTextPrinterParameterized4(WIN_DESCRIPTION, FONT_NORMAL, 8, 1, 0, 0, color_gray, TEXT_SKIP_DRAW, OptionTextDescription());
+    AddTextPrinterParameterized4(WIN_DESCRIPTION, FONT_SMALL, 8, 3, 0, 4, color_gray, TEXT_SKIP_DRAW, OptionTextDescription()); // ES errores1: pequena con respiro
     CopyWindowToVram(WIN_DESCRIPTION, COPYWIN_FULL);
 }
 
@@ -1315,9 +1315,9 @@ static void DrawLeftSideOptionText(int selection, int y)
     color_gray[2] = TEXT_COLOR_OPTIONS_GRAY_SHADOW;
 
     if (CheckConditions(selection))
-        AddTextPrinterParameterized4(WIN_OPTIONS, FONT_NORMAL, 8, y, 0, 0, color_yellow, TEXT_SKIP_DRAW, OptionTextRight(selection));
+        AddTextPrinterParameterized4(WIN_OPTIONS, FONT_SMALL, 8, y + 2, 0, 0, color_yellow, TEXT_SKIP_DRAW, OptionTextRight(selection));
     else
-        AddTextPrinterParameterized4(WIN_OPTIONS, FONT_NORMAL, 8, y, 0, 0, color_gray, TEXT_SKIP_DRAW, OptionTextRight(selection));
+        AddTextPrinterParameterized4(WIN_OPTIONS, FONT_SMALL, 8, y + 2, 0, 0, color_gray, TEXT_SKIP_DRAW, OptionTextRight(selection));
 }
 
 static void DrawRightSideChoiceText(const u8 *text, int x, int y, bool8 choosen, bool8 active)
@@ -1346,9 +1346,9 @@ static void DrawRightSideChoiceText(const u8 *text, int x, int y, bool8 choosen,
 
 
     if (choosen)
-        AddTextPrinterParameterized4(WIN_OPTIONS, FONT_NORMAL, x, y, 0, 0, color_red, TEXT_SKIP_DRAW, text);
+        AddTextPrinterParameterized4(WIN_OPTIONS, FONT_SMALL, x, y + 2, 0, 0, color_red, TEXT_SKIP_DRAW, text);
     else
-        AddTextPrinterParameterized4(WIN_OPTIONS, FONT_NORMAL, x, y, 0, 0, color_gray, TEXT_SKIP_DRAW, text);
+        AddTextPrinterParameterized4(WIN_OPTIONS, FONT_SMALL, x, y + 2, 0, 0, color_gray, TEXT_SKIP_DRAW, text);
 }
 
 static void DrawChoices(u32 id, int y) //right side draw function
@@ -2068,9 +2068,9 @@ static void ScrollAll(int direction) // to bottom or top
 static int GetMiddleX(const u8 *txt1, const u8 *txt2, const u8 *txt3)
 {
     int xMid;
-    int widthLeft = GetStringWidth(1, txt1, 0);
-    int widthMid = GetStringWidth(1, txt2, 0);
-    int widthRight = GetStringWidth(1, txt3, 0);
+    int widthLeft = GetStringWidth(FONT_SMALL, txt1, 0);
+    int widthMid = GetStringWidth(FONT_SMALL, txt2, 0);
+    int widthRight = GetStringWidth(FONT_SMALL, txt3, 0);
 
     widthMid -= (198 - 104);
     xMid = (widthLeft - widthMid - widthRight) / 2 + 104;
@@ -2194,7 +2194,7 @@ static void DrawChoices_Options_Four(const u8 *const *const strings, int selecti
 
     DrawOptionMenuChoice(strings[order[0]], 104, y, styles[order[0]], active);
     DrawOptionMenuChoice(strings[order[1]], xMid, y, styles[order[1]], active);
-    DrawOptionMenuChoice(strings[order[2]], GetStringRightAlignXOffset(1, strings[order[2]], 198), y, styles[order[2]], active);
+    DrawOptionMenuChoice(strings[order[2]], GetStringRightAlignXOffset(FONT_SMALL, strings[order[2]], 198), y, styles[order[2]], active);
 }
 
 
@@ -2211,7 +2211,7 @@ static void DrawChoices_Options_Three(const u8 *const *const strings, int select
     styles[selection] = 1;
 
     DrawOptionMenuChoice(strings[order[0]], 104, y, styles[order[0]], active);
-    DrawOptionMenuChoice(strings[order[1]], GetStringRightAlignXOffset(1, strings[order[1]], 198), y, styles[order[1]], active);
+    DrawOptionMenuChoice(strings[order[1]], GetStringRightAlignXOffset(FONT_SMALL, strings[order[1]], 198), y, styles[order[1]], active);
 }
 
 
@@ -2233,7 +2233,7 @@ static void DrawChoices_Options_Five(const u8 *const *const strings, int selecti
 
     DrawOptionMenuChoice(strings[order[0]], 104, y, styles[order[0]], active);
     DrawOptionMenuChoice(strings[order[1]], xMid, y, styles[order[1]], active);
-    DrawOptionMenuChoice(strings[order[2]], GetStringRightAlignXOffset(1, strings[order[2]], 198), y, styles[order[2]], active);
+    DrawOptionMenuChoice(strings[order[2]], GetStringRightAlignXOffset(FONT_SMALL, strings[order[2]], 198), y, styles[order[2]], active);
 }
 
 static void ReDrawAll(void)
@@ -2276,7 +2276,7 @@ static void DrawChoices_Random_OffOn(int selection, int y, bool8 active)
     styles[selection] = 1;
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 
@@ -2292,7 +2292,7 @@ static void DrawChoices_Mode_Classic_Modern_Selector(int selection, int y)
     styles[selection] = 1;
 
     DrawOptionMenuChoice(sClassic, 74, y, styles[0], active);
-    DrawOptionMenuChoice(sCustom, GetStringRightAlignXOffset(1, sCustom, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sCustom, GetStringRightAlignXOffset(FONT_SMALL, sCustom, 198), y, styles[1], active);
     
     if (selection == 0)
     {
@@ -2336,7 +2336,7 @@ static void DrawChoices_Random_OffRandom(int selection, int y, bool8 active)
     styles[selection] = 1;
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);   
-    DrawOptionMenuChoice(sText_Random, GetStringRightAlignXOffset(1, sText_Random, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Random, GetStringRightAlignXOffset(FONT_SMALL, sText_Random, 198), y, styles[1], active);
 }
 
 static void DrawChoices_Random_Toggle(int selection, int y)
@@ -2371,7 +2371,7 @@ static void DrawChoices_Random_EvoStages(int selection, int y)
     styles[selection] = 1;
 
     DrawOptionMenuChoice(sText_On, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Off, GetStringRightAlignXOffset(1, sText_Off, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Off, GetStringRightAlignXOffset(FONT_SMALL, sText_Off, 198), y, styles[1], active);
 }
 static void DrawChoices_Random_Legendaries(int selection, int y)
 {
@@ -2422,7 +2422,7 @@ static void DrawChoices_Random_OffChaos(int selection, int y)
     styles[selection] = 1;
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Random_Chaos, GetStringRightAlignXOffset(1, sText_Random_Chaos, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Random_Chaos, GetStringRightAlignXOffset(FONT_SMALL, sText_Random_Chaos, 198), y, styles[1], active);
 
     if (selection == 1)
         sOptions->sel_randomizer[MENUITEM_RANDOM_SIMILAR_EVOLUTION_LEVEL] = 1;
@@ -2435,7 +2435,7 @@ static void DrawChoices_Nuzlocke_OnOff(int selection, int y, bool8 active)
     styles[selection] = 1;
 
     DrawOptionMenuChoice(sText_On, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Off, GetStringRightAlignXOffset(1, sText_Off, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Off, GetStringRightAlignXOffset(FONT_SMALL, sText_Off, 198), y, styles[1], active);
 }
 
 static const u8 sText_Challenges_Nuzlocke_Easy[]        = _("FÁCIL");
@@ -2486,7 +2486,7 @@ static void DrawChoices_Nuzlocke_Nicknaming(int selection, int y)
     bool8 active = CheckConditions(MENUITEM_NUZLOCKE_NICKNAMING);
     DrawChoices_Nuzlocke_OnOff(selection, y, active);
 }
-static const u8 sText_Nuzlocke_Cemetery[]  = _("CEMENTER.");
+static const u8 sText_Nuzlocke_Cemetery[]  = _("CEMENTERIO");
 static const u8 sText_Nuzlocke_Deletion[]  = _("LIBERAR");
 static void DrawChoices_Nuzlocke_Deletion(int selection, int y)
 {
@@ -2494,7 +2494,7 @@ static void DrawChoices_Nuzlocke_Deletion(int selection, int y)
     u8 styles[2] = {0};
     styles[selection] = 1;
     DrawOptionMenuChoice(sText_Nuzlocke_Cemetery, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Nuzlocke_Deletion, GetStringRightAlignXOffset(1, sText_Nuzlocke_Deletion, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Nuzlocke_Deletion, GetStringRightAlignXOffset(FONT_SMALL, sText_Nuzlocke_Deletion, 198), y, styles[1], active);
 }
 static void DrawChoices_Nuzlocke_RareCandy(int selection, int y)
 {
@@ -2511,7 +2511,7 @@ static void DrawChoices_Challenges_YesNo(int selection, int y, bool8 active)
     styles[selection] = 1;
 
     DrawOptionMenuChoice(sText_Yes, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(1, sText_No, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(FONT_SMALL, sText_No, 198), y, styles[1], active);
 }
 static void DrawChoices_Challenges_ItemsPlayer(int selection, int y)
 {
@@ -2539,7 +2539,7 @@ static void DrawChoices_Challenges_ScalingIVs(int selection, int y)
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
     DrawOptionMenuChoice(sText_ScalingIVsEVs_Scaling, xMid, y, styles[1], active);
-    DrawOptionMenuChoice(sText_ScalingIVsEVs_Hard, GetStringRightAlignXOffset(1, sText_ScalingIVsEVs_Hard, 198), y, styles[2], active);
+    DrawOptionMenuChoice(sText_ScalingIVsEVs_Hard, GetStringRightAlignXOffset(FONT_SMALL, sText_ScalingIVsEVs_Hard, 198), y, styles[2], active);
 }
 static const u8 sText_ScalingIVsEVs_Extrem[]    = _("EXTREMO");
 static const u8 *const sText_ScalingEVs_Strings[] = {sText_Off, sText_ScalingIVsEVs_Scaling, sText_ScalingIVsEVs_Hard, sText_ScalingIVsEVs_Extrem};
@@ -2579,7 +2579,7 @@ static void DrawChoices_Challenges_LevelCap(int selection, int y)
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
     DrawOptionMenuChoice(sText_Challenges_LevelCap_Normal, xMid, y, styles[1], active);
-    DrawOptionMenuChoice(sText_Challenges_LevelCap_Hard, GetStringRightAlignXOffset(1, sText_Challenges_LevelCap_Hard, 198), y, styles[2], active);
+    DrawOptionMenuChoice(sText_Challenges_LevelCap_Hard, GetStringRightAlignXOffset(FONT_SMALL, sText_Challenges_LevelCap_Hard, 198), y, styles[2], active);
 }
 
 static const u8 sText_Challenges_ExpMultiplier_1_0[]   = _("x1.0");
@@ -2600,7 +2600,7 @@ static void DrawChoices_Challenges_Pokecenters(int selection, int y)
     styles[selection] = 1;
 
     DrawOptionMenuChoice(sText_Yes, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(1, sText_No, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(FONT_SMALL, sText_No, 198), y, styles[1], active);
 }
 
 
@@ -2616,7 +2616,7 @@ static void DrawChoices_Challenges_EvoLimit(int selection, int y)
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
     DrawOptionMenuChoice(sText_Challenges_EvoLimit_First, xMid, y, styles[1], active);
-    DrawOptionMenuChoice(sText_Challenges_EvoLimit_All, GetStringRightAlignXOffset(1, sText_Challenges_EvoLimit_All, 198), y, styles[2], active);
+    DrawOptionMenuChoice(sText_Challenges_EvoLimit_All, GetStringRightAlignXOffset(FONT_SMALL, sText_Challenges_EvoLimit_All, 198), y, styles[2], active);
 }
 
 static void DrawChoices_Challenges_OneTypeChallenge(int selection, int y)
@@ -2654,7 +2654,7 @@ static void DrawChoices_Challenges_Mirror(int selection, int y)
     styles[selection] = 1;
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 
     if (selection == 0)
         sOptions->sel_challenges[MENUITEM_CHALLENGES_MIRROR_THIEF] = 0;
@@ -2666,7 +2666,7 @@ static void DrawChoices_Challenges_Mirror_Thief(int selection, int y)
     styles[selection] = 1;
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 static const u8 sText_Features_RTC_RTC[]   = _("RTC");
@@ -2687,7 +2687,7 @@ static void DrawChoices_Features_Rtc_Type(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Features_RTC_RTC, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Features_RTC_Fake_RTC, GetStringRightAlignXOffset(1, sText_Features_RTC_Fake_RTC, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Features_RTC_Fake_RTC, GetStringRightAlignXOffset(FONT_SMALL, sText_Features_RTC_Fake_RTC, 198), y, styles[1], active);
 }
 
 static const u8 sText_Encounters_Vanilla_Long[]   = _("ORIGINAL");
@@ -2715,7 +2715,7 @@ static const u8 sText_Encounters_Modern_Long[]    = _("MODERNO");
 
     DrawOptionMenuChoice(sText_Encounters_Vanilla, 104, y, styles[0], active);
     DrawOptionMenuChoice(sText_Encounters_Modern, xMid, y, styles[1], active);
-    DrawOptionMenuChoice(sText_Encounters_Postgame, GetStringRightAlignXOffset(1, sText_Encounters_Postgame, 198), y, styles[2], active);
+    DrawOptionMenuChoice(sText_Encounters_Postgame, GetStringRightAlignXOffset(FONT_SMALL, sText_Encounters_Postgame, 198), y, styles[2], active);
 }*/
 
 /*static void DrawChoices_Challenges_LimitDifficulty(int selection, int y)
@@ -2734,7 +2734,7 @@ static const u8 sText_Encounters_Modern_Long[]    = _("MODERNO");
     }
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }*/
 
 static const u8 sText_Max_Party_IVs_30_31[]   = _("NO (PS)");
@@ -2763,7 +2763,7 @@ static void DrawChoices_Challenges_MaxPartyIVs(int selection, int y)
 
     DrawOptionMenuChoice(sText_Yes, 104, y, styles[0], active);
     DrawOptionMenuChoice(sText_No, xMid, y, styles[1], active);
-    DrawOptionMenuChoice(sText_Max_Party_IVs_30_31, GetStringRightAlignXOffset(1, sText_Max_Party_IVs_30_31, 198), y, styles[2], active);
+    DrawOptionMenuChoice(sText_Max_Party_IVs_30_31, GetStringRightAlignXOffset(FONT_SMALL, sText_Max_Party_IVs_30_31, 198), y, styles[2], active);
 }
 
 static void DrawChoices_Features_ItemDrop(int selection, int y)
@@ -2782,7 +2782,7 @@ static void DrawChoices_Features_ItemDrop(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 static void DrawChoices_Mode_InfiniteTMs(int selection, int y)
@@ -2803,7 +2803,7 @@ static void DrawChoices_Mode_InfiniteTMs(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 static void DrawChoices_Mode_SurvivePoison(int selection, int y)
@@ -2822,7 +2822,7 @@ static void DrawChoices_Mode_SurvivePoison(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 /*static void DrawChoices_Features_EasyFeebas(int selection, int y)
@@ -2841,7 +2841,7 @@ static void DrawChoices_Mode_SurvivePoison(int selection, int y)
     }
 
     //DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    //DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    //DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }*/
 
 static void DrawChoices_Challenges_PCHeal(int selection, int y)
@@ -2860,7 +2860,7 @@ static void DrawChoices_Challenges_PCHeal(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Yes, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 static const u8 sText_Challenges_ShinyChance_8192[]   = _("8192");
@@ -2914,7 +2914,7 @@ static void DrawChoices_Features_ShinyChance(int selection, int y)
     }
 
     //DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    //DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    //DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }*/
 
 static void DrawChoices_Mode_Synchronize(int selection, int y)
@@ -2933,7 +2933,7 @@ static void DrawChoices_Mode_Synchronize(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Encounters_Vanilla_Long, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(1, sText_Encounters_Modern_Long, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(FONT_SMALL, sText_Encounters_Modern_Long, 198), y, styles[1], active);
 }
 
 static void DrawChoices_Mode_Mints(int selection, int y)
@@ -2954,7 +2954,7 @@ static void DrawChoices_Mode_Mints(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 static void DrawChoices_Mode_New_Citrus(int selection, int y)
@@ -2973,7 +2973,7 @@ static void DrawChoices_Mode_New_Citrus(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Encounters_Vanilla_Long, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(1, sText_Encounters_Modern_Long, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(FONT_SMALL, sText_Encounters_Modern_Long, 198), y, styles[1], active);
 }
 
 /*static void DrawChoices_Mode_Modern_Types(int selection, int y)
@@ -2992,7 +2992,7 @@ static void DrawChoices_Mode_New_Citrus(int selection, int y)
     }
 
     //DrawOptionMenuChoice(sText_Encounters_Vanilla_Long, 104, y, styles[0], active);
-    //DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(1, sText_Encounters_Modern_Long, 198), y, styles[1], active);
+    //DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(FONT_SMALL, sText_Encounters_Modern_Long, 198), y, styles[1], active);
 }*/
 
 static void DrawChoices_Mode_Fairy_Types(int selection, int y)
@@ -3011,7 +3011,7 @@ static void DrawChoices_Mode_Fairy_Types(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 /*static void DrawChoices_Mode_New_Stats(int selection, int y)
@@ -3030,7 +3030,7 @@ static void DrawChoices_Mode_Fairy_Types(int selection, int y)
     }
 
     //DrawOptionMenuChoice(sText_Encounters_Vanilla_Long, 104, y, styles[0], active);
-    //DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(1, sText_Encounters_Modern_Long, 198), y, styles[1], active);
+    //DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(FONT_SMALL, sText_Encounters_Modern_Long, 198), y, styles[1], active);
 }*/
 
 static void DrawChoices_Mode_Sturdy(int selection, int y)
@@ -3049,7 +3049,7 @@ static void DrawChoices_Mode_Sturdy(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Encounters_Vanilla_Long, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(1, sText_Encounters_Modern_Long, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(FONT_SMALL, sText_Encounters_Modern_Long, 198), y, styles[1], active);
 }
 
 static void DrawChoices_Mode_Modern_Moves(int selection, int y)
@@ -3068,7 +3068,7 @@ static void DrawChoices_Mode_Modern_Moves(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Encounters_Vanilla_Long, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(1, sText_Encounters_Modern_Long, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(FONT_SMALL, sText_Encounters_Modern_Long, 198), y, styles[1], active);
 }
 
 /*static void DrawChoices_Mode_New_Effectiveness(int selection, int y)
@@ -3087,7 +3087,7 @@ static void DrawChoices_Mode_Modern_Moves(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Encounters_Vanilla_Long, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(1, sText_Encounters_Modern_Long, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Encounters_Modern_Long, GetStringRightAlignXOffset(FONT_SMALL, sText_Encounters_Modern_Long, 198), y, styles[1], active);
 }*/
 
 static void DrawChoices_Mode_Legendary_Abilities(int selection, int y)
@@ -3106,7 +3106,7 @@ static void DrawChoices_Mode_Legendary_Abilities(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 /*static void DrawChoices_Mode_New_Legendaries(int selection, int y)
@@ -3127,7 +3127,7 @@ static void DrawChoices_Mode_Legendary_Abilities(int selection, int y)
     }
 
     //DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    //DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    //DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }*/
 
 static void DrawChoices_Challenges_LessEscapes(int selection, int y)
@@ -3146,7 +3146,7 @@ static void DrawChoices_Challenges_LessEscapes(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 static const u8 sText_Challenges_Expensive_Off[]   = _("NO");
@@ -3176,7 +3176,7 @@ static void DrawChoices_Difficulty_Escape_Rope_Dig(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Yes, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(1, sText_No, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(FONT_SMALL, sText_No, 198), y, styles[1], active);
 }
 
 static const u8 sText_Features_Frontier_Ban[]   = _("VETO");
@@ -3197,7 +3197,7 @@ static void DrawChoices_Features_FrontierBans(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Features_Frontier_Ban, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Features_Frontier_UnBan, GetStringRightAlignXOffset(1, sText_Features_Frontier_UnBan, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Features_Frontier_UnBan, GetStringRightAlignXOffset(FONT_SMALL, sText_Features_Frontier_UnBan, 198), y, styles[1], active);
 }
 
 /*static const u8 sText_Difficulty_HardExp_Enabled[]   = _("DEFAULT");
@@ -3218,7 +3218,7 @@ static void DrawChoices_Difficulty_HardExp(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Difficulty_HardExp_Enabled, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_Difficulty_HardExp_Disabled, GetStringRightAlignXOffset(1, sText_Difficulty_HardExp_Disabled, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_Difficulty_HardExp_Disabled, GetStringRightAlignXOffset(FONT_SMALL, sText_Difficulty_HardExp_Disabled, 198), y, styles[1], active);
 }*/
 
 static void DrawChoices_Features_Shiny_Colors(int selection, int y)
@@ -3237,7 +3237,7 @@ static void DrawChoices_Features_Shiny_Colors(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(FONT_SMALL, sText_On, 198), y, styles[1], active);
 }
 
 

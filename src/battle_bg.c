@@ -2125,7 +2125,9 @@ static void RichBuildShadowGfx(void)
         {
             s32 nx = x * 2 - 63;
             s32 ny = y * 2 - 31;
-            s32 d = (nx * nx * 100) / (56 * 56) + (ny * ny * 100) / (13 * 13);
+            // Elipse contenida bajo los pies (Gen 4): si es tan ancha
+            // como la plataforma, se lee como una segunda sombra.
+            s32 d = (nx * nx * 100) / (44 * 44) + (ny * ny * 100) / (11 * 11);
             u8 idx = (d <= 30) ? 7 : (d <= 62) ? 6 : (d <= 100) ? 5 : 0;
             u8 *byte = &sRichShadowGfx[((y / 8) * 8 + (x / 8)) * 32 + (y % 8) * 4 + (x % 8) / 2];
             if (x & 1)
@@ -2209,12 +2211,16 @@ static void RichUpdateShadows(struct Task *task)
     // nucleo (recarga tras reshow/fade), reponerla.
     if (sRichShadowPalNums[0] != 0xFF
         && gPlttBufferUnfaded[0x100 + sRichShadowPalNums[0] * 16 + 7]
-            != RichBlendToward(platformColor, sRichConfig->shadowDark, 11))
+            != RichBlendToward(platformColor, sRichConfig->shadowDark, 8))
         paletteChanged = TRUE;
-    if (paletteChanged || platformColor != sRichShadowPlatformColor)
+    // Durante una animacion la paleta del fondo puede estar alterada
+    // (monbg, flashes): no recolorear la sombra con ese color, que
+    // clarea/oscurece de golpe. Solo reponer si la hoja se recargo.
+    if ((paletteChanged || platformColor != sRichShadowPlatformColor)
+        && !gAnimScriptActive)
     {
-        // Terrestre: nucleo marcado pero con color; volador: mas ligera.
-        static const u8 amounts[2][3] = {{5, 8, 11}, {3, 5, 7}};
+        // Terrestre: nucleo con color sin llegar a mancha; volador: ligera.
+        static const u8 amounts[2][3] = {{4, 6, 8}, {2, 4, 5}};
         sRichShadowPlatformColor = platformColor;
         for (i = 0; i < 2; i++)
         {
@@ -2330,9 +2336,49 @@ static void RichUpdateShadows(struct Task *task)
         shadow->x2 = 0;
         shadow->y = ownY + ((oppY - ownY) * t) / 256;
         shadow->y2 = 0;
+        // Sin sombra hasta que el Pokemon esta fuera: durante la
+        // entrada el sprite del battler es el entrenador deslizandose
+        // y la sombra viajaba con el, sola sobre la plataforma, como
+        // una segunda sombra. La healthbox oculta y la animacion de
+        // la Poke Ball marcan ese tramo; el desplazamiento hacia
+        // fuera cubre la salida del entrenador y la entrada
+        // deslizandose del seguidor.
         shadow->invisible = !mon->inUse || mon->invisible
             || !IsBattlerSpritePresent(i)
-            || gBattleSpritesDataPtr->battlerData[i].behindSubstitute;
+            || gBattleSpritesDataPtr->battlerData[i].behindSubstitute
+            || gBattleSpritesDataPtr->healthBoxesData[i].ballAnimActive
+            || gSprites[gHealthboxSpriteIds[i]].invisible
+            || (GetBattlerSide(i) == B_SIDE_PLAYER
+                ? monX < ownX - 8 : monX > ownX + 8);
+    }
+}
+
+// Banda de foco cuantizada en pasos de 12 filas, sin degradado suave:
+// arboles/cielo lejanos oscuros, ambos Pokemon y plataformas limpios,
+// borde inferior oscuro y caja de texto intacta. Se rellena en cada
+// rearme: otra animacion pudo usar los buffers de scanline entre tanto.
+static void RichFillBandBuffers(void)
+{
+    s32 i, buf;
+    for (buf = 0; buf < 2; buf++)
+    {
+        for (i = 0; i < 160; i++)
+        {
+            u16 v = 0;
+            if (i < 12)
+                v = 4;
+            else if (i < 24)
+                v = 3;
+            else if (i < 36)
+                v = 2;
+            else if (i < 48)
+                v = 1;
+            else if (i >= 104 && i < 108)
+                v = 1;
+            else if (i >= 108 && i < 112)
+                v = 2;
+            gScanlineEffectRegBuffers[buf][i] = (v * sRichConfig->bandScale + 50) / 100;
+        }
     }
 }
 
@@ -2349,9 +2395,37 @@ static void Task_BattleRichBg(u8 taskId)
     }
     // La sombra sigue al Pokemon incluso dormidos (animaciones incluidas).
     RichUpdateShadows(task);
+    // La banda de foco NO se desarma al empezar una animacion: hacerlo
+    // aclaraba el fondo de golpe en cada ataque. Solo cede si la
+    // animacion se apropia del scanline (otro destino o parado) o del
+    // blending (BLDCNT distinto del nuestro o BLDY fijado por ella,
+    // p. ej. monbg/setalpha o el fondo negro de Sorpresa/Maldicion);
+    // al terminar, se rearma abajo y el fondo no cambia de brillo.
+    if (task->data[0]
+        && (gScanlineEffect.dmaDest != (void *)&REG_BLDY
+            || gScanlineEffect.state == 0))
+    {
+        // Scanline limpiado o tomado por otro (reshow, olas): no tocar
+        // registros ajenos, solo dar la banda por desarmada.
+        task->data[0] = 0;
+    }
+    else if (task->data[0] && (gAnimScriptActive || gPaletteFade.active)
+             && (GetGpuReg(REG_OFFSET_BLDCNT)
+                     != (BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN)
+                 || GetGpuReg(REG_OFFSET_BLDY) != 0))
+    {
+        gScanlineEffect.state = 3;
+        task->data[0] = 0;
+        // Devolver a la animacion su BLDY: el DMA de la banda lo
+        // estuvo sobrescribiendo por scanline hasta este frame.
+        if (GetGpuReg(REG_OFFSET_BLDY) != 0)
+            SetGpuReg(REG_OFFSET_BLDY, GetGpuReg(REG_OFFSET_BLDY));
+    }
     if (gAnimScriptActive || gPaletteFade.active)
     {
-        RichDisarm(task);
+        // Idle y deriva si ceden ante la animacion; la banda se queda.
+        RichRestoreIdle(task);
+        gBattleBgDriftX = 0;
         return;
     }
     task->data[1]++;
@@ -2363,6 +2437,8 @@ static void Task_BattleRichBg(u8 taskId)
         params.dmaControl = SCANLINE_EFFECT_DMACNT_16BIT;
         params.initState = 1;
         params.unused9 = 0;
+        RichFillBandBuffers();
+        SetGpuReg(REG_OFFSET_BLDY, 0);
         SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN);
         ScanlineEffect_SetParams(params);
         task->data[0] = 1;
@@ -2387,6 +2463,30 @@ static void Task_BattleRichBg(u8 taskId)
                 gPlttBufferFaded[idx] = gPlttBufferUnfaded[idx];
             }
         }
+    }
+
+    // Si una animacion restauro la paleta del fondo y se llevo el
+    // charco de luz, reponerlo (la banda ya no se desarma, asi que el
+    // rearme de arriba no siempre pasa por aqui tras un ataque).
+    if (task->data[0] && task->data[6] && sRichConfig->poolIdx[0] != 0xFF)
+    {
+        s32 j;
+        for (j = 0; j < 2; j++)
+        {
+            u16 idx = BG_PLTT_ID(2) + sRichConfig->poolIdx[j];
+            u16 want = RichBlendToward(task->data[4 + j],
+                                       sRichConfig->poolTarget[j],
+                                       sRichConfig->poolAmount);
+            if (gPlttBufferUnfaded[idx] != want)
+            {
+                gPlttBufferUnfaded[idx] = want;
+                gPlttBufferFaded[idx] = want;
+            }
+        }
+        // Y la banda sigue siendo nuestra fuera de animacion.
+        if (GetGpuReg(REG_OFFSET_BLDCNT)
+            != (BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN))
+            SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN);
     }
 
     // Deriva de camara +-1 px cuantizada por cuartos (128 frames por
@@ -2435,7 +2535,7 @@ static void Task_BattleRichBg(u8 taskId)
 
 void StartBattleRichBg(void)
 {
-    int i, buf, taskId;
+    int i, taskId;
     if (gSaveBlock2Ptr->optionsNewBackgrounds != 1
         || gBattleTerrain >= ARRAY_COUNT(sRichBgConfigs)
         || (gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_RECORDED_LINK
@@ -2450,29 +2550,7 @@ void StartBattleRichBg(void)
         sRichConfig = &sRichBgConfigGeneric;
     if (FindTaskIdByFunc(Task_BattleRichBg) != TASK_NONE)
         return;
-    // Banda de foco cuantizada en pasos de 12 filas, sin degradado suave:
-    // arboles/cielo lejanos oscuros, ambos Pokemon y plataformas limpios,
-    // borde inferior oscuro y caja de texto intacta.
-    for (buf = 0; buf < 2; buf++)
-    {
-        for (i = 0; i < 160; i++)
-        {
-            u16 v = 0;
-            if (i < 12)
-                v = 4;
-            else if (i < 24)
-                v = 3;
-            else if (i < 36)
-                v = 2;
-            else if (i < 48)
-                v = 1;
-            else if (i >= 104 && i < 108)
-                v = 1;
-            else if (i >= 108 && i < 112)
-                v = 2;
-            gScanlineEffectRegBuffers[buf][i] = (v * sRichConfig->bandScale + 50) / 100;
-        }
-    }
+    RichFillBandBuffers();
     gBattleBgDriftX = 0;
     taskId = CreateTask(Task_BattleRichBg, 0);
     gTasks[taskId].data[2] = -1;
