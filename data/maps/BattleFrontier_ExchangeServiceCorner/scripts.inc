@@ -649,107 +649,107 @@ BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
 	.string "giving you more and more Battle Points.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TreeckoDollDesc::
-	.string "A TREECKO DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO TREECKO.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TorchicDollDesc::
-	.string "A TORCHIC DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO TORCHIC.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MudkipDollDesc::
-	.string "A MUDKIP DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO MUDKIP.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
-	.string "A TOGEPI DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO TOGEPI.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
-	.string "A MEOWTH DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO MEOWTH.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
-	.string "A CLEFAIRY DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO CLEFAIRY.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
-	.string "A DITTO DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO DITTO.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
-	.string "A CYNDAQUIL DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO CYNDAQUIL.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
-	.string "A CHIKORITA DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO CHIKORITA.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
-	.string "A TOTODILE DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO TOTODILE.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
-	.string "A large DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO grande.\n"
+	.string "Ponlo en una alfombra o mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
-	.string "Raises the stat ATTACK of one\n"
+	.string "Sube el ATAQUE de un\n"
 	.string "POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
-	.string "Raises the stat SP. ATK of one\n"
+	.string "Sube el AT. ESP. de un\n"
 	.string "POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
-	.string "Raises the stat DEFENSE of one\n"
+	.string "Sube la DEFENSA de un\n"
 	.string "POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
-	.string "Raises the stat SP. DEF of one\n"
+	.string "Sube la DEF. ESP. de un\n"
 	.string "POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
-	.string "Raises the stat SPEED of one\n"
+	.string "Sube la VELOCIDAD de un\n"
 	.string "POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "Raises the HP of one POKéMON.$"
+	.string "Sube los PS de un POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
-	.string "A hold item that gradually restores\n"
-	.string "HP in battle.$"
+	.string "Objeto equipado que restaura\n"
+	.string "PS poco a poco en combate.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc::
-	.string "A hold item that restores any\n"
-	.string "lowered stat.$"
+	.string "Objeto equipado que restaura\n"
+	.string "cualquier característica bajada.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
-	.string "A hold item that occasionally allows\n"
-	.string "the first strike.$"
+	.string "Objeto equipado que a veces\n"
+	.string "permite atacar primero.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
-	.string "A hold item that snaps POKéMON out\n"
-	.string "of infatuation.$"
+	.string "Objeto equipado que cura el\n"
+	.string "enamoramiento.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::
-	.string "A hold item that casts a glare to\n"
-	.string "reduce accuracy.$"
+	.string "Objeto equipado que deslumbra\n"
+	.string "y baja la precisión.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc::
-	.string "Raises a move's power, but permits\n"
-	.string "only that move.$"
+	.string "Sube la potencia de un movimiento,\n"
+	.string "pero solo permite usar ese.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc::
-	.string "A hold item that may cause flinching\n"
-	.string "when the foe is hit.$"
+	.string "Objeto equipado que puede amedrentar\n"
+	.string "al rival al golpearlo.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
-	.string "A hold item that occasionally\n"
-	.string "prevents fainting.$"
+	.string "Objeto equipado que a veces\n"
+	.string "evita el debilitamiento.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
-	.string "A hold item that raises the\n"
-	.string "critical-hit rate.$"
+	.string "Objeto equipado que sube la\n"
+	.string "probabilidad de crítico.$"
 
 EventScript_DoWonderTrade::
 	goto_if_set FLAG_UNLIMITIED_WONDERTRADE, EventScript_DoWonderTradeStartNoLimit

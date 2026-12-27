@@ -12,7 +12,7 @@ EventTicket_Text_BrineyHoldOnASecond:
 	.string "alguien a quien tanto le debo?$"
 
 EventTicket_Text_BrineyLetsSail:
-	.string "{PLAYER}{KUN}, lo siento\n"
+	.string "{PLAYER}, lo siento\n"
 	.string "muchísimo.\p"
 	.string "Viniste a pedirme ayuda y casi te\n"
 	.string "damos la espalda.\p"

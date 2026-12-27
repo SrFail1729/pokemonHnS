@@ -1,16 +1,16 @@
 gBirchDexRatingText_GoFindMrPokemon::
-	.string "PROF. ELM: ¡Ah, {PLAYER}{KUN}!\p"
+	.string "PROF. ELM: ¡Ah, {PLAYER}!\p"
 	.string "¿Has encontrado ya la casa del\n"
 	.string "SR. POKéMON? Está en la RUTA 30,\p"
 	.string "¡no tiene pérdida!$"
 
 gBirchDexRatingText_Robbery::
-	.string "PROF. ELM: ¡{PLAYER}{KUN}!\p"
+	.string "PROF. ELM: ¡{PLAYER}!\p"
 	.string "¡Ven rápido! ¡Ha pasado algo\n"
 	.string "horrible!$"
 
 gBirchDexRatingText_AreYouCurious::
-	.string "PROF. ELM: ¡Ah, {PLAYER}{KUN}!\p"
+	.string "PROF. ELM: ¡Ah, {PLAYER}!\p"
 	.string "¿Tienes curiosidad por saber cómo\n"
 	.string "va tu POKéDEX?$"
 

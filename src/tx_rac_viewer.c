@@ -196,7 +196,7 @@ static const u8 sText_Nuz_Mode_Off[]        = _("NO");
 static const u8 sText_Nuz_Mode_Easy[]       = _("FÁCIL");
 static const u8 sText_Nuz_Mode_Standard[]   = _("NORMAL");
 static const u8 sText_Nuz_Mode_Hardcore[]   = _("DIFÍCIL");
-static const u8 sText_Nuz_Fainting_Cemetery[]   = _("CEMENTERIO");
+static const u8 sText_Nuz_Fainting_Cemetery[]   = _("CEMENTER.");
 static const u8 sText_Nuz_Fainting_Release[]    = _("LIBERAR");
 
 // Party Limit: OFF,5,4,3,2,1

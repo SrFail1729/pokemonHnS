@@ -224,7 +224,7 @@ gText_ApprenticeLevelModeThanks3::
 	.string "tiempo a alguien como yo.$"
 
 gText_ApprenticePleaseTeach4::
-	.string "¡Oh! Eres {PLAYER}{KUN},\n"
+	.string "¡Oh! Eres {PLAYER},\n"
 	.string "¿verdad?\p"
 	.string "¡He oído que eres duro con los\n"
 	.string "POKéMON!\p"
@@ -249,19 +249,19 @@ gText_ApprenticeWhichLevelMode4::
 	.string "¿Sabes que la TORRE BATALLA tiene\n"
 	.string "salas NORMAL y DIFÍCIL?\p"
 	.string "¿Cuál crees que sería buena para\n"
-	.string "mí, {PLAYER}{KUN}?$"
+	.string "mí, {PLAYER}?$"
 
 gText_ApprenticeLevelModeThanks4::
 	.string "Vale, ¿{STR_VAR_1} es adecuado para\n"
 	.string "mí? ¡Gracias!\p"
 	.string "Sabiendo que tú tomaste la\n"
-	.string "decisión, {PLAYER}{KUN}, no me\l"
+	.string "decisión, {PLAYER}, no me\l"
 	.string "disgustará tanto si pierdo.\p"
 	.string "Vale, te pediré consejo otra vez.\n"
 	.string "¡Adiós!$"
 
 gText_ApprenticePleaseTeach5::
-	.string "¡Oh, hola! ¡{PLAYER}{KUN}! Te\n"
+	.string "¡Oh, hola! ¡{PLAYER}! Te\n"
 	.string "conozco porque eres famoso.\l"
 	.string "¡Llámame {STR_VAR_1}! ¡Encantado de\l"
 	.string "conocerte!\p"
@@ -277,14 +277,14 @@ gText_ApprenticePleaseTeach5::
 	.string "¡Así que tengo una proposición!\p"
 	.string "Debe de haber una razón por la que\n"
 	.string "nos conocimos. Así que,\l"
-	.string "{PLAYER}{KUN}, ¿qué tal si\l"
+	.string "{PLAYER}, ¿qué tal si\l"
 	.string "compartes tu sabiduría conmigo de\l"
 	.string "vez en cuando?$"
 
 gText_ApprenticeRejectTeaching5::
 	.string "Oh, pero ¿por favor? ¡Un tipo como\n"
 	.string "yo necesita a alguien como tú,\l"
-	.string "{PLAYER}{KUN}!\p"
+	.string "{PLAYER}!\p"
 	.string "¡Sinceramente, necesito tu\n"
 	.string "consejo!$"
 
@@ -427,7 +427,7 @@ gText_ApprenticeLevelModeThanks8::
 
 gText_ApprenticePleaseTeach9::
 	.string "¡Guau! ¿Podrías ser…? ¿Podrías\n"
-	.string "ser… {PLAYER}{KUN}? ¿Ese\l"
+	.string "ser… {PLAYER}? ¿Ese\l"
 	.string "ENTRENADOR fuerte y famoso? Bueno,\l"
 	.string "hola, ¡qué suerte la mía!\p"
 	.string "Hola, ¡me llamo {STR_VAR_1}!\p"
@@ -435,9 +435,9 @@ gText_ApprenticePleaseTeach9::
 	.string "POKéMON.\p"
 	.string "¡Y con una sincronización\n"
 	.string "impecable, llegaste tú,\l"
-	.string "{PLAYER}{KUN}!\p"
+	.string "{PLAYER}!\p"
 	.string "Así que, ¡eso es,\n"
-	.string "{PLAYER}{KUN}! ¡Déjame ser tu\l"
+	.string "{PLAYER}! ¡Déjame ser tu\l"
 	.string "aprendiz!$"
 
 gText_ApprenticeRejectTeaching9::
@@ -461,7 +461,7 @@ gText_ApprenticeLevelModeThanks9::
 	.string "¡Adiós!$"
 
 gText_ApprenticePleaseTeach10::
-	.string "Oh, oye, {PLAYER}{KUN},\n"
+	.string "Oh, oye, {PLAYER},\n"
 	.string "¿verdad? ¡La policía te estaba\l"
 	.string "buscando!\p"
 	.string "… … … ¡Por supuesto que miento!\p"
@@ -507,7 +507,7 @@ gText_ApprenticePleaseTeach11::
 	.string "soy yo!\p"
 	.string "Tu turno ahora, cuéntame un poco\n"
 	.string "de ti, ¡inténtalo!\p"
-	.string "Ajá, ajá. {PLAYER}{KUN} es tu\n"
+	.string "Ajá, ajá. {PLAYER} es tu\n"
 	.string "nombre, ¡y POKéMON es tu juego!\p"
 	.string "Y estás en una edad delicada en la\n"
 	.string "que todo el mundo es tu escenario.\p"
@@ -590,7 +590,7 @@ gText_ApprenticePleaseTeach13::
 	.string "aguantar el abuso…\p"
 	.string "Decidí que combatiré con POKéMON y\n"
 	.string "me endureceré.\p"
-	.string "Eres {PLAYER}{KUN}, ¿verdad?\n"
+	.string "Eres {PLAYER}, ¿verdad?\n"
 	.string "¿El CAMPEÓN de la LIGA POKéMON?\p"
 	.string "Escucha, ¿puedes darme consejo?$"
 
@@ -615,7 +615,7 @@ gText_ApprenticeLevelModeThanks13::
 	.string "mentor!$"
 
 gText_ApprenticePleaseTeach14::
-	.string "Ehm… Ehm… ¿{PLAYER}{KUN}…?\p"
+	.string "Ehm… Ehm… ¿{PLAYER}…?\p"
 	.string "Por favor, no me mires así. Me\n"
 	.string "estás haciendo sentir muy\l"
 	.string "cohibido.\p"
@@ -625,7 +625,7 @@ gText_ApprenticePleaseTeach14::
 	.string "cosas así.\p"
 	.string "Me da aún más vergüenza admitir\n"
 	.string "que me interesa el FRENTE BATALLA.\p"
-	.string "{PLAYER}{KUN}, tienes\n"
+	.string "{PLAYER}, tienes\n"
 	.string "reputación de ENTRENADOR duro…\p"
 	.string "Me cuesta decir esto, pero quiero\n"
 	.string "preguntar algo.\p"
@@ -651,12 +651,12 @@ gText_ApprenticeLevelModeThanks14::
 	.string "¡Oh… vale! Lo intentaré.\p"
 	.string "Espero poder hacer un desafío\n"
 	.string "valiente sin ponerme muy nervioso…\p"
-	.string "Gracias, {PLAYER}{KUN}. Si nos\n"
+	.string "Gracias, {PLAYER}. Si nos\n"
 	.string "volvemos a ver, espero que seas\l"
 	.string "igual de servicial.$"
 
 gText_ApprenticePleaseTeach15::
-	.string "Mmm. Pareces ser {PLAYER}{KUN}…\n"
+	.string "Mmm. Pareces ser {PLAYER}…\n"
 	.string "Pero ¿eres realmente real?\p"
 	.string "Puedes llamarme {STR_VAR_1}.\p"
 	.string "He estado jugando con la idea de\n"
@@ -664,7 +664,7 @@ gText_ApprenticePleaseTeach15::
 	.string "fuerte.\p"
 	.string "Así que debo decir que tengo\n"
 	.string "suerte de que hayas aparecido.\l"
-	.string "…Realmente eres {PLAYER}{KUN},\l"
+	.string "…Realmente eres {PLAYER},\l"
 	.string "¿sí?\p"
 	.string "No, no, si eres real, está bien.\n"
 	.string "Solo quiero que me reconozcas como\l"
@@ -829,7 +829,7 @@ gText_ApprenticeItemAlreadyRecommended3::
 	.string "nada?$"
 
 gText_ApprenticeWhatHeldItem4::
-	.string "Oh, {PLAYER}{KUN}. Hay algo que\n"
+	.string "Oh, {PLAYER}. Hay algo que\n"
 	.string "quería preguntarte.\p"
 	.string "¿Sabes cómo decidiste qué POKéMON\n"
 	.string "debería tener para mí?\p"
@@ -849,7 +849,7 @@ gText_ApprenticeThanksNoHeldItem4::
 	.string "Si crees que eso es lo mejor, haré\n"
 	.string "eso.\p"
 	.string "Sabiendo que tú tomaste la\n"
-	.string "decisión, {PLAYER}{KUN}, no me\l"
+	.string "decisión, {PLAYER}, no me\l"
 	.string "disgustará tanto si pierdo.\p"
 	.string "Vale, te pediré consejo otra vez.\n"
 	.string "¡Adiós!$"
@@ -858,7 +858,7 @@ gText_ApprenticeThanksHeldItem4::
 	.string "El objeto {STR_VAR_1}, ¿eh? No está\n"
 	.string "mal. ¡Lo usaré!\p"
 	.string "Sabiendo que tú tomaste la\n"
-	.string "decisión, {PLAYER}{KUN}, no me\l"
+	.string "decisión, {PLAYER}, no me\l"
 	.string "disgustará tanto si pierdo.\p"
 	.string "Vale, te pediré consejo otra vez.\n"
 	.string "¡Adiós!$"
@@ -871,7 +871,7 @@ gText_ApprenticeItemAlreadyRecommended4::
 	.string "con las manos vacías?$"
 
 gText_ApprenticeWhatHeldItem5::
-	.string "¡Yo, {PLAYER}{KUN}!\p"
+	.string "¡Yo, {PLAYER}!\p"
 	.string "Ambos estamos ocupados, ¡pero\n"
 	.string "parece que nos encontramos a\l"
 	.string "menudo de todos modos!\p"
@@ -1022,7 +1022,7 @@ gText_ApprenticeItemAlreadyRecommended8::
 
 gText_ApprenticeWhatHeldItem9::
 	.string "¡Hola! ¡Mi maestro,\n"
-	.string "{PLAYER}{KUN}!\p"
+	.string "{PLAYER}!\p"
 	.string "Quiero pedirte consejo sobre\n"
 	.string "herramientas POKéMON.\p"
 	.string "¿Qué crees que sería bueno para\n"
@@ -1053,7 +1053,7 @@ gText_ApprenticeItemAlreadyRecommended9::
 	.string "sin llevar ningún objeto?$"
 
 gText_ApprenticeWhatHeldItem10::
-	.string "{PLAYER}{KUN}, ¡ha pasado algo\n"
+	.string "{PLAYER}, ¡ha pasado algo\n"
 	.string "increíble!\p"
 	.string "Me desperté esta mañana, ¡y mi\n"
 	.string "POKéMON tenía 10 PEPITAS!\p"
@@ -1178,7 +1178,7 @@ gText_ApprenticeItemAlreadyRecommended12::
 	.string "necesita llevar nada?$"
 
 gText_ApprenticeWhatHeldItem13::
-	.string "¡Gua! ¡Ay! {PLAYER}{KUN},\n"
+	.string "¡Gua! ¡Ay! {PLAYER},\n"
 	.string "¡tengo el brazo roto! ¡No lo\l"
 	.string "toques, por favor!\p"
 	.string "Debí de rompérmelo mientras\n"
@@ -1187,7 +1187,7 @@ gText_ApprenticeWhatHeldItem13::
 	.string "POKéMON.\p"
 	.string "Así que, estando las cosas así,\n"
 	.string "necesito que decidas por mí.\p"
-	.string "{PLAYER}{KUN}, ¿qué crees que\n"
+	.string "{PLAYER}, ¿qué crees que\n"
 	.string "sería bueno para que llevara mi\l"
 	.string "{STR_VAR_1}?$"
 
@@ -1221,7 +1221,7 @@ gText_ApprenticeItemAlreadyRecommended13::
 	.string "tiene que llevar nada?$"
 
 gText_ApprenticeWhatHeldItem14::
-	.string "Ehm… Ehm… {PLAYER}{KUN}…\p"
+	.string "Ehm… Ehm… {PLAYER}…\p"
 	.string "Por favor, no me mires así. Mis\n"
 	.string "POKéMON no tienen nada.\p"
 	.string "Yo… me da mucha vergüenza esto,\n"
@@ -1230,7 +1230,7 @@ gText_ApprenticeWhatHeldItem14::
 	.string "No puedo decidir qué objeto\n"
 	.string "equipado haría fuerte a mi\l"
 	.string "{STR_VAR_1}.\p"
-	.string "{PLAYER}{KUN}, ¿qué crees que\n"
+	.string "{PLAYER}, ¿qué crees que\n"
 	.string "sería bueno?$"
 
 gText_ApprenticeHoldNothing14::
@@ -1242,7 +1242,7 @@ gText_ApprenticeThanksNoHeldItem14::
 	.string "¡Oh… vale! Iré sin un objeto.\p"
 	.string "Esto pone de los nervios, sin\n"
 	.string "embargo. ¿No sería demasiado guay?\p"
-	.string "Gracias, {PLAYER}{KUN}. Si nos\n"
+	.string "Gracias, {PLAYER}. Si nos\n"
 	.string "volvemos a ver, espero que seas\l"
 	.string "igual de servicial.$"
 
@@ -1250,7 +1250,7 @@ gText_ApprenticeThanksHeldItem14::
 	.string "¡Oh… vale! Iré con ese {STR_VAR_1}.\p"
 	.string "Esto pone de los nervios, sin\n"
 	.string "embargo. ¿No sería demasiado guay?\p"
-	.string "Gracias, {PLAYER}{KUN}. Si nos\n"
+	.string "Gracias, {PLAYER}. Si nos\n"
 	.string "volvemos a ver, espero que seas\l"
 	.string "igual de servicial.$"
 
@@ -1264,7 +1264,7 @@ gText_ApprenticeItemAlreadyRecommended14::
 	.string "objeto?$"
 
 gText_ApprenticeWhatHeldItem15::
-	.string "Mmm. Pareces ser {PLAYER}{KUN}…\n"
+	.string "Mmm. Pareces ser {PLAYER}…\n"
 	.string "Pero ¿eres realmente? ¿Quizá eres\l"
 	.string "un gemelo?\p"
 	.string "Oh, no, no, no, ¡no te preocupes!\n"
@@ -1369,7 +1369,7 @@ gText_ApprenticeMonFirstThanks3::
 	.string "incluso hables conmigo… ¡Gracias!$"
 
 gText_ApprenticeWhichMonFirst4::
-	.string "¡Oh, {PLAYER}{KUN}! ¡Soy yo! Me\n"
+	.string "¡Oh, {PLAYER}! ¡Soy yo! Me\n"
 	.string "alegro mucho de verte porque tengo\l"
 	.string "este problemilla.\p"
 	.string "No puedo decidir cómo deberían\n"
@@ -1383,14 +1383,14 @@ gText_ApprenticeWhichMonFirst4::
 gText_ApprenticeMonFirstThanks4::
 	.string "¿Mi {STR_VAR_1}? ¡Eso es genial!\p"
 	.string "Sabiendo que tú tomaste la\n"
-	.string "decisión, {PLAYER}{KUN}, no me\l"
+	.string "decisión, {PLAYER}, no me\l"
 	.string "disgustará tanto si pierdo.\p"
 	.string "Vale, te pediré consejo otra vez.\n"
 	.string "¡Adiós!$"
 
 gText_ApprenticeWhichMonFirst5::
 	.string "¡Hola, mi maestro\n"
-	.string "{PLAYER}{KUN}! ¡Hoy estoy\l"
+	.string "{PLAYER}! ¡Hoy estoy\l"
 	.string "ocupado otra vez!\p"
 	.string "Tengo que ir en bici, de compras y\n"
 	.string "tararear.\p"
@@ -1472,14 +1472,14 @@ gText_ApprenticeMonFirstThanks8::
 
 gText_ApprenticeWhichMonFirst9::
 	.string "¡Hola, hola! ¡Mi mentor,\n"
-	.string "{PLAYER}{KUN}! ¡Dame tu sabio\l"
+	.string "{PLAYER}! ¡Dame tu sabio\l"
 	.string "consejo hoy!\p"
 	.string "Verás, reuní un equipo de tres\n"
 	.string "POKéMON. Hasta ahí todo bien.\p"
 	.string "Pero el orden de combate del\n"
 	.string "equipo aún no está decidido.\p"
 	.string "Aquí es donde entras tú,\n"
-	.string "{PLAYER}{KUN}. ¡Tú decides qué\l"
+	.string "{PLAYER}. ¡Tú decides qué\l"
 	.string "POKéMON abre!\p"
 	.string "No seas tímido ahora. ¡Soltémoslo!$"
 
@@ -1491,7 +1491,7 @@ gText_ApprenticeMonFirstThanks9::
 	.string "¡Adiós!$"
 
 gText_ApprenticeWhichMonFirst10::
-	.string "{PLAYER}{KUN}, ¡escucha! ¡Es\n"
+	.string "{PLAYER}, ¡escucha! ¡Es\n"
 	.string "una crisis!\p"
 	.string "¡Mis POKéMON, los tres, entran en\n"
 	.string "combate a la vez!\p"
@@ -1550,7 +1550,7 @@ gText_ApprenticeMonFirstThanks12::
 	.string "inteligente amigo!$"
 
 gText_ApprenticeWhichMonFirst13::
-	.string "…Uf… ay… {PLAYER}{KUN}… Me\n"
+	.string "…Uf… ay… {PLAYER}… Me\n"
 	.string "duele el estómago de repente…\p"
 	.string "…Ya está mejor ahora…\p"
 	.string "Debí de preocuparme hasta enfermar\n"
@@ -1558,7 +1558,7 @@ gText_ApprenticeWhichMonFirst13::
 	.string "alinear mi pandilla de POKéMON.\p"
 	.string "Así que, estando las cosas así,\n"
 	.string "necesito que decidas por mí.\p"
-	.string "{PLAYER}{KUN}, ¿cuál de mis\n"
+	.string "{PLAYER}, ¿cuál de mis\n"
 	.string "POKéMON debería ir primero? Para\l"
 	.string "que gane, quiero decir.$"
 
@@ -1570,7 +1570,7 @@ gText_ApprenticeMonFirstThanks13::
 	.string "ayuda así.$"
 
 gText_ApprenticeWhichMonFirst14::
-	.string "Ehm… Ehm… ¿{PLAYER}{KUN}?\p"
+	.string "Ehm… Ehm… ¿{PLAYER}?\p"
 	.string "Por favor, no me mires así. Me\n"
 	.string "estás haciendo sentir muy\l"
 	.string "nervioso.\p"
@@ -1587,12 +1587,12 @@ gText_ApprenticeMonFirstThanks14::
 	.string "¡Oh… vale! Abriré con mi {STR_VAR_1}.\p"
 	.string "Espero poder hacerlo lo mejor que\n"
 	.string "pueda sin ponerme muy nervioso.\p"
-	.string "Gracias, {PLAYER}{KUN}. Si nos\n"
+	.string "Gracias, {PLAYER}. Si nos\n"
 	.string "volvemos a ver, espero que seas\l"
 	.string "igual de servicial.$"
 
 gText_ApprenticeWhichMonFirst15::
-	.string "Mmm. Pareces ser {PLAYER}{KUN}…\n"
+	.string "Mmm. Pareces ser {PLAYER}…\n"
 	.string "Pero ¿eres realmente? ¿Quizá eres\l"
 	.string "un imitador astuto?\p"
 	.string "Oh, no, no, no, ¡no te preocupes!\n"
@@ -1689,7 +1689,7 @@ gText_ApprenticeMonThanks3::
 	.string "¡Gracias!$"
 
 gText_ApprenticeWhichMon4::
-	.string "¡Oh, {PLAYER}{KUN}! ¡Me alegro\n"
+	.string "¡Oh, {PLAYER}! ¡Me alegro\n"
 	.string "mucho de verte! ¡Estaba a punto de\l"
 	.string "ir a buscarte!\p"
 	.string "¿Puedes decidir qué tipo de\n"
@@ -1701,13 +1701,13 @@ gText_ApprenticeWhichMon4::
 gText_ApprenticeMonThanks4::
 	.string "¿{STR_VAR_1}? ¡Eso es genial!\p"
 	.string "Sabiendo que tú tomaste la\n"
-	.string "decisión, {PLAYER}{KUN}, no me\l"
+	.string "decisión, {PLAYER}, no me\l"
 	.string "disgustará tanto si pierdo.\p"
 	.string "Vale, te pediré consejo otra vez.\n"
 	.string "¡Adiós!$"
 
 gText_ApprenticeWhichMon5::
-	.string "¡Si no es {PLAYER}{KUN}! ¿Cómo\n"
+	.string "¡Si no es {PLAYER}! ¿Cómo\n"
 	.string "va? ¡Estoy ocupado otra vez, como\l"
 	.string "siempre!\p"
 	.string "Quiero hacerlo bien con los\n"
@@ -1716,7 +1716,7 @@ gText_ApprenticeWhichMon5::
 	.string "¿Sabes cómo {STR_VAR_1} parecen\n"
 	.string "fuertes? Pero {STR_VAR_2} son\l"
 	.string "difíciles de ignorar.\p"
-	.string "{PLAYER}{KUN}, ¡dame un poco de\n"
+	.string "{PLAYER}, ¡dame un poco de\n"
 	.string "tu buen consejo! ¿Cuál sería bueno\l"
 	.string "para mí?$"
 
@@ -1790,7 +1790,7 @@ gText_ApprenticeMonThanks8::
 
 gText_ApprenticeWhichMon9::
 	.string "¡Oye, oye! ¡Mi mentor,\n"
-	.string "{PLAYER}{KUN}!\p"
+	.string "{PLAYER}!\p"
 	.string "Hola, ¡te he estado buscando para\n"
 	.string "un poco más de tu sabio consejo!\p"
 	.string "¿Qué tipo de POKéMON sería\n"
@@ -1805,7 +1805,7 @@ gText_ApprenticeMonThanks9::
 	.string "¡Adiós!$"
 
 gText_ApprenticeWhichMon10::
-	.string "{PLAYER}{KUN}, ¡escucha!\n"
+	.string "{PLAYER}, ¡escucha!\n"
 	.string "¡Grandes noticias! ¡Atrapé un\l"
 	.string "POKéMON espejismo!\p"
 	.string "¡Por supuesto que miento!\n"
@@ -1866,14 +1866,14 @@ gText_ApprenticeMonThanks12::
 	.string "inteligente amigo!$"
 
 gText_ApprenticeWhichMon13::
-	.string "Oh, hola, {PLAYER}{KUN}… Tengo\n"
+	.string "Oh, hola, {PLAYER}… Tengo\n"
 	.string "este horrible dolor de cabeza…\p"
 	.string "Debí de preocuparme demasiado por\n"
 	.string "el tipo de POKéMON que debería\l"
 	.string "criar.\p"
 	.string "Así que, estando las cosas así,\n"
 	.string "necesito que decidas por mí.\p"
-	.string "{PLAYER}{KUN}, si tuviera que\n"
+	.string "{PLAYER}, si tuviera que\n"
 	.string "elegir entre los POKéMON {STR_VAR_1}\l"
 	.string "y {STR_VAR_2}, ¿cuál debería ser?$"
 
@@ -1884,7 +1884,7 @@ gText_ApprenticeMonThanks13::
 	.string "ayuda así.$"
 
 gText_ApprenticeWhichMon14::
-	.string "Ehm… Ehm… ¿{PLAYER}{KUN}…?\p"
+	.string "Ehm… Ehm… ¿{PLAYER}…?\p"
 	.string "Por favor, no me mires así. Me\n"
 	.string "estoy poniendo muy nervioso… Yo…\l"
 	.string "necesito tu consejo.\p"
@@ -1898,12 +1898,12 @@ gText_ApprenticeMonThanks14::
 	.string "un {STR_VAR_1}.\p"
 	.string "Espero poder hacerlo lo mejor que\n"
 	.string "pueda sin ponerme muy nervioso.\p"
-	.string "Gracias, {PLAYER}{KUN}. Si nos\n"
+	.string "Gracias, {PLAYER}. Si nos\n"
 	.string "volvemos a ver, espero que seas\l"
 	.string "igual de servicial.$"
 
 gText_ApprenticeWhichMon15::
-	.string "Mmm. Pareces ser {PLAYER}{KUN}…\n"
+	.string "Mmm. Pareces ser {PLAYER}…\n"
 	.string "Pero ¿eres realmente real?\p"
 	.string "No, no, si eres real, está bien.\n"
 	.string "Por cierto, me gustaría obtener tu\l"
@@ -1995,7 +1995,7 @@ gText_ApprenticeMoveThanks3::
 	.string "¡Gracias!$"
 
 gText_ApprenticeWhichMove4::
-	.string "¡Oh, {PLAYER}{KUN}! ¡Yo también\n"
+	.string "¡Oh, {PLAYER}! ¡Yo también\n"
 	.string "esperaba verte!\p"
 	.string "Me preguntaba qué movimiento sería\n"
 	.string "adecuado para mi {STR_VAR_1}.\p"
@@ -2008,7 +2008,7 @@ gText_ApprenticeWhichMove4::
 gText_ApprenticeMoveThanks4::
 	.string "¿{STR_VAR_1}? ¡Eso es genial!\p"
 	.string "Sabiendo que tú tomaste la\n"
-	.string "decisión, {PLAYER}{KUN}, no me\l"
+	.string "decisión, {PLAYER}, no me\l"
 	.string "disgustará tanto si pierdo.\p"
 	.string "Vale, te pediré consejo otra vez.\n"
 	.string "¡Adiós!$"
@@ -2016,7 +2016,7 @@ gText_ApprenticeMoveThanks4::
 gText_ApprenticeWhichMove5::
 	.string "¿Cómo pueden estar las cosas tan\n"
 	.string "ocupadas? Oye, ¡si no es\l"
-	.string "{PLAYER}{KUN}! ¿Cómo va?\p"
+	.string "{PLAYER}! ¿Cómo va?\p"
 	.string "¡Desde que me levanté esta mañana,\n"
 	.string "he hecho mi footing, natación y\l"
 	.string "cocina!\p"
@@ -2027,7 +2027,7 @@ gText_ApprenticeWhichMove5::
 	.string "{STR_VAR_1}!\p"
 	.string "{STR_VAR_2} se ve bien, ¿eh? Pero\n"
 	.string "{STR_VAR_3} también es decente.\p"
-	.string "{PLAYER}{KUN}, ¡dame un poco de\n"
+	.string "{PLAYER}, ¡dame un poco de\n"
 	.string "tu buen consejo! ¿Qué movimiento\l"
 	.string "sería bueno para mí?$"
 
@@ -2093,7 +2093,7 @@ gText_ApprenticeMoveThanks8::
 	.string "enseñarme más en otra ocasión.$"
 
 gText_ApprenticeWhichMove9::
-	.string "¡Hola, {PLAYER}{KUN}, bueno!\n"
+	.string "¡Hola, {PLAYER}, bueno!\n"
 	.string "¡Espero un poco más de tu sabio\l"
 	.string "consejo hoy!\p"
 	.string "¿Cuál sería el mejor movimiento\n"
@@ -2109,7 +2109,7 @@ gText_ApprenticeMoveThanks9::
 	.string "¡Adiós!$"
 
 gText_ApprenticeWhichMove10::
-	.string "{PLAYER}{KUN}, ¡es\n"
+	.string "{PLAYER}, ¡es\n"
 	.string "completamente salvaje!\p"
 	.string "¡Mi POKéMON! ¡Aprendió seis\n"
 	.string "movimientos!\p"
@@ -2175,14 +2175,14 @@ gText_ApprenticeMoveThanks12::
 
 gText_ApprenticeWhichMove13::
 	.string "¡Gajac! ¡Gaaah! Oh,\n"
-	.string "{PLAYER}{KUN}… Tengo este\l"
+	.string "{PLAYER}… Tengo este\l"
 	.string "horrible resfriado, sí…\p"
 	.string "Quiero elegir un movimiento para\n"
 	.string "mi POKéMON, pero no estoy para\l"
 	.string "ello…\p"
 	.string "Así que, estando las cosas así,\n"
 	.string "necesito que decidas por mí.\p"
-	.string "{PLAYER}{KUN}, si tuviera que\n"
+	.string "{PLAYER}, si tuviera que\n"
 	.string "elegir entre {STR_VAR_2} y {STR_VAR_3}\l"
 	.string "para mi {STR_VAR_1}, ¿cuál sería?$"
 
@@ -2193,7 +2193,7 @@ gText_ApprenticeMoveThanks13::
 	.string "ayuda así.$"
 
 gText_ApprenticeWhichMove14::
-	.string "Ehm… Ehm… ¿{PLAYER}{KUN}…?\p"
+	.string "Ehm… Ehm… ¿{PLAYER}…?\p"
 	.string "Por favor, no me mires así. Me\n"
 	.string "estoy poniendo muy nervioso… Yo…\l"
 	.string "necesito tu consejo.\p"
@@ -2209,12 +2209,12 @@ gText_ApprenticeMoveThanks14::
 	.string "Espero poder enseñar ese\n"
 	.string "movimiento… Esto pone de los\l"
 	.string "nervios…\p"
-	.string "Gracias, {PLAYER}{KUN}. Si nos\n"
+	.string "Gracias, {PLAYER}. Si nos\n"
 	.string "volvemos a ver, espero que seas\l"
 	.string "igual de servicial.$"
 
 gText_ApprenticeWhichMove15::
-	.string "Mmm. Pareces ser {PLAYER}{KUN}…\n"
+	.string "Mmm. Pareces ser {PLAYER}…\n"
 	.string "Pero ¿eres realmente real?\p"
 	.string "¿Quizá eres uno de esos imitadores\n"
 	.string "populares?\p"
@@ -2329,7 +2329,7 @@ gText_ApprenticeWinSpeechThanks3::
 	.string "otra vez!$"
 
 gText_ApprenticePickWinSpeech4::
-	.string "Oh, {PLAYER}{KUN}. Hay algo que\n"
+	.string "Oh, {PLAYER}. Hay algo que\n"
 	.string "quiero que oigas.\p"
 	.string "Sé que no siempre sueno amable o\n"
 	.string "educado…\p"
@@ -2355,7 +2355,7 @@ gText_ApprenticeWinSpeechThanks4::
 gText_ApprenticePickWinSpeech5::
 	.string "¡Oh, no puedo superar lo ocupado\n"
 	.string "que estoy! Oh, oye, te estaba\l"
-	.string "buscando, {PLAYER}{KUN}.\p"
+	.string "buscando, {PLAYER}.\p"
 	.string "¿Estás bien como siempre? Las\n"
 	.string "cosas no han cambiado nada para\l"
 	.string "mí.\p"
@@ -2368,7 +2368,7 @@ gText_ApprenticePickWinSpeech5::
 	.string "Así que, ¿cuál sería una frase\n"
 	.string "guay para subrayar mi genialidad\l"
 	.string "cuando haya terminado y me aleje?\l"
-	.string "{PLAYER}{KUN}, ¡ayúdame!$"
+	.string "{PLAYER}, ¡ayúdame!$"
 
 gText_ApprenticeWinSpeechThanks5::
 	.string "{STR_VAR_1}\p"
@@ -2379,7 +2379,7 @@ gText_ApprenticeWinSpeechThanks5::
 	.string "Voy a hacer tiempo de alguna forma\n"
 	.string "para poder meterme a combatir.\p"
 	.string "¡Gracias por todo,\n"
-	.string "{PLAYER}{KUN}! ¡Tenemos que\l"
+	.string "{PLAYER}! ¡Tenemos que\l"
 	.string "combatir, tú y yo, algún día!$"
 
 gText_ApprenticePickWinSpeech6::
@@ -2459,7 +2459,7 @@ gText_ApprenticeWinSpeechThanks8::
 	.string "día!$"
 
 gText_ApprenticePickWinSpeech9::
-	.string "¡Hola, bueno! ¡{PLAYER}{KUN}!\p"
+	.string "¡Hola, bueno! ¡{PLAYER}!\p"
 	.string "Sabes, me está entrando el\n"
 	.string "gusanillo de vagar y combatir\l"
 	.string "donde pueda.\p"
@@ -2480,7 +2480,7 @@ gText_ApprenticeWinSpeechThanks9::
 	.string "¡Adiós!$"
 
 gText_ApprenticePickWinSpeech10::
-	.string "{PLAYER}{KUN}, ¡hay grandes\n"
+	.string "{PLAYER}, ¡hay grandes\n"
 	.string "problemas!\p"
 	.string "Cuando gano un combate, ¡presumo\n"
 	.string "de ello durante una hora al menos!\p"
@@ -2562,7 +2562,7 @@ gText_ApprenticeWinSpeechThanks12::
 	.string "¡Cuídate, {PLAYER}! ¡Te quiero!$"
 
 gText_ApprenticePickWinSpeech13::
-	.string "{PLAYER}{KUN}, estoy acabado…\n"
+	.string "{PLAYER}, estoy acabado…\n"
 	.string "La nariz no me deja de gotear…\p"
 	.string "Estaba tratando de pensar algo\n"
 	.string "guay que decir cuando gano un\l"
@@ -2572,7 +2572,7 @@ gText_ApprenticePickWinSpeech13::
 	.string "deja de moquear…\p"
 	.string "Así que, estando las cosas así,\n"
 	.string "necesito que decidas por mí,\l"
-	.string "{PLAYER}{KUN}.\p"
+	.string "{PLAYER}.\p"
 	.string "Cuando gano un combate, ¿qué\n"
 	.string "debería decir?$"
 
@@ -2584,12 +2584,12 @@ gText_ApprenticeWinSpeechThanks13::
 	.string "Pero a pesar de mis lágrimas y mi\n"
 	.string "nariz mocosa, ¡usaré esa frase!\p"
 	.string "Se me acabaron las cosas que\n"
-	.string "preguntarte, {PLAYER}{KUN}.\p"
+	.string "preguntarte, {PLAYER}.\p"
 	.string "¡A partir de ahora somos rivales!\n"
 	.string "¡Gracias por todo!$"
 
 gText_ApprenticePickWinSpeech14::
-	.string "Ehm… Ehm… ¿{PLAYER}{KUN}…?\p"
+	.string "Ehm… Ehm… ¿{PLAYER}…?\p"
 	.string "Por favor, no me mires así. Me\n"
 	.string "estás poniendo muy nervioso.\p"
 	.string "Yo… necesito tu consejo otra vez.\n"
@@ -2603,14 +2603,14 @@ gText_ApprenticeWinSpeechThanks14::
 	.string "¡Oh… vale! ¡Probaré a decir eso!\n"
 	.string "Quizá esté demasiado nervioso para\l"
 	.string "decirlo…\p"
-	.string "Gracias, {PLAYER}{KUN}. Tengo\n"
+	.string "Gracias, {PLAYER}. Tengo\n"
 	.string "que decir adiós ahora.\p"
 	.string "Obedeceré todo lo que me has\n"
-	.string "enseñado, {PLAYER}{KUN}, y haré\l"
+	.string "enseñado, {PLAYER}, y haré\l"
 	.string "lo mejor que pueda.$"
 
 gText_ApprenticePickWinSpeech15::
-	.string "Mmm. Pareces ser {PLAYER}{KUN}…\n"
+	.string "Mmm. Pareces ser {PLAYER}…\n"
 	.string "Pero ¿eres realmente? ¿Quizá un\l"
 	.string "astuto MUÑECO de {PLAYER}?\p"
 	.string "Oh, no, no, no, ¡no te preocupes!\n"

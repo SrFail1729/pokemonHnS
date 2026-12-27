@@ -561,15 +561,15 @@ TinTower_RoofDay_Movement_Kimono_Dance_Shift_Right2:
 	step_end
 
 TinTower_RoofDay_Text_Zuki_Before::
-	.string "ZUKI: Ve, enfréntate a HO-OH. $"
+	.string "TAMAO: Ve, enfréntate a HO-OH. $"
 TinTower_RoofDay_Text_Naoko_Before::
-	.string "NAOKO: Ve, enfréntate a HO-OH. $"
+	.string "UMEKO: Ve, enfréntate a HO-OH. $"
 TinTower_RoofDay_Text_Miki_Before::
-	.string "MIKI: Ve, enfréntate a HO-OH. $"
+	.string "SATSUKI: Ve, enfréntate a HO-OH. $"
 TinTower_RoofDay_Text_Sayo_Before::
-	.string "SAYO: Ve, enfréntate a HO-OH. $"
+	.string "SAKURA: Ve, enfréntate a HO-OH. $"
 TinTower_RoofDay_Text_Kuni_Before::
-	.string "KUNI: Ve, enfréntate a HO-OH. $"
+	.string "KOMOMO: Ve, enfréntate a HO-OH. $"
 
 TinTower_RoofDay_Text_Kimono_Opening::
 	.string "CHICA KIMONO: Así es.\n"

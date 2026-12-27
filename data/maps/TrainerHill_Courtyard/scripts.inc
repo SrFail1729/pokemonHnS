@@ -1349,28 +1349,22 @@ TrainerHill_Courtyard_ExchangeServiceCorner_Text_LargeDollDesc::
 	.string "Ponlo en una alfombra o mesa.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ProteinDesc::
-	.string "Un ticket raro que te llevará\n"
-	.string "a una isla abandonada.$"
-
+	.string "Sube el ATAQUE de un\n"
+	.string "POKéMON.$"
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_CalciumDesc::
-	.string "Un ticket raro que te llevará\n"
-	.string "a una isla abandonada.$"
-
+	.string "Sube el AT. ESP. de un\n"
+	.string "POKéMON.$"
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_IronDesc::
-	.string "Un ticket raro que te llevará\n"
-	.string "a una isla abandonada.$"
-
+	.string "Sube la DEFENSA de un\n"
+	.string "POKéMON.$"
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_ZincDesc::
-	.string "¿Un… mapa viejo? Quizá\n"
-	.string "te lleve a algún sitio.$"
-
+	.string "Sube la DEF. ESP. de un\n"
+	.string "POKéMON.$"
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_CarbosDesc::
-	.string "EV x10, pero mitad de velocidad.$"
-
+	.string "Sube la VELOCIDAD de un\n"
+	.string "POKéMON.$"
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "Una caja peculiar hecha\n"
-	.string "por Silph S.A.$"  
-
+	.string "Sube los PS de un POKéMON.$"
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_LeftoversDesc::
 	.string "Objeto equipado que restaura\n"
 	.string "PS poco a poco en combate.$"

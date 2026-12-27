@@ -1,7 +1,7 @@
 gText_Birch_Welcome::
 	.string "¡Hola! ¡Perdona la espera!\p"
 	.string "¡Bienvenido al mundo de los POKéMON!\p"
-	.string "Me llamo OAK.\p"
+	.string "Me llamo ELM.\p"
 	.string "La gente me llama el\n"
 	.string "PROFESOR POKéMON.\p"
 	.string "$"
@@ -58,10 +58,10 @@ gText_Birch_WhatsYourName::
 	.string "llamabas?$"
 
 gText_Birch_SoItsPlayer::
-	.string "¡Oh! ¿Así que eres {PLAYER}{KUN}?$"
+	.string "¡Oh! ¿Así que eres {PLAYER}?$"
 
 gText_Birch_YourePlayer::
-	.string "{PLAYER}{KUN}, ¿estás listo?\p"
+	.string "{PLAYER}, ¿estás listo?\p"
 	.string "Tu propia aventura está a punto\n"
 	.string "de comenzar.\p"
 	.string "$"

@@ -2486,7 +2486,7 @@ static void DrawChoices_Nuzlocke_Nicknaming(int selection, int y)
     bool8 active = CheckConditions(MENUITEM_NUZLOCKE_NICKNAMING);
     DrawChoices_Nuzlocke_OnOff(selection, y, active);
 }
-static const u8 sText_Nuzlocke_Cemetery[]  = _("CEMENTERIO");
+static const u8 sText_Nuzlocke_Cemetery[]  = _("CEMENTER.");
 static const u8 sText_Nuzlocke_Deletion[]  = _("LIBERAR");
 static void DrawChoices_Nuzlocke_Deletion(int selection, int y)
 {

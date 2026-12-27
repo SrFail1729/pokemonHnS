@@ -972,7 +972,7 @@ EcruteakCity_Theater_Text_KimonoGirlBeaten:
 	.string "…$"
 
 EcruteakCity_Theater_Text_ZukiSeen:
-	.string "Bienvenido. Me llamo ZUKI.\n"
+	.string "Bienvenido. Me llamo TAMAO.\n"
 	.string "Te conocí antes en CIUDAD\l"
 	.string "MALVA.\p"
 	.string "Para traer de vuelta a {STR_VAR_1},\n"
@@ -999,7 +999,7 @@ EcruteakCity_Theater_Text_ZukiNo:
 EcruteakCity_Theater_Text_NaokoSeen:
 	.string "Eres muy fuerte. Me ayudaste\n"
 	.string "en el ENCINAR.\p"
-	.string "Soy NAOKO; no se me da bien\n"
+	.string "Soy UMEKO; no se me da bien\n"
 	.string "orientarme.\p"
 	.string "Te vi vencer al Team Rocket\n"
 	.string "cuando CÉSAR estaba en apuros en\l"
@@ -1015,7 +1015,7 @@ EcruteakCity_Theater_Text_MikiSeen:
 	.string "Aunque yo también soy entrenadora.\n"
 	.string "¡Quien más sabe es quien menos\l"
 	.string "habla!\p"
-	.string "¡Soy MIKI, la CHICA KIMONO!\p"
+	.string "¡Soy SATSUKI, la CHICA KIMONO!\p"
 	.string "¡Déjame retarte a ti y a tus\n"
 	.string "POKéMON!$"
 
@@ -1023,7 +1023,7 @@ EcruteakCity_Theater_Text_SayoSeen:
 	.string "¡Excelente espíritu! Me sacaste\n"
 	.string "del hielo empujándome.\p"
 	.string "Patino en sandalias.\n"
-	.string "¡Soy SAYO, la CHICA KIMONO!\p"
+	.string "¡Soy SAKURA, la CHICA KIMONO!\p"
 	.string "Escuché en la GUARIDA DRAGÓN\n"
 	.string "que pasaste la prueba del Anciano.\p"
 	.string "¡Déjame retarte a ti y a tus\n"
@@ -1034,7 +1034,7 @@ EcruteakCity_Theater_Text_KuniSeen:
 	.string "Fuiste de fiar en el SUBTERRÁNEO\n"
 	.string "de CIUDAD TRIGAL.\p"
 	.string "¡Soy la que gira incluso bajo\n"
-	.string "tierra: KUNI!\p"
+	.string "tierra: KOMOMO!\p"
 	.string "Te vi frustrar el plan de Rocket\n"
 	.string "de tomar la TORRE RADIO.\p"
 	.string "¡Ahora enséñame tu fuerza!\n"
@@ -1059,12 +1059,12 @@ EcruteakCity_Theater_Text_GirlLugia:
 	.string "Podría ser…$"
 
 EcruteakCity_Theater_Text_ZukiHooh:
-	.string "ZUKI: ¡{PLAYER}!\n"
+	.string "TAMAO: ¡{PLAYER}!\n"
 	.string "Estaremos en la TORRE HOJALATA.\n"
 	.string "¡Nos vemos allí!$"
 
 EcruteakCity_Theater_Text_ZukiLugia:
-	.string "ZUKI: ¡{PLAYER}!\n"
+	.string "TAMAO: ¡{PLAYER}!\n"
 	.string "Estaremos en las ISLAS REMOLINO.\l"
 	.string "¡Nos vemos allí!$"
 
@@ -1083,6 +1083,6 @@ EcruteakCity_Theater_Text_ZukiAfterAll:
 	.string "al PROF. ELM…$"
 
 EcruteakCity_Theater_Text_KimonoGirlsBeforeBattle:
-	.string "Habla con ZUKI, la del centro,\n"
+	.string "Habla con TAMAO, la del centro,\n"
 	.string "cuando estés listo.$"
 
