@@ -12,15 +12,15 @@ Gate_SaffronCity_Route6_EventScript_Guard2::
 	end
 
 Route6_Text_SaffronGuardWelcome:
-	.string "Welcome to SAFFRON CITY, home of\n"
-	.string "the MAGNET TRAIN!\p"
-	.string "…That's what I'd normally say,\n"
-	.string "but the MAGNET TRAIN isn't\l"
-	.string "running now.\p"
-	.string "It's not getting any electricity\n"
-	.string "because there's something wrong\l"
-	.string "with the POWER PLANT.$"
+	.string "¡Bienvenido a CIUDAD AZAFRÁN,\n"
+	.string "la ciudad del MAGNETOTRÉN!\p"
+	.string "…Eso es lo que diría normalmente,\n"
+	.string "pero el MAGNETOTRÉN no está\l"
+	.string "funcionando ahora.\p"
+	.string "No le llega electricidad porque\n"
+	.string "hay un problema en la\l"
+	.string "CENTRAL DE ENERGÍA.$"
 
 Route6_Text_SaffronGuardMagnetTrain:
-	.string "The MAGNET TRAIN is the most\n"
-	.string "famous thing about SAFFRON.$"
+	.string "El MAGNETOTRÉN es lo más famoso\n"
+	.string "de CIUDAD AZAFRÁN.$"

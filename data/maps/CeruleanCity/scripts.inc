@@ -27,34 +27,34 @@ CeruleanCity_EventScript_Guard::
 	end
 
 CeruleanCity_Text_ThisIsCeruleanCave::
-    .string "This is CERULEAN CAVE.\p"
-    .string "Horribly strong POKéMON live inside\n"
-    .string "there.\p"
-    .string "It takes a very special TRAINER to\n"
-    .string "be allowed inside there.\p"
-    .string "You'd have to be strong enough to\n"
-    .string "become the KANTO POKéMON LEAGUE\l"
-    .string "CHAMPION for starters.\p"
-    .string "And, you would have to have\n"
-    .string "made a great achievement.$"
+    .string "Esto es la CUEVA CELESTE.\pDentro "
+    .string "viven POKéMON\nhorriblemente "
+    .string "fuertes.\pSolo un ENTRENADOR "
+    .string "muy especial\npuede entrar "
+    .string "ahí.\pPara empezar, tendrías "
+    .string "que ser\ntan fuerte como "
+    .string "para ser\nCAMPEÓN de la LIGA "
+    .string "POKéMON\lde KANTO.\pY tendrías "
+    .string "que haber logrado\nalguna "
+    .string "gran hazaña.$"
 
 CeruleanCity_Text_CooltrainerM1:
-	.string "KANTO's POWER PLANT?\p"
-	.string "It's near the end of ROUTE 9, the\n"
-	.string "road that heads east from here.\p"
-	.string "I think there was an accident of\n"
-	.string "some sort there.$"
+	.string "¿La CENTRAL DE ENERGÍA de "
+	.string "KANTO?\pEstá al final de la "
+	.string "RUTA 9, el\ncamino que va "
+	.string "hacia el este.\pCreo que hubo "
+	.string "algún tipo de\naccidente allí.$"
 
 CeruleanCity_Text_CooltrainerM2:
-	.string "You're collecting every single\n"
-	.string "kind of POKéMON?\p"
-	.string "That must be quite a challenge,\n"
-	.string "but it sounds fun too.$"
+	.string "¿Estás coleccionando todas "
+	.string "las\nespecies de POKéMON?\pDebe "
+	.string "de ser todo un reto,\npero "
+	.string "también suena divertido.$"
 
 CeruleanCity_Text_SuperNerd:
-	.string "The CAPE in the north is a good\n"
-	.string "place for dates.\p"
-	.string "Girls like it!$"
+	.string "El CABO del norte es un "
+	.string "buen\nsitio para las citas.\p¡A "
+	.string "las chicas les encanta!$"
 
 CeruleanCity_EventScript_Slowbro::
 	lock
@@ -67,7 +67,7 @@ CeruleanCity_EventScript_Slowbro::
 	end
 
 CeruleanCity_Text_Slowbro:
-	.string "SLOWBRO: Yarah?$"
+	.string "SLOWBRO: ¿Yarah?$"
 
 CeruleanCity_EventScript_SlowbroWoman::
 	msgbox CeruleanCity_Text_CooltrainerF1, MSGBOX_NPC
@@ -86,11 +86,11 @@ CeruleanCity_EventScript_SlowbroWoman::
 	end
 
 CeruleanCity_Text_CooltrainerF1:
-	.string "My SLOWBRO and I make an awesome\n"
-	.string "combination!$"
+	.string "¡Mi SLOWBRO y yo hacemos "
+	.string "una\ncombinación increíble!$"
 
 CeruleanCity_Text_CooltrainerF2:
-	.string "SLOWBRO, show me your CONFUSION!$"
+	.string "¡SLOWBRO, enséñame tu CONFUSIÓN!$"
 
 CeruleanCity_Text_CooltrainerF3:
 	.string "…$"
@@ -105,24 +105,24 @@ CeruleanCity_EventScript_FisherDuringRocket::
 	end
 
 CeruleanCity_Text_Fisher:
-	.string "I'm a huge fan of CERULEAN GYM's\n"
-	.string "MISTY.$"
+	.string "Soy un gran admirador de "
+	.string "MISTY,\ndel GIMNASIO CELESTE.$"
 
 CeruleanCity_Text_Fisher_RocketTip:
-	.string "I saw this shady guy go off toward\n"
-	.string "CERULEAN's CAPE.$"
+	.string "Vi a un tipo sospechoso "
+	.string "irse\nhacia el CABO CELESTE.$"
 
 CeruleanCity_EventScript_Youngster::
 	msgbox CeruleanCity_Text_Youngster1, MSGBOX_NPC
 	end
 
 CeruleanCity_Text_Youngster1:
-	.string "The cave north of town has\n"
-	.string "horribly powerful POKéMON in it.$"
+	.string "En la cueva al norte de la ciudad\nhay "
+	.string "POKéMON horriblemente\npoderosos.$"
 
 CeruleanCity_Text_Youngster2:
-	.string "Ayuh?\p"
-	.string "My ITEMFINDER is responding…$"
+	.string "¿Eh?\pMi BUSCAOBJETOS "
+	.string "está reaccionando…$"
 
 CeruleanCity_EventScript_Sign::
 	msgbox CeruleanCity_Text_Sign, MSGBOX_SIGN
@@ -145,31 +145,31 @@ CeruleanCity_EventScript_CapeSign::
 	end
 
 CeruleanCity_Text_Sign:
-	.string "CERULEAN CITY\p"
-	.string "A Mysterious Blue Aura Surrounds It$"
+	.string "CIUDAD CELESTE\pUn aura "
+	.string "azul misteriosa la rodea$"
 
 CeruleanCity_Text_GymSign:
-	.string "CERULEAN CITY\n"
-	.string "POKéMON GYM\n"
-	.string "LEADER: MISTY\p"
-	.string "The Tomboyish Mermaid$"
+	.string "CIUDAD CELESTE\nGIMNASIO "
+	.string "POKéMON\nLÍDER: "
+	.string "MISTY\pLa sirena "
+	.string "marimacho$"
 
 CeruleanCity_Text_BikeShopSign:
-	.string "There's a notice here…\p"
-	.string "The BIKE SHOP has moved to\n"
-	.string "GOLDENROD CITY in JOHTO…$"
+	.string "Hay un aviso aquí…\pLa TIENDA "
+	.string "DE BICICLETAS se ha\nmudado "
+	.string "a CIUDAD TRIGAL, en JOHTO…$"
 
 CeruleanCity_Text_PoliceSign:
-	.string "There's a notice here…\p"
-	.string "Stamp out thievery and make the\n"
-	.string "city a friendlier, more cheerful\l"
-	.string "place!\p"
-	.string "CERULEAN POLICE$"
+	.string "Hay un aviso aquí…\p¡Acabad "
+	.string "con los robos y haced\nde "
+	.string "la ciudad un lugar "
+	.string "más\lamable y alegre!\pPOLICÍA "
+	.string "DE CIUDAD CELESTE$"
 
 CeruleanCity_Text_CapeSign:
-	.string "CERULEAN CAPE\n"
-	.string "AHEAD$"
+	.string "CABO CELESTE\nMÁS "
+	.string "ADELANTE$"
 
 CeruleanCity_Text_LockedDoor:
-	.string "It's locked…$"
+	.string "Está cerrado con llave…$"
 

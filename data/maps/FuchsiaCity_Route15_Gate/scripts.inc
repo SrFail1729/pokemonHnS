@@ -7,6 +7,6 @@ Route15_EventScript_Officer::
 	end
 
 Route15FuchsiaGate_Text_Officer:
-	.string "You're working on a POKéDEX? That's\n"
-	.string "really something.\p"
-	.string "Don't give up!$"
+	.string "¿Estás completando una POKéDEX?\n"
+	.string "Eso es algo grande.\p"
+	.string "¡No te rindas!$"

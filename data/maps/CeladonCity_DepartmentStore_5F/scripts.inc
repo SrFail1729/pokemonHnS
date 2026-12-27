@@ -31,26 +31,26 @@ CeladonDeptStore5_EventScript_Falkner::
 	end
 
 CeladonDeptStore5_Text_Falkner:
-	.string "{PLAYER}. I didn't expect to see\n"
-	.string "you here.\p"
-	.string "I'm picking up gear for my\n"
-	.string "bird POKéMON.\p"
-	.string "If you want to face me again, I'll\n"
-	.string "be at the DOJO in SAFFRON CITY.$"
+	.string "{PLAYER}. No esperaba verte\n"
+	.string "aquí.\p"
+	.string "Estoy comprando equipo para mis\n"
+	.string "POKéMON voladores.\p"
+	.string "Si quieres enfrentarte a mí otra\nvez, estaré en el DOJO KARATE de\n"
+	.string "CIUDAD AZAFRÁN.$"
 
 CeladonDeptStore5F_Text_Gentleman:
-	.string "I want to buy some items that\n"
-	.string "raise POKéMON stats, but I don't\l"
-	.string "have enough money…$"
+	.string "Quiero comprar objetos que suban\n"
+	.string "las estadísticas POKéMON, pero\l"
+	.string "no tengo dinero bastante…$"
 
 CeladonDeptStore5F_Text_Sailor:
-	.string "I want PP UP, so I can raise the\n"
-	.string "PP of moves. But you can't buy it…$"
+	.string "Quiero MÁS PP para subir los PP\n"
+	.string "de los movimientos. ¡No se vende…$"
 
 CeladonDeptStore5F_Text_Teacher:
-	.string "Using items on them makes POKéMON\n"
-	.string "happy.\p"
-	.string "They hate certain items, though…$"
+	.string "Usar objetos en ellos hace\n"
+	.string "felices a los POKéMON.\p"
+	.string "Pero odian ciertos objetos…$"
 
 CeladonDeptStore5F_Text_Directory:
-	.string "5F: DRUG STORE$"
+	.string "PLANTA 5: FARMACIA$"

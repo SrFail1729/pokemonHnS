@@ -23,9 +23,9 @@ CeladonCity_EventScript_Erika::
 
 CeladonCity_Text_Erika:
     .string "Oh, {PLAYER}.\n"
-	.string "Isn't the fountain lovely today?\p"
-	.string "If you wish for another battle,\n"
-	.string "I'll be at the FIGHTING DOJO.$"
+	.string "¿No está preciosa hoy la fuente?\p"
+	.string "Si quieres otro combate,\n"
+	.string "estaré en el DOJO KARATE.$"
 
 CeladonCity_EventScript_Fatman::
 	msgbox CeladonCity_Text_Fisher, MSGBOX_NPC
@@ -69,50 +69,50 @@ CeladonCity_EventScript_Lass::
 	end
 
 CeladonCity_Text_Fisher:
-	.string "This POLIWRATH is my partner.\p"
-	.string "I wonder if it'll ever evolve\n"
-	.string "into a frog POKéMON.$"
+	.string "Este POLIWRATH es mi compañero.\p"
+	.string "Me pregunto si algún día\n"
+	.string "evolucionará a POKéMON rana.$"
 
 CeladonCity_Text_Poliwrath:
-	.string "POLIWRATH: Croak!$"
+	.string "POLIWRATH: ¡Croac!$"
 
 CeladonCity_Text_Teacher1:
-	.string "I lost at the slot machines again…\p"
-	.string "We girls also play the slots now.\p"
-	.string "You should check them out too.$"
+	.string "Otra vez perdí en las tragaperras…\p"
+	.string "Ahora las chicas también\njugamos a las tragaperras.\p"
+	.string "Deberías probarlas tú también.$"
 
 CeladonCity_Text_Gramps1:
-	.string "GRIMER have been appearing lately.\p"
-	.string "See that pond out in front of the\n"
-	.string "house? GRIMER live there now.\p"
-	.string "Where did they come from? This is\n"
-	.string "a serious problem…$"
+	.string "Últimamente aparecen GRIMER.\p"
+	.string "Mira ese estanque frente a la\n"
+	.string "casa. Ahora viven GRIMER allí.\p"
+	.string "¿De dónde han salido? Es un\n"
+	.string "problema muy serio…$"
 
 CeladonCity_Text_Gramps2:
-	.string "Nihihi! This GYM is great! Only\n"
-	.string "girls are allowed here!$"
+	.string "¡Ji, ji, ji! ¡Este GIMNASIO es\n"
+	.string "genial! ¡Solo entran chicas!$"
 
 CeladonCity_Text_Youngster1:
-	.string "Want to know a secret?\p"
-	.string "CELADON MANSION has a hidden back\n"
-	.string "door.$"
+	.string "¿Quieres saber un secreto?\p"
+	.string "La MANSIÓN AZULONA tiene una\n"
+	.string "puerta trasera oculta.$"
 
 CeladonCity_Text_Youngster2:
-	.string "They're holding an eating contest\n"
-	.string "at the restaurant.\p"
-	.string "Just watching them go at it makes\n"
-	.string "me feel bloated…$"
+	.string "Están haciendo un concurso de\n"
+	.string "comer en el restaurante.\p"
+	.string "Solo de verlos comer me siento\n"
+	.string "hinchado…$"
 
 CeladonCity_Text_Teacher2:
-	.string "CELADON DEPT.STORE has the biggest\n"
-	.string "and best selection of merchandise.\p"
-	.string "If you can't get it there, you\n"
-	.string "can't get it anywhere.\p"
-	.string "Gee… I sound like a sales clerk.$"
+	.string "El CENTRO COMERCIAL AZULONA\n"
+	.string "tiene el mayor y mejor surtido.\p"
+	.string "Si no lo encuentras allí, no lo\n"
+	.string "encuentras en ningún sitio.\p"
+	.string "Vaya… Parezco una dependienta.$"
 
 CeladonCity_Text_Lass:
-	.string "Looking at the ground while I was\n"
-	.string "walking made me dizzy.$"
+	.string "Mirar al suelo mientras caminaba\n"
+	.string "me ha mareado.$"
 
 CeladonCity_EventScript_CitySign::
 	msgbox CeladonCity_Text_Sign, MSGBOX_SIGN
@@ -139,29 +139,29 @@ CeladonCity_EventScript_TrainerTips::
 	end
 
 CeladonCity_Text_Sign:
-	.string "CELADON CITY\p"
-	.string "The City of Rainbow Dreams$"
+	.string "CIUDAD AZULONA\p"
+	.string "La ciudad de los sueños de\narco iris$"
 
 CeladonGym_Text_Sign:
-	.string "CELADON CITY POKéMON GYM LEADER:\n"
+	.string "GIMNASIO POKéMON DE CIUDAD\nAZULONA. LÍDER:\n"
 	.string "ERIKA\p"
-	.string "The Nature-Loving Princess$"
+	.string "La princesa amante de la\nnaturaleza$"
 
 CeladonCity_Text_DeptStoreSign:
-	.string "Find What You Need at CELADON\n"
-	.string "DEPT.STORE!$"
+	.string "¡Encuentra lo que necesitas en el\n"
+	.string "CENTRO COMERCIAL AZULONA!$"
 
 CeladonCity_Text_MansionSign:
-	.string "CELADON MANSION$"
+	.string "MANSIÓN AZULONA$"
 
 CeladonCity_Text_GameCornerSign:
-	.string "The Playground for Everybody--\n"
-	.string "CELADON GAME CORNER$"
+	.string "La zona de juegos para todos:\n"
+	.string "CASINO DE CIUDAD AZULONA$"
 
 CeladonCity_Text_TrainerTips:
-	.string "TRAINER TIPS\p"
-	.string "GUARD SPEC. protects POKéMON\n"
-	.string "against SPECIAL attacks such as\n"
-	.string "fire and water.\p"
-	.string "Get your items at CELADON DEPT.\n"
-	.string "STORE!$"
+	.string "CONSEJOS PARA ENTRENADORES\p"
+	.string "La PROTECCIÓN X protege a los\n"
+	.string "POKéMON de ataques ESPECIALES,\n"
+	.string "como los de fuego y agua.\p"
+	.string "¡Compra tus objetos en el CENTRO\n"
+	.string "COMERCIAL AZULONA!$"

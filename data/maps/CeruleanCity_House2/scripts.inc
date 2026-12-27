@@ -20,13 +20,13 @@ CeruleanCity_House2_EventScript_Diglett::
 	end
 
 CeruleanPolice_Text_FishingGuru:
-	.string "I heard that some shady character\n"
-	.string "is skulking about.\p"
-	.string "I won't stand for it if he turns out\n"
-	.string "to be a thief.$"
+	.string "He oído que hay un "
+	.string "personaje\nsospechoso "
+	.string "merodeando.\pNo lo toleraré "
+	.string "si resulta ser\nun ladrón.$"
 
 CeruleanPolice_Text_PokefanF:
-	.string "We were held up by robbers before.$"
+	.string "Una vez nos atracaron unos\nladrones.$"
 
 CeruleanPolice_Text_Diglett:
 	.string "DIGLETT: Dug dug.$"

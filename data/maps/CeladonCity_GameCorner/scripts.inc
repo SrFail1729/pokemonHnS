@@ -30,38 +30,38 @@ CeladonGameCorner_EventScript_Gramps::
 	end
 
 CeladonGameCorner_Text_PokefanM:
-	.string "The slot machines are all state\n"
-	.string "of the art.$"
+	.string "Las tragaperras son todas de\n"
+	.string "última generación.$"
 
 CeladonGameCorner_Text_Teacher:
-	.string "It's this machine I want.\p"
-	.string "It cleaned me out yesterday, so it\n"
-	.string "should pay out today.$"
+	.string "Esta es la máquina que quiero.\p"
+	.string "Ayer me dejó sin blanca, así que\n"
+	.string "hoy debería pagar.$"
 
 CeladonGameCorner_Text_FishingGuru:
-	.string "I think this slot machine will pay\n"
-	.string "out…\p"
-	.string "The odds vary among machines.$"
+	.string "Creo que esta tragaperras va a\n"
+	.string "pagar…\p"
+	.string "Las probabilidades varían según\nla máquina.$"
 
 CeladonGameCorner_Text_Fisher1:
-	.string "Gahahaha!\p"
-	.string "The coins just keep popping out!\p"
-	.string "Hm? What, kid? You want to play?\p"
-	.string "I'll share my luck with you!$"
+	.string "¡Gajajaja!\p"
+	.string "¡Las fichas no dejan de salir!\p"
+	.string "¿Eh? ¿Qué, niño? ¿Quieres jugar?\p"
+	.string "¡Compartiré mi suerte contigo!$"
 
 CeladonGameCorner_Text_Fisher2:
-	.string "Gahahaha!\p"
-	.string "It makes me feel good to do nice\n"
-	.string "things for other people!$"
+	.string "¡Gajajaja!\p"
+	.string "¡Me hace sentir bien hacer cosas\n"
+	.string "buenas por los demás!$"
 
 CeladonGameCorner_Text_GymGuide:
-	.string "Hey! CHAMP in making!\p"
-	.string "Are you playing the slots too?\p"
-	.string "I'm trying to get enough coins for\n"
-	.string "a prize POKéMON.\p"
-	.string "But I don't have enough coins yet…$"
+	.string "¡Eh! ¡Futuro CAMPEÓN!\p"
+	.string "¿Tú también juegas a las\ntragaperras?\p"
+	.string "Intento conseguir fichas para\n"
+	.string "un POKéMON de premio.\p"
+	.string "Pero aún no tengo fichas bastantes…$"
 
 CeladonGameCorner_Text_Gramps:
-	.string "Hmmm… The odds are surely\n"
-	.string "better for PIKACHU's line,\l"
-	.string "but... what to do?$"
+	.string "Mmm… Las probabilidades son\n"
+	.string "mejores en la línea de PIKACHU,\l"
+	.string "pero... ¿qué hago?$"

@@ -21,37 +21,37 @@ CeladonCity_PokemonCenter_EventScript_Eusine::
 	end
 
 CeladonCity_PokemonCenter1F_Text_CooltrainerF:
-	.string "ERIKA is a master of grass\n"
-	.string "POKéMON.\p"
-	.string "She'll make you pay if you don't\n"
-	.string "watch yourself.$"
+	.string "ERIKA es una maestra de los\n"
+	.string "POKéMON de tipo planta.\p"
+	.string "Te lo hará pagar si no tienes\n"
+	.string "cuidado.$"
 
 CeladonCity_PokemonCenter1F_Text_Pharmacist:
-	.string "TEAM ROCKET's hideout is in the\n"
-	.string "basement of the GAME CORNER.\p"
-	.string "Oh, wait. That was three years\n"
-	.string "ago.$"
+	.string "La guarida del TEAM ROCKET está\n"
+	.string "en el sótano del CASINO.\p"
+	.string "Ah, espera. Eso fue hace tres\n"
+	.string "años.$"
 
 Celadon_Text_Eusine1:
-	.string "EUSINE: Hi!\p"
-	.string "I'm back visiting my hometown.\p"
-	.string "It's been quite a while.$"
+	.string "EUSINE: ¡Hola!\p"
+	.string "He vuelto de visita a mi ciudad\nnatal.\p"
+	.string "Hacía bastante tiempo.$"
 
 Celadon_Text_EusineLeaves:
-	.string "{PLAYER}, have you heard?\p"
-	.string "There have been fresh rumors of a\n"
-	.string "rainbow-colored POKéMON\n"
-	.string "appearing at TIN TOWER.\p"
-	.string "I've just had my party healed,\n"
-	.string "so now I'm headed to ECRUTEAK.\p"
-	.string "I'll be seeing you, {PLAYER}!$"
+	.string "{PLAYER}, ¿te has enterado?\p"
+	.string "Hay nuevos rumores de un\n"
+	.string "POKéMON de colores del arco iris\n"
+	.string "apareciendo en la TORRE HOJALATA.\p"
+	.string "Acaban de curar a mi equipo,\n"
+	.string "así que voy hacia CIUDAD IRIS.\p"
+	.string "¡Nos vemos, {PLAYER}!$"
 
 Celadon_Text_NoBeasts:
-	.string "Oh, by the way, {PLAYER}.\p"
-	.string "Have you caught the legendary\n"
-	.string "POKéMON RAIKOU and ENTEI?\p"
+	.string "Ah, por cierto, {PLAYER}.\p"
+	.string "¿Has atrapado a los POKéMON\n"
+	.string "legendarios RAIKOU y ENTEI?\p"
 	.string "<……><……><……>\p"
-	.string "Okay…\p"
-	.string "If you catch even one, I hope\n"
-	.string "that you'll inform me.\p"
-	.string "I'm counting on you, {PLAYER}!$"
+	.string "Vale…\p"
+	.string "Si atrapas aunque sea uno,\n"
+	.string "espero que me avises.\p"
+	.string "¡Cuento contigo, {PLAYER}!$"

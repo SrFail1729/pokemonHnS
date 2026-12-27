@@ -27,27 +27,27 @@ CeladonDept6_EventScript_Directory::
 
 
 CeladonDeptStore6F_Text_Vending:
-	.string "A vending machine! Here's the menu.$"
+	.string "¡Una máquina expendedora! Menú:$"
 
 CeladonDeptStore6F_Text_Clang:
-	.string "Clang!\p"
-	.string "{STRING} popped out.$"
+	.string "¡Clang!\p"
+	.string "Salió {STRING}.$"
 
 CeladonDeptStore6F_Text_VendingNoMoney:
-	.string "Oops, not enough money…$"
+	.string "Vaya, no tienes dinero bastante…$"
 
 CeladonDeptStore6F_Text_VendingNoSpace:
-	.string "There's no more room for stuff…$"
+	.string "No hay sitio para más cosas…$"
 
 CeladonDeptStore6F_Text_SuperNerd:
-	.string "A vending machine with a prize\n"
-	.string "roulette…\p"
-	.string "You never see those anymore.$"
+	.string "Una máquina expendedora con\n"
+	.string "ruleta de premios…\p"
+	.string "Ya no se ven de esas.$"
 
 CeladonDeptStore6F_Text_Youngster:
-	.string "Aww! There's no games here!\p"
-	.string "I wanted to play…$"
+	.string "¡Jo! ¡Aquí no hay juegos!\p"
+	.string "Quería jugar…$"
 
 CeladonDeptStore6F_Text_Directory:
-	.string "6F: ROOFTOP SQUARE VENDING\n"
-	.string "MACHINES$"
+	.string "PLANTA 6: MÁQUINAS EXPENDEDORAS\n"
+	.string "DE LA PLAZA DE LA AZOTEA$"

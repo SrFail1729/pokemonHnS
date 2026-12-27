@@ -12,12 +12,12 @@ Gate_SaffronCity_Route7_EventScript_GuardReturnedPart::
 	end
 
 Route7_Text_SaffronGuard_PowerPlant:
-	.string "Did you hear about the accident\n"
-	.string "at the POWER PLANT?\p"
-	.string "It's located in the East, close\n"
-	.string "to LAVENDER TOWN.$"
+	.string "¿Te has enterado del accidente\n"
+	.string "de la CENTRAL DE ENERGÍA?\p"
+	.string "Está al este, cerca de\n"
+	.string "PUEBLO LAVANDA.$"
 
 Route7_Text_SaffronGuard_Serious:
-	.string "I take my GUARD job seriously.\p"
-	.string "Hey! You have a POKéDEX.\p"
-	.string "OK. You can go through.$"
+	.string "Me tomo en serio mi trabajo\nde GUARDIA.\p"
+	.string "¡Eh! Tienes una POKéDEX.\p"
+	.string "Vale. Puedes pasar.$"

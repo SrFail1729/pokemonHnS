@@ -26,27 +26,27 @@ LavenderTown_PokemonCenter_EventScript_YoungsterReturnedMachinePart::
 	end
 
 LavenderTown_PokemonCenter1F_Text_Gentleman:
-	.string "To the north of LAVENDER is ROCK\n"
-	.string "TUNNEL. Go through it to get to\l"
-	.string "the POWER PLANT.$"
+	.string "Al norte de LAVANDA está el TÚNEL\n"
+	.string "ROCA. Crúzalo para llegar a la\l"
+	.string "CENTRAL DE ENERGÍA.$"
 
 LavenderTown_PokemonCenter1F_Text_Teacher:
-	.string "There's a radio program that plays\n"
-	.string "POKé FLUTE music.\p"
-	.string "Oh? Ah, your radio needs a RADIO\n"
-	.string "UPGRADE to tune into it.\p"
-	.string "Maybe the RADIO STATION here\n"
-	.string "in town can provide you one?$"
+	.string "Hay un programa de radio que pone\n"
+	.string "música de POKé FLAUTA.\p"
+	.string "¿Eh? Ah, tu radio necesita una\n"
+	.string "EXPANSIÓN DE RADIO para oírlo.\p"
+	.string "Quizá en la EMISORA DE RADIO del\n"
+	.string "pueblo te puedan dar una.$"
 
 LavenderTown_PokemonCenter1F_Text_Youngster:
-	.string "If the POWER PLANT isn't running,\n"
-	.string "the MAGNET TRAIN won't run either…\p"
-	.string "It also means the RADIO STATION\n"
-	.string "can't broadcast…$"
+	.string "Si la CENTRAL DE ENERGÍA no\n"
+	.string "funciona, el MAGNETOTRÉN tampoco…\p"
+	.string "Y eso también significa que la\n"
+	.string "EMISORA no puede emitir…$"
 
 LavenderTown_PokemonCenter1F_Text_Youngster_ReturnedMachinePart:
-	.string "The DIRECTOR of the RADIO STATION\n"
-	.string "sure was happy.\p"
-	.string "He said they're back on the air\n"
-	.string "because the POWER PLANT is running\l"
-	.string "smoothly again.$"
+	.string "El DIRECTOR de la EMISORA DE\n"
+	.string "RADIO estaba contentísimo.\p"
+	.string "Dijo que vuelven a emitir porque\n"
+	.string "la CENTRAL DE ENERGÍA funciona\l"
+	.string "sin problemas otra vez.$"

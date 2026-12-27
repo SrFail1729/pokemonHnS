@@ -10,10 +10,10 @@ FuchsiaCity_House1_EventScript_Youngster::
 	end
 
 FuchsiaCity_House1_Text_BillsOlderSister:
-	.string "My grandpa is at my brother BILL's\n"
-	.string "on CERULEAN CAPE.$"
+	.string "Mi abuelo está en casa de mi\n"
+	.string "hermano BILL, en el CABO CELESTE.$"
 
 FuchsiaCity_House1_Text_Youngster:
-	.string "I saw these weird, slow POKéMON on\n"
-	.string "CYCLING ROAD.$"
+	.string "Vi unos POKéMON raros y lentos\n"
+	.string "en el CARRIL BICI.$"
 

@@ -29,11 +29,11 @@ CeruleanCity_House3_EventScript_Zubat::
 	end
 
 CeruleanHouse_Text_Granny:
-	.string "My husband lives happily with\n"
-	.string "POKéMON he got through trades.$"
+	.string "Mi marido vive feliz con los\nPOKéMON "
+	.string "que consiguió\nintercambiando.$"
 
 CeruleanHouse_Text_Gramps:
-	.string "Ah… I'm so happy…$"
+	.string "Ah… Estoy tan feliz…$"
 
 CeruleanHouse_Text_Kangaskhan:
 	.string "KANGASKHAN: Garu garuu.$"

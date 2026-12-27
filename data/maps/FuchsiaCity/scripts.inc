@@ -19,20 +19,20 @@ FuchsiaCity_EventScript_BaobaCall::
 	end
 
 FuchsiaCity_Text_Baoba:
-	.string "WARDEN BAOBA: {PLAYER}!\p"
-	.string "This is WARDEN BAOBA.\p"
-	.string "Something awful has happened!\n"
-	.string "My old SAFARI ZONE in FUCHSIA CITY\l"
-	.string "was bought out and reopened!\p"
-	.string "And apparently it has exotic new\n"
-	.string "POKéMON!\p"
-	.string "It's hurting my business!\p"
-	.string "{PLAYER}, you must venture into the\n"
-	.string "new SAFARI ZONE and catch a POKéMON\l"
-	.string "to show me. I must know about these\l"
-	.string "'exotic' POKéMON.\p"
-	.string "Please {PLAYER}, my business depends\n"
-	.string "on you!$"
+	.string "GUARDA BAOBA: ¡{PLAYER}!\p"
+	.string "Soy el GUARDA BAOBA.\p"
+	.string "¡Ha pasado algo terrible!\n"
+	.string "¡Han comprado mi antigua ZONA\l"
+	.string "SAFARI de CIUDAD FUCSIA y la han\p"
+	.string "reabierto! Y al parecer tiene\n"
+	.string "POKéMON exóticos nuevos!\p"
+	.string "¡Está perjudicando mi negocio!\p"
+	.string "{PLAYER}, debes entrar en la nueva\n"
+	.string "ZONA SAFARI y atrapar un POKéMON\l"
+	.string "para enseñármelo. Debo saber qué\l"
+	.string "son esos POKéMON “exóticos”.\p"
+	.string "Por favor, {PLAYER}: mi negocio\n"
+	.string "depende de ti!$"
 
 FuchsiaCity_EventScript_Dratini::
 	lock
@@ -95,44 +95,44 @@ FuchsiaCity_EventScript_SafariZone::
 	end
 
 FuchsiaCity_Text_Youngster:
-	.string "One of the ELITE FOUR used to be\n"
-	.string "the LEADER of FUCHSIA's GYM.$"
+	.string "Uno del ALTO MANDO fue antes el\n"
+	.string "LÍDER del GIMNASIO de FUCSIA.$"
 
 FuchsiaCity_Text_PokefanM:
-	.string "KOGA's daughter succeeded him as\n"
-	.string "the GYM LEADER after he joined the\l"
-	.string "ELITE FOUR.$"
+	.string "La hija de KOGA lo sucedió como\n"
+	.string "LÍDER DE GIMNASIO cuando se unió\l"
+	.string "al ALTO MANDO.$"
 
 FuchsiaCity_Text_Teacher:
-	.string "The SAFARI ZONE is under new\n"
-	.string "management.\p"
-	.string "And it has tons of new POKéMON!$"
+	.string "La ZONA SAFARI tiene una nueva\n"
+	.string "dirección.\p"
+	.string "¡Y tiene un montón de POKéMON nuevos!$"
 
 FuchsiaCity_Text_Sign:
-	.string "FUCHSIA CITY\p"
-	.string "Behold! It's Passion Pink!$"
+	.string "CIUDAD FUCSIA\p"
+	.string "¡Contempla el rosa pasión!$"
 
 FuchsiaCity_Text_GymSign:
-	.string "FUCHSIA CITY POKéMON GYM\n"
-	.string "LEADER: JANINE\p"
-	.string "The Poisonous Ninja Master$"
+	.string "GIMNASIO POKéMON DE CIUDAD FUCSIA\n"
+	.string "LÍDER: JANINA\p"
+	.string "La maestra ninja venenosa$"
 
 FuchsiaCity_Text_SafariZoneOfficeSign:
-	.string "There's a notice here…\p"
-	.string "SAFARI ZONE OFFICE is closed until\n"
-	.string "further notice.$"
+	.string "Aquí hay un aviso…\p"
+	.string "La OFICINA DE LA ZONA SAFARI está\n"
+	.string "cerrada hasta nuevo aviso.$"
 
 FuchsiaCity_Text_SafariZone:
-	.string "SAFARI ZONE\n"
-	.string "NOW OWNED BY\l"
-	.string "DEVON CORP.$"
+	.string "ZONA SAFARI\n"
+	.string "AHORA PROPIEDAD DE\l"
+	.string "LA CORPORACIÓN DEVON$"
 
 FuchsiaCity_Text_SafariZoneClosedSign:
-	.string "The WARDEN is traveling abroad.\p"
-	.string "Therefore, the SAFARI ZONE is\n"
-	.string "closed.$"
+	.string "El GUARDA está de viaje.\p"
+	.string "Por eso, la ZONA SAFARI está\n"
+	.string "cerrada.$"
 
 FuchsiaCity_Text_NoLitteringSign:
-	.string "No littering.\p"
-	.string "Please take your waste with you.$"
+	.string "Prohibido tirar basura.\p"
+	.string "Llévate tus residuos, por favor.$"
 

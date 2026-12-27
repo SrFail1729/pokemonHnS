@@ -54,47 +54,47 @@ CeladonCity_House1_EventScript_Sign::
 	end
 
 CeladonCity_House1_Text_ChefEatathon:
-	.string "Hi!\p"
-	.string "We're holding an eatathon contest.\p"
-	.string "We can't serve you right now.\n"
-	.string "Sorry.$"
+	.string "¡Hola!\p"
+	.string "Estamos en un concurso de comer.\p"
+	.string "Ahora no podemos servirte.\n"
+	.string "Perdón.$"
 
 CeladonCity_House1_Text_Fisher1Snarfle:
-	.string "…Snarfle, chew…$"
+	.string "…Ñam, mastica…$"
 
 CeladonCity_House1_Text_Fisher1Concentration:
-	.string "Don't talk to me!\p"
-	.string "You'll break my concentration!$"
+	.string "¡No me hables!\p"
+	.string "¡Romperás mi concentración!$"
 
 CeladonCity_House1_Text_Fisher2GulpChew:
-	.string "…Gulp… Chew…$"
+	.string "…Glup… Mastica…$"
 
 CeladonCity_House1_Text_Fisher2Quantity:
-	.string "I take quantity over quality!\p"
-	.string "I'm happy when I'm full!$"
+	.string "¡Prefiero cantidad a calidad!\p"
+	.string "¡Soy feliz cuando estoy lleno!$"
 
 CeladonCity_House1_Text_Fisher3MunchMunch:
-	.string "Munch, munch…$"
+	.string "Ñam, ñam…$"
 
 CeladonCity_House1_Text_Fisher3GoldenrodIsBest:
-	.string "The food is good here, but\n"
-	.string "GOLDENROD has the best food\l"
-	.string "anywhere.$"
+	.string "La comida aquí está buena, pero\n"
+	.string "en TRIGAL está la mejor comida\l"
+	.string "de todas.$"
 
 CeladonCity_House1_Text_TeacherCrunchCrunch:
-	.string "Crunch… Crunch…$"
+	.string "Croc… Croc…$"
 
 CeladonCity_House1_Text_TeacherNoCoinCase:
-	.string "Nobody here will give you a COIN\n"
-	.string "CASE. You should look in JOHTO.$"
+	.string "Nadie aquí te dará un MONEDERO.\n"
+	.string "Deberías buscar en JOHTO.$"
 
 CeladonCity_House1_Text_TeacherKeepEating:
-	.string "Crunch… Crunch…\p"
-	.string "I can keep eating!\p"
-	.string "More, CHEF!$"
+	.string "Croc… Croc…\p"
+	.string "¡Puedo seguir comiendo!\p"
+	.string "¡Más, CHEF!$"
 
 CeladonCity_House1_Text_EatathonContestPoster:
-	.string "Eatathon Contest! No time limit!\p"
-	.string "A battle without end! The biggest\n"
-	.string "muncher gets it all for free!$"
+	.string "¡Concurso de comer! ¡Sin límite\nde tiempo!\p"
+	.string "¡Un combate sin fin! ¡El que más\n"
+	.string "coma, come gratis!$"
 

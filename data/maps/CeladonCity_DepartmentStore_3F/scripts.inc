@@ -19,26 +19,26 @@ CeladonDept3_EventScript_Directory::
 	end
 
 CeladonDeptStore3F_Text_Youngster:
-	.string "I can't decide which POKéMON I\n"
-	.string "should use this TM on…$"
+	.string "No sé en qué POKéMON debería\n"
+	.string "usar esta MT…$"
 
 CeladonDeptStore3F_Text_GameboyKid1:
-	.string "Uh-oh! I traded my POKéMON without\n"
-	.string "removing the UPGRADE from it.$"
+	.string "¡Vaya! Intercambié mi POKéMON sin\n"
+	.string "quitarle la MEJORA.$"
 
 CeladonDeptStore3F_Text_GameboyKid2:
-	.string "Yeah! I'm finally getting a\n"
+	.string "¡Sí! ¡Por fin voy a tener un\n"
 	.string "PORYGON!\p"
-	.string "I'm no good at the slots, so I\n"
-	.string "could never get enough coins…\p"
-	.string "…Huh?\p"
-	.string "The traded PORYGON turned into a\n"
-	.string "different POKéMON!$"
+	.string "Se me dan mal las tragaperras,\n"
+	.string "nunca conseguía fichas bastantes…\p"
+	.string "…¿Eh?\p"
+	.string "¡El PORYGON intercambiado se ha\n"
+	.string "convertido en otro POKéMON!$"
 
 CeladonDeptStore3F_Text_SuperNerd:
-	.string "The TM SHOP sells some rare moves.$"
+	.string "La TIENDA DE MT vende MT raras.$"
 
 CeladonDeptStore3F_Text_Directory:
-	.string "3F: TM SHOP\p"
-	.string "Make Your POKéMON Stronger!$"
+	.string "PLANTA 3: TIENDA DE MT\p"
+	.string "¡Haz más fuerte a tu POKéMON!$"
 

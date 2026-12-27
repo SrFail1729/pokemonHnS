@@ -17,13 +17,13 @@ CeruleanCity_PokemonCenter_EventScript_Guy::
 	end
 
 CeruleanCity_PokemonCenter1F_Text_SuperNerd:
-	.string "For battles, I'd much rather use\n"
-	.string "POKéMON I've been raising, even if\p"
-	.string "they're weaker than some newly\n"
-	.string "caught POKéMON.$"
+	.string "Para combatir, prefiero usar "
+	.string "los\nPOKéMON que he criado, "
+	.string "aunque\psean más débiles que "
+	.string "otros\nrecién capturados.$"
 
 CeruleanCity_PokemonCenter1F_Text_GymGuide:
-	.string "The MAGNET TRAIN travels at over\n"
-	.string "340 mph. It goes between KANTO and\l"
-	.string "JOHTO in almost no time at all.\p"
-	.string "It really makes JOHTO accessible.$"
+	.string "El MAGNETOTRÉN va a más "
+	.string "de\n550 km/h. Va de KANTO a "
+	.string "JOHTO\len un momento.\pHace "
+	.string "que JOHTO sea muy accesible.$"

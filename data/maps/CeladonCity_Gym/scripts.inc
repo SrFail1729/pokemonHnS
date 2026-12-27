@@ -30,56 +30,56 @@ CeladonCity_Gym_EventScript_Erika_Defeated::
 	end
 
 CeladonCity_Gym_Text_ErikaBeforeBattle:
-	.string "ERIKA: Hello… Lovely weather,\n"
-	.string "isn't it? It's so pleasant…\p"
-	.string "…I'm afraid I may doze off…\p"
-	.string "My name is ERIKA. I am the LEADER\n"
-	.string "of CELADON GYM.\p"
-	.string "…Oh? All the way from JOHTO, you\n"
-	.string "say? How nice…\p"
-	.string "Oh. I'm sorry, I didn't realize\n"
-	.string "that you wished to challenge me.\p"
-	.string "Very well, but I shall not lose.$"
+	.string "ERIKA: Hola… Qué buen tiempo,\n"
+	.string "¿verdad? Es tan agradable…\p"
+	.string "…Temo quedarme dormida…\p"
+	.string "Me llamo ERIKA. Soy la LÍDER\n"
+	.string "del GIMNASIO AZULONA.\p"
+	.string "…¿Oh? ¿Desde JOHTO, dices?\n"
+	.string "Qué bien…\p"
+	.string "Oh. Perdón, no me había dado\n"
+	.string "cuenta de que querías retarme.\p"
+	.string "Muy bien, pero no perderé.$"
 
 CeladonCity_Gym_Text_ErikaBeaten:
-	.string "ERIKA: Oh! I concede defeat…\p"
-	.string "You are remarkably strong…\p"
-	.string "I shall give you RAINBOWBADGE…$"
+	.string "ERIKA: ¡Oh! Admito mi derrota…\p"
+	.string "Eres extraordinariamente fuerte…\p"
+	.string "Te daré la MEDALLA ARCOÍRIS…$"
 
 CeladonCity_Gym_Text_PlayerReceivedRainbowBadge:
-	.string "{PLAYER} received RAINBOWBADGE.$"
+	.string "¡{PLAYER} obtuvo la MEDALLA ARCOÍRIS!$"
 
 CeladonCity_Gym_Text_ErikaExplainTM:
-	.string "ERIKA: That was a delightful\n"
-	.string "match.\p"
-	.string "I felt inspired. Please, I wish\n"
-	.string "you to have this TM.\p"
-	.string "It is GIGA DRAIN.\p"
-	.string "It is a wonderful move that\n"
-	.string "drains half the damage it inflicts\l"
-	.string "to heal your POKéMON.\p"
-	.string "Please use it if it pleases you…$"
+	.string "ERIKA: Ha sido un combate\n"
+	.string "encantador.\p"
+	.string "Me he inspirado. Por favor,\n"
+	.string "quiero que tengas esta MT.\p"
+	.string "Es GIGADRENADO.\p"
+	.string "Es un movimiento maravilloso\n"
+	.string "que drena la mitad del daño\l"
+	.string "para curar a tu POKéMON.\p"
+	.string "Úsala si te apetece…$"
 
 CeladonCity_Gym_Text_ErikaAfterBattle:
-	.string "ERIKA: Losing leaves a bitter\n"
-	.string "aftertaste…\p"
-	.string "But knowing that there are strong\n"
-	.string "trainers spurs me to do better…$"
+	.string "ERIKA: Perder deja un regusto\n"
+	.string "amargo…\p"
+	.string "Pero saber que hay entrenadores\n"
+	.string "fuertes me anima a mejorar…$"
 
 CeladonCity_Gym_Text_ErikaRematch:
-	.string "ERIKA: Oh, hello.\p"
-	.string "What a surprise, KANTO CHAMPION!\p"
-	.string "It's so lovely to see you again.\p"
-	.string "Your journey must have been so\n"
-	.string "exciting.\p"
-	.string "Even champions enjoy a challenge.\p"
-	.string "Want to have a rematch with me?$"
+	.string "ERIKA: Oh, hola.\p"
+	.string "¡Qué sorpresa, CAMPEÓN DE KANTO!\p"
+	.string "Es un placer volver a verte.\p"
+	.string "Tu viaje habrá sido muy\n"
+	.string "emocionante.\p"
+	.string "Hasta los campeones disfrutan\nde un reto.\p"
+	.string "¿Quieres la revancha conmigo?$"
 
 CeladonCity_Gym_Text_ErikaRematchDefeat:
-	.string "ERIKA: Losing still leaves a\n"
-	.string "bitter aftertaste…\p"
-	.string "But knowing that there are strong\n"
-	.string "trainers spurs me to do better…$"
+	.string "ERIKA: Perder sigue dejando un\n"
+	.string "regusto amargo…\p"
+	.string "Pero saber que hay entrenadores\n"
+	.string "fuertes me anima a mejorar…$"
 
 CeladonCity_Gym_EventScript_Michelle::
 	trainerbattle_single TRAINER_MICHELLE CeladonCity_Gym_Text_LassMichelleSeen, CeladonCity_Gym_Text_LassMichelleBeaten
@@ -87,14 +87,14 @@ CeladonCity_Gym_EventScript_Michelle::
 	end
 
 CeladonCity_Gym_Text_LassMichelleSeen:
-	.string "Do you think a girls-only GYM is\n"
-	.string "rare?$"
+	.string "¿Te parece raro un GIMNASIO\n"
+	.string "solo para chicas?$"
 
 CeladonCity_Gym_Text_LassMichelleBeaten:
-	.string "Oh, bleah!$"
+	.string "¡Oh, puaj!$"
 
 CeladonCity_Gym_Text_LassMichelleAfter:
-	.string "I just got careless, that's all!$"
+	.string "¡Solo me descuidé, eso es todo!$"
 
 
 CeladonCity_Gym_EventScript_Tanya::
@@ -103,15 +103,15 @@ CeladonCity_Gym_EventScript_Tanya::
 	end
 
 CeladonCity_Gym_Text_PicnickerTanyaSeen:
-	.string "Oh, a battle? That's kind of scary,\n"
-	.string "but OK!$"
+	.string "Oh, ¿un combate? Da un poco de\n"
+	.string "miedo, ¡pero vale!$"
 
 CeladonCity_Gym_Text_PicnickerTanyaBeaten:
-	.string "Oh, that's it?$"
+	.string "Oh, ¿eso es todo?$"
 
 CeladonCity_Gym_Text_PicnickerTanyaAfter:
-	.string "Oh, look at all your BADGES. No\n"
-	.string "wonder I couldn't win!$"
+	.string "Oh, mira todas tus MEDALLAS. ¡No\n"
+	.string "es de extrañar que perdiera!$"
 
 CeladonCity_Gym_EventScript_Julia::
 	trainerbattle_single TRAINER_JULIA CeladonCity_Gym_Text_BeautyJuliaSeen, CeladonCity_Gym_Text_BeautyJuliaBeaten
@@ -119,15 +119,15 @@ CeladonCity_Gym_EventScript_Julia::
 	end
 
 CeladonCity_Gym_Text_BeautyJuliaSeen:
-	.string "Were you looking at these flowers\n"
-	.string "or at me?$"
+	.string "¿Estabas mirando estas flores\n"
+	.string "o a mí?$"
 
 CeladonCity_Gym_Text_BeautyJuliaBeaten:
-	.string "How annoying!$"
+	.string "¡Qué rabia!$"
 
 CeladonCity_Gym_Text_BeautyJuliaAfter:
-	.string "How do I go about becoming\n"
-	.string "ladylike like ERIKA?$"
+	.string "¿Cómo hago para ser tan femenina\n"
+	.string "como ERIKA?$"
 
 CeladonCity_Gym_EventScript_Jo::
 	trainerbattle_double TRAINER_JO_AND_ZOE, CeladonCity_Gym_Text_TwinsJoAndZoe1Seen, CeladonCity_Gym_Text_TwinsJoAndZoe1Beaten, Route104_Text_GinaNotEnoughMons
@@ -141,23 +141,23 @@ CeladonCity_Gym_EventScript_Zoe::
 	end
 
 CeladonCity_Gym_Text_TwinsJoAndZoe1Seen:
-	.string "We'll show you POKéMON moves that\n"
-	.string "ERIKA taught us!$"
+	.string "¡Te enseñaremos movimientos\n"
+	.string "POKéMON que nos enseñó ERIKA!$"
 
 CeladonCity_Gym_Text_TwinsJoAndZoe1Beaten:
-	.string "Oh… We lost…$"
+	.string "Oh… Hemos perdido…$"
 
 CeladonCity_Gym_Text_TwinsJoAndZoe1After:
-	.string "ERIKA will get you back for us!$"
+	.string "¡ERIKA nos vengará!$"
 
 CeladonCity_Gym_Text_TwinsJoAndZoe2Seen:
-	.string "We're going to protect ERIKA!$"
+	.string "¡Vamos a proteger a ERIKA!$"
 
 CeladonCity_Gym_Text_TwinsJoAndZoe2Beaten:
-	.string "We couldn't win…$"
+	.string "No pudimos ganar…$"
 
 CeladonCity_Gym_Text_TwinsJoAndZoe2After:
-	.string "ERIKA is much, much stronger!$"
+	.string "¡ERIKA es mucho, mucho más fuerte!$"
 
 CeladonCity_Gym_EventScript_GymStatue::
 	lockall
@@ -172,13 +172,13 @@ CeladonCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 CeladonCity_Gym_Text_GymStatue::
-    .string "CELADON POKéMON GYM\n"
-    .string "LEADER: ERIKA\p"
-	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+    .string "GIMNASIO POKéMON DE AZULONA\n"
+    .string "LÍDER: ERIKA\p"
+	.string "ENTRENADORES VENCEDORES:\n"
+	.string "AZUL, ROJO$"
 
 CeladonCity_Gym_Text_GymStatuePlayerWon::
-    .string "CELADON POKéMON GYM\n"
-    .string "LEADER: ERIKA\p"
-    .string "WINNING TRAINERS:\n"
-	.string "BLUE, RED, {PLAYER}$"
+    .string "GIMNASIO POKéMON DE AZULONA\n"
+    .string "LÍDER: ERIKA\p"
+    .string "ENTRENADORES VENCEDORES:\n"
+	.string "AZUL, ROJO, {PLAYER}$"

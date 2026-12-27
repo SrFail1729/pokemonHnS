@@ -96,31 +96,31 @@ FuchsiaCity_Gym_EventScript_Janine_Defeated::
 	end
 
 FuchsiaCity_Gym_Text_Janine_DisappointYou:
-	.string "Fufufufu…\p"
-	.string "I'm sorry to disappoint you…\p"
-	.string "I'm only joking!\p"
-	.string "I'm the real deal!\p"
-	.string "JANINE of FUCHSIA GYM, that's me!$"
+	.string "Ju, ju, ju, ju…\p"
+	.string "Siento decepcionarte…\p"
+	.string "¡Es broma!\p"
+	.string "¡Soy la auténtica!\p"
+	.string "¡JANINA, del GIMNASIO FUCSIA, soy yo!$"
 
 FuchsiaCity_Gym_Text_Janine_ToughOne:
-	.string "JANINE: You're a tough one. You\n"
-	.string "definitely won…\p"
-	.string "Here's SOULBADGE. Take it.$"
+	.string "JANINA: Eres duro de pelar. Has\n"
+	.string "ganado, sin duda…\p"
+	.string "Aquí tienes la MEDALLA ALMA. Tómala.$"
 
 FuchsiaCity_Gym_Text_ReceivedSoulBadge:
-	.string "{PLAYER} received SOULBADGE.$"
+	.string "{PLAYER} recibió la MEDALLA ALMA.$"
 
 FuchsiaCity_Gym_Text_Janine_ToxicSpeech:
-	.string "JANINE: You're so tough! I have a\n"
-	.string "special gift!\p"
-	.string "It's TOXIC, a powerful poison that\n"
-	.string "steadily saps the victim's HP.$"
+	.string "JANINA: ¡Eres durísimo! ¡Tengo un\n"
+	.string "regalo especial!\p"
+	.string "Es TÓXICO, un veneno potente que\n"
+	.string "va quitándole PS a la víctima.$"
 
 FuchsiaCity_Gym_Text_Janine_ApplyMyself:
-	.string "JANINE: I'm going to really apply\n"
-	.string "myself and improve my skills.\p"
-	.string "I want to become better than both\n"
-	.string "Father and you!$"
+	.string "JANINA: Voy a esforzarme de verdad\n"
+	.string "y mejorar mis habilidades.\p"
+	.string "¡Quiero ser mejor que mi padre\n"
+	.string "y que tú!$"
 
 FuchsiaCity_Gym_EventScript_Alice_J::
 	lock
@@ -220,47 +220,47 @@ FuchsiaCity_Gym_EventScript_Barry::
 	end
 
 FuchsiaCity_Gym_Text_LassAlice_Before:
-	.string "Fufufu!\p"
-	.string "I'm JANINE, the GYM LEADER!\p"
-	.string "No, I'm not! Gotcha, sucker!$"
+	.string "¡Ju, ju, ju!\p"
+	.string "¡Soy JANINA, la LÍDER DE GIMNASIO!\p"
+	.string "¡No, no lo soy! ¡Te pillé, pardillo!$"
 
 FuchsiaCity_Gym_Text_LassAlice_Beaten:
-	.string "I had you fooled…$"
+	.string "Te tenía engañado…$"
 
 FuchsiaCity_Gym_Text_LassAlice_After:
-	.string "How will you distinguish our real\n"
-	.string "LEADER?$"
+	.string "¿Cómo distinguirás a nuestra\n"
+	.string "verdadera LÍDER?$"
 
 FuchsiaCity_Gym_Text_LassLinda_Before:
-	.string "Fooled you! Hahaha!$"
+	.string "¡Te engañé! ¡Ja, ja, ja!$"
 
 FuchsiaCity_Gym_Text_LassLinda_Beaten:
-	.string "Ooh… I lost… You're not weak…$"
+	.string "Oh… Perdí… No eres débil…$"
 
 FuchsiaCity_Gym_Text_LassLinda_After:
-	.string "Well? Wasn't my disguise perfect?$"
+	.string "¿Y bien? ¿No era perfecto mi disfraz?$"
 
 FuchsiaCity_Gym_Text_PicnickerCindy_Before:
-	.string "I'm JANINE!\p"
-	.string "How did you know I was real?\p"
-	.string "Let's battle!$"
+	.string "¡Soy JANINA!\p"
+	.string "¿Cómo supiste que era la de verdad?\p"
+	.string "¡A luchar!$"
 
 FuchsiaCity_Gym_Text_PicnickerCindy_Beaten:
-	.string "Darn it! I wanted to win!$"
+	.string "¡Maldita sea! ¡Quería ganar!$"
 
 FuchsiaCity_Gym_Text_PicnickerCindy_After:
-	.string "You must be getting tired.$"
+	.string "Debes de estar cansándote.$"
 
 FuchsiaCity_Gym_Text_CamperBarry_Before:
-	.string "Wahahaha!\p"
-	.string "You betcha! I'm JANINE!$"
+	.string "¡Ja, ja, ja, ja!\p"
+	.string "¡Puedes apostar! ¡Soy JANINA!$"
 
 FuchsiaCity_Gym_Text_CamperBarry_Beaten:
-	.string "My disguise was right on! Dang!$"
+	.string "¡Mi disfraz era clavado! ¡Maldición!$"
 
 FuchsiaCity_Gym_Text_CamperBarry_After:
-	.string "Hey, you. Was my disguise cute or\n"
-	.string "what, huh?$"
+	.string "Eh, tú. ¿Mi disfraz era mono o\n"
+	.string "qué, eh?$"
 
 FuchsiaCity_Gym_EventScript_GymGuy::
 	goto_if_set FLAG_DEFEATED_FUCHSIA_GYM, FuchsiaCity_Gym_EventScript_GymGuyAfter
@@ -284,25 +284,25 @@ FuchsiaCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 FuchsiaCity_Gym_Text_GymStatue::
-    .string "FUCHSIA POKéMON GYM\n"
-    .string "LEADER: JANINE\p"
-	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+    .string "GIMNASIO POKéMON DE FUCSIA\n"
+    .string "LÍDER: JANINA\p"
+	.string "ENTRENADORES GANADORES:\n"
+	.string "AZUL, ROJO$"
 
 FuchsiaCity_Gym_Text_GymStatuePlayerWon::
-    .string "FUCHSIA POKéMON GYM\n"
-    .string "LEADER: JANINE\p"
-    .string "WINNING TRAINERS:\n"
-    .string "BLUE, RED, {PLAYER}$"
+    .string "GIMNASIO POKéMON DE FUCSIA\n"
+    .string "LÍDER: JANINA\p"
+    .string "ENTRENADORES GANADORES:\n"
+    .string "AZUL, ROJO, {PLAYER}$"
 
 FuchsiaCity_Gym_Text_Guide:
-	.string "Yo, CHAMP in making!\p"
-	.string "Whoops! Take a good look around you.\p"
-	.string "The trainers all look like the\n"
-	.string "LEADER, JANINE.\p"
-	.string "Which of them is the real JANINE?$"
+	.string "¡Eh, futuro campeón!\p"
+	.string "¡Ups! Mira bien a tu alrededor.\p"
+	.string "Todos los entrenadores se parecen\n"
+	.string "a la LÍDER, JANINA.\p"
+	.string "¿Cuál es la JANINA de verdad?$"
 
 FuchsiaCity_Gym_Text_GuideWin:
-	.string "That was a great battle, trainer\n"
-	.string "from JOHTO!$"
+	.string "¡Ha sido un gran combate,\n"
+	.string "entrenador de JOHTO!$"
 

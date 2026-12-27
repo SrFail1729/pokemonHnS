@@ -6,7 +6,7 @@ LavenderTown_House2_EventScript_Woman::
 	end
 
 LavenderSpeechHouse_Text_PokefanF:
-	.string "LAVENDER is a tiny, quiet town at\n"
-	.string "the foot of the mountains.\p"
-	.string "It's gotten a bit busier since\n"
-	.string "the RADIO TOWER was built.$"
+	.string "LAVANDA es un pueblo pequeño y\n"
+	.string "tranquilo al pie de las montañas.\p"
+	.string "Hay algo más de movimiento desde\n"
+	.string "que construyeron la TORRE RADIO.$"
