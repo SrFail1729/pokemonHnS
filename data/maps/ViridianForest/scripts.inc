@@ -17,12 +17,12 @@ ViridianForest_EventScript_Bugsy::
 	end
 
 ViridianForest_Text_Bugsy:
-	.string "BUGSY: I came to KANTO to look for\n"
-	.string "BUG-TYPE POKéMON, so I can become\l"
-	.string "a stronger BUG-TYPE POKéMON\l"
-	.string "TRAINER!\p"
-    .string "If you're ready for another match,\n"
-    .string "I'll be at the DOJO in SAFFRON!$"
+	.string "ANTÓN: Vine a KANTO a buscar\n"
+	.string "POKéMON de tipo BICHO, para ser\l"
+	.string "un entrenador de POKéMON BICHO\l"
+	.string "más fuerte.\p"
+	.string "Si estás listo para otra revancha,\n"
+	.string "¡estaré en el DOJO de AZAFRÁN!$"
 
 ViridianForest_EventScript_MaxPotion::
     finditem ITEM_MAX_POTION

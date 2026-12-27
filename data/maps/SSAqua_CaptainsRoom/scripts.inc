@@ -41,23 +41,23 @@ SSAqua_CaptainsRoom_Movement_Jump:
 	step_end
 
 SSAqua_CaptainsRoom_Text_GranddaughterCaptainPlayWithMe:
-	.string "CAPTAIN, play with me, please?\p"
-	.string "I'm bored! I want to play more!$"
+	.string "CAPITÁN, ¿juegas conmigo?\p"
+	.string "¡Estoy aburrida! ¡Quiero jugar\nmás!$"
 
 SSAqua_CaptainsRoom_Text_GranddaughterHasToFindGrandpa:
-	.string "Hi! Will you play with me?\p"
-	.string "…Oh!\p"
-	.string "Grandpa's worried about me?\p"
-	.string "I have to go!\p"
-	.string "I have to go find Grandpa!$"
+	.string "¡Hola! ¿Juegas conmigo?\p"
+	.string "…¡Oh!\p"
+	.string "¿El abuelo está preocupado\npor mí?\p"
+	.string "¡Tengo que irme!\p"
+	.string "¡Tengo que buscar al abuelo!$"
 
 SSAqua_CaptainsRoom_Text_CaptainExhausting:
-	.string "Whew! Thanks for coming along.\p"
-	.string "Keeping that little girl amused\n"
-	.string "was exhausting.$"
+	.string "¡Uf! Gracias por venir.\p"
+	.string "Entretener a esa niña ha sido\n"
+	.string "agotador.$"
 
 SSAqua_CaptainsRoom_Text_CaptainHowDoYouLike:
-	.string "How do you like S.S.AQUA's ride?\p"
-	.string "She practically skates across\n"
-	.string "the waves.$"
+	.string "¿Qué te parece el S.S. Aqua?\p"
+	.string "Prácticamente patina sobre\n"
+	.string "las olas.$"
 

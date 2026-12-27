@@ -42,73 +42,73 @@ Route9_EventScript_Sign::
 	end
 
 Route9_Text_CamperDeanSeen:
-	.string "I came to explore ROCK TUNNEL.$"
+	.string "He venido a explorar el\nTÚNEL ROCA.$"
 
 Route9_Text_CamperDeanBeaten:
-	.string "Whoa! Danger, man.$"
+	.string "¡Guau! Qué peligro, tío.$"
 
 Route9_Text_CamperDeanAfter:
-	.string "My POKéMON were hurt before even\n"
-	.string "entering ROCK TUNNEL.\p"
-	.string "I'd better take them to a POKéMON\n"
-	.string "CENTER right away.$"
+	.string "Mis POKéMON se hirieron antes "
+	.string "de\nentrar siquiera en el TÚNEL "
+	.string "ROCA.\pMejor los llevo enseguida "
+	.string "a un\nCENTRO POKéMON.$"
 
 Route9_Text_PicnickerHeidiSeen:
-	.string "Have you ever been to a picnic?\p"
-	.string "They're so much fun!$"
+	.string "¿Has ido alguna vez de "
+	.string "pícnic?\p¡Son muy divertidos!$"
 
 Route9_Text_PicnickerHeidiBeaten:
-	.string "Ohhhh!$"
+	.string "¡Ohhhh!$"
 
 Route9_Text_PicnickerHeidiAfter:
-	.string "We bake lots of goodies and share\n"
-	.string "them all around.\p"
-	.string "They're delicious!$"
+	.string "Horneamos muchas cosas ricas "
+	.string "y\nlas compartimos con "
+	.string "todos.\p¡Están deliciosas!$"
 
 Route9_Text_CamperSidSeen:
-	.string "Hey, you! Don't litter!$"
+	.string "¡Eh, tú! ¡No tires basura!$"
 
 Route9_Text_CamperSidBeaten:
-	.string "I was just pointing out…$"
+	.string "Solo estaba señalando…$"
 
 Route9_Text_CamperSidAfter:
-	.string "Sorry. You weren't littering. It\n"
-	.string "was my mistake.$"
+	.string "Perdón. No estabas tirando\nbasura. "
+	.string "Ha sido un error mío.$"
 
 Route9_Text_PicnickerEdnaSeen:
-	.string "People shouldn't leave any litter\n"
-	.string "behind.$"
+	.string "La gente no debería "
+	.string "dejar\nbasura tirada.$"
 
 Route9_Text_PicnickerEdnaBeaten:
-	.string "Ohh… I lost…$"
+	.string "Oh… He perdido…$"
 
 Route9_Text_PicnickerEdnaAfter:
-	.string "Conserving energy is important,\n"
-	.string "but the environment is even more\l"
-	.string "vital.$"
+	.string "Ahorrar energía es "
+	.string "importante,\npero el "
+	.string "medio ambiente lo es\laún más.$"
 
 Route9_Text_HikerTimSeen:
-	.string "She'll be coming 'round MT.SILVER\n"
-	.string "when she comes…\p"
-	.string "MT.SILVER is in JOHTO, right?$"
+	.string "Ella vendrá rodeando el MONTE\nPLATEADO "
+	.string "cuando venga…\pEl MONTE PLATEADO "
+	.string "está en JOHTO,\n¿verdad?$"
 
 Route9_Text_HikerTimBeaten:
-	.string "I was too busy singing…$"
+	.string "Estaba demasiado ocupado\ncantando…$"
 
 Route9_Text_HikerTimAfter:
-	.string "Battles are about concentration.$"
+	.string "Los combates son cuestión de\nconcentración.$"
 
 Route9_Text_HikerSidneySeen:
-	.string "I'll tell you a secret.\p"
-	.string "But first, we battle!$"
+	.string "Te contaré un secreto.\p¡Pero "
+	.string "primero, a combatir!$"
 
 Route9_Text_HikerSidneyBeaten:
-	.string "Oh, dang! I lost that…$"
+	.string "¡Oh, maldita sea! He perdido…$"
 
 Route9_Text_HikerSidneyAfter:
-	.string "The POWER PLANT is across a small\n"
-	.string "river.$"
+	.string "La CENTRAL DE ENERGÍA está "
+	.string "al\notro lado de un río pequeño.$"
 
 Route9_Text_Sign:
-	.string "ROUTE 9\p"
-	.string "CERULEAN CITY - ROCK TUNNEL$"
+	.string "RUTA 9\pCIUDAD "
+	.string "CELESTE - TÚNEL ROCA$"

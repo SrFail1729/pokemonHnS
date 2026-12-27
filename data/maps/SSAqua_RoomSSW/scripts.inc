@@ -12,23 +12,23 @@ SSAqua_RoomSSW_EventScript_Ken::
 	end
 
 SSAqua_RoomSSW_Text_FirebreatherLyleSeen:
-    .string "I'm going to KANTO to put\n"
-    .string "on fire-breathing shows!$"
+    .string "Voy a KANTO a hacer\n"
+    .string "espectáculos de escupir fuego.$"
 
 SSAqua_RoomSSW_Text_FirebreatherLyleBeaten:
-    .string "Fizzle… The flame's tiny…$"
+    .string "Fsss… La llama es diminuta…$"
 
 SSAqua_RoomSSW_Text_FirebreatherLyleAfterBattle:
-    .string "I guess fire is weak on the sea.\n"
-    .string "It doesn't matter? Really?$"
+    .string "Supongo que el fuego es débil\nen el mar.\n"
+    .string "¿No importa? ¿De verdad?$"
 
 SSAqua_RoomSSW_Text_BugCatcherKenSeen:
-    .string "I'm visiting my grandma to\n"
-    .string "catch me some bugs!$"
+    .string "Voy a visitar a mi abuela para\n"
+    .string "¡atrapar unos bichos!$"
 
 SSAqua_RoomSSW_Text_BugCatcherKenBeaten:
-    .string "Ooh, wow. You're tough!$"
+    .string "Oh, vaya. ¡Eres duro!$"
 
 SSAqua_RoomSSW_Text_BugCatcherKenAfterBattle:
-    .string "You can find lots of POKéMON\n"
-    .string "in the trees of JOHTO!$"
+    .string "Puedes encontrar muchos POKéMON\n"
+    .string "en los árboles de JOHTO!$"

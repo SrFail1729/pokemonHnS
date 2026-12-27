@@ -287,143 +287,143 @@ VermilionCity_Gym_EventScript_Surge_Defeated::
 	end
 
 VermilionGym_Text_LtSurgeIntro:
-	.string "SURGE: Hey, you little tyke!\p"
-	.string "I have to hand it to you.\n"
-	.string "It may not be very smart to\l"
-	.string "challenge me, but it takes guts!\p"
-	.string "When it comes to electric\n"
-	.string "POKéMON, I'm number one!\p"
-	.string "I've never lost on the\n"
-	.string "battlefield.\p"
-	.string "I'll zap you just like I did my\n"
-	.string "enemies in war!$"
+	.string "SURGE: ¡Eh, tú, renacuajo!\p"
+	.string "Tengo que reconocértelo.\n"
+	.string "Puede que no sea muy listo\l"
+	.string "retarme, ¡pero hay que tener\nvalor!\p"
+	.string "En cuanto a POKéMON\n"
+	.string "eléctricos, ¡soy el número uno!\p"
+	.string "Nunca he perdido en el\n"
+	.string "campo de batalla.\p"
+	.string "¡Te electrocutaré como hice con\n"
+	.string "mis enemigos en la guerra!$"
 
 VermilionGym_Text_LtSurgeWinLoss:
-	.string "SURGE: Arrrgh! You are strong!\p"
-	.string "OK, kid. You get THUNDERBADGE!$"
+	.string "SURGE: ¡Arrrgh! ¡Eres fuerte!\p"
+	.string "Vale, chaval. ¡Te llevas la\nMEDALLA TRUENO!$"
 
 VermilionGym_Text_ReceivedThunderBadge:
-	.string "{PLAYER} received THUNDERBADGE.$"
+	.string "{PLAYER} recibió la MEDALLA\nTRUENO.$"
 
 VermilionGym_Text_ThunderBadgeInfo:
-	.string "SURGE: THUNDERBADGE increases\n"
-	.string "POKéMON's speed.\p"
-	.string "Consider it proof that you\n"
-	.string "defeated me.\p"
-	.string "You wear it proudly, hear?$"
+	.string "SURGE: La MEDALLA TRUENO\n"
+	.string "aumenta la velocidad de los\lPOKéMON.\p"
+	.string "Considérala prueba de que\n"
+	.string "me derrotaste.\p"
+	.string "Llévala con orgullo, ¿eh?$"
 
 VermilionGym_Text_LtSurgeTm:
-	.string "And take this TM. It served me\n"
-	.string "well in the war!$"
+	.string "Y toma esta MT. Me sirvió\n"
+	.string "¡bien en la guerra!$"
 
 VermilionGym_Text_LtSurgeThunderstone:
-	.string "And take this stone. It has real\n"
-	.string "thunder power!$"
+	.string "Y toma esta piedra. Tiene\n"
+	.string "¡verdadero poder de trueno!$"
 
 
 VermilionGym_Text_LtSurgePostBattle:
-	.string "SURGE: Hey, kid! Still slugging\n"
-	.string "and chugging away?\p"
-	.string "My POKéMON and I are still at it!$"
+	.string "SURGE: ¡Eh, chaval! ¿Sigues\n"
+	.string "dándole duro?\p"
+	.string "¡Mis POKéMON y yo seguimos en ello!$"
 
 VermilionGym_Text_SurgeRematch:
-	.string "SURGE: So, you're now KANTO\n"
-	.string "CHAMPION!\p"
-	.string "Impressive work, kid!\n"
-	.string "But don't think I'm done!\p"
-	.string "How about we have a go again?$"
+	.string "SURGE: Así que ahora eres\n"
+	.string "¡CAMPEÓN de KANTO!\p"
+	.string "¡Buen trabajo, chaval!\n"
+	.string "¡Pero no creas que he acabado!\p"
+	.string "¿Qué tal si lo intentamos otra\nvez?$"
 
 VermilionGym_Text_SurgeRematchDefeat:
-	.string "SURGE: Arrrgh! You're still just\n"
-	.string "as strong!$"
+	.string "SURGE: ¡Arrrgh! ¡Sigues siendo\n"
+	.string "igual de fuerte!$"
 
 VermilionGym_Text_GentlemanGregorySeen:
-	.string "You're here to defeat LT.SURGE?\p"
-	.string "Not if I can help it!$"
+	.string "¿Vienes a derrotar al\nTENIENTE SURGE?\p"
+	.string "¡No si puedo evitarlo!$"
 
 VermilionGym_Text_GentlemanGregoryBeaten:
-	.string "Sorry I failed you,\n"
-	.string "LT.SURGE, sir!$"
+	.string "Siento haberle fallado,\n"
+	.string "¡TENIENTE SURGE, señor!$"
 
 VermilionGym_Text_GentlemanGregoryAfter:
-	.string "When I was still in the army,\n"
-	.string "LT.SURGE saved my life.$"
+	.string "Cuando aún estaba en el ejército,\n"
+	.string "el TENIENTE SURGE me salvó la\lvida.$"
 
 VermilionGym_Text_GuitaristVincentSeen:
-	.string "LT.SURGE recognized my potential\n"
-	.string "with electric POKéMON.\p"
-	.string "Think you can beat me?$"
+	.string "El TENIENTE SURGE reconoció mi\n"
+	.string "potencial con los POKéMON\leléctricos.\p"
+	.string "¿Crees que puedes ganarme?$"
 
 VermilionGym_Text_GuitaristVincentBeaten:
-	.string "Ooh, how shocking!$"
+	.string "¡Oh, qué electrizante!$"
 
 VermilionGym_Text_GuitaristVincentAfter:
-	.string "Mom told me not to quit my\n"
-	.string "day job, but what am I supposed\l"
-	.string "to do when I'm not finding\l"
-	.string "success there either?$"
+	.string "Mamá me dijo que no dejara mi\n"
+	.string "trabajo, pero ¿qué se supone\l"
+	.string "que haga cuando tampoco\l"
+	.string "tengo éxito allí?$"
 
 VermilionGym_Text_JugglerHortonSeen:
-	.string "I'm going to take you down!\n"
-	.string "Prepare to be shocked!$"
+	.string "¡Voy a derrotarte!\n"
+	.string "¡Prepárate para una descarga!$"
 
 VermilionGym_Text_JugglerHortonBeaten:
-	.string "Gwaaah! I was overpowered…$"
+	.string "¡Gwaaah! Me han superado…$"
 
 VermilionGym_Text_JugglerHortonAfter:
-	.string "Don't get too comfortable about\n"
-	.string "beating me…\p"
-	.string "LT.SURGE is tough.$"
+	.string "No te confíes por haberme\n"
+	.string "ganado…\p"
+	.string "El TENIENTE SURGE es duro.$"
 
 VermilionCity_Gym_Text_GymGuyAdvice::
-    .string "Yo!\n"
-    .string "Champ in the making!\p"
-    .string "LT. SURGE has a nickname.\p"
-    .string "People refer to him as the\n"
-    .string "Lightning American!\p"
-    .string "He's an expert on electric\n"
-    .string "POKéMON.\p"
-    .string "FLYING/WATER-type POKéMON match\n"
-    .string "poorly against the ELECTRIC type.\p"
-    .string "Beware of paralysis, too.\p"
-    .string "LT. SURGE is very cautious.\p"
-    .string "He's locked himself in, so it won't\n"
-    .string "be easy getting to him.$"
+    .string "¡Eh!\n"
+    .string "¡Futuro campeón!\p"
+    .string "El TENIENTE SURGE tiene un apodo.\p"
+    .string "La gente lo llama el\n"
+    .string "¡Americano Relámpago!\p"
+    .string "Es un experto en POKéMON\n"
+    .string "eléctricos.\p"
+    .string "Los POKéMON de tipo VOLADOR/\n"
+    .string "AGUA lo pasan mal contra el\ltipo ELÉCTRICO.\p"
+    .string "Cuidado también con la parálisis.\p"
+    .string "El TENIENTE SURGE es muy\ncauteloso.\p"
+    .string "Se ha encerrado, así que no\n"
+    .string "será fácil llegar hasta él.$"
 
 VermilionCity_Gym_Text_GymGuyPostVictory::
-	.string "Whew! That was an electrifying\n"
-	.string "bout!\p"
-	.string "It sure made me nervous.$"
+	.string "¡Uf! ¡Ese fue un combate\n"
+	.string "electrizante!\p"
+	.string "Me puso muy nervioso.$"
 
 VermilionCity_Gym_Text_GymStatue::
-    .string "VERMILION POKéMON GYM\n"
-    .string "LEADER: LT. SURGE\p"
-	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+    .string "GIMNASIO POKéMON DE\nCIUDAD CARMÍN\n"
+    .string "LÍDER: TENIENTE SURGE\p"
+	.string "ENTRENADORES GANADORES:\n"
+	.string "AZUL, ROJO$"
 
 
 VermilionCity_Gym_Text_GymStatuePlayerWon::
-    .string "VERMILION POKéMON GYM\n"
-    .string "LEADER: LT. SURGE\p"
-    .string "WINNING TRAINERS:\n"
-    .string "BLUE, RED, {PLAYER}$"
+    .string "GIMNASIO POKéMON DE\nCIUDAD CARMÍN\n"
+    .string "LÍDER: TENIENTE SURGE\p"
+    .string "ENTRENADORES GANADORES:\n"
+    .string "AZUL, ROJO, {PLAYER}$"
 
 VermilionCity_Gym_Text_NopeOnlyTrashHere::
-    .string "Nope!\n"
-    .string "There's only trash here.$"
+    .string "¡No!\n"
+    .string "Aquí solo hay basura.$"
 
 VermilionCity_Gym_Text_SwitchUnderTrashFirstLockOpened::
-    .string "Hey! There's a switch under the\n"
-    .string "trash! Turn it on!\p"
-    .string "The first electric lock opened!$"
+    .string "¡Eh! ¡Hay un interruptor bajo\n"
+    .string "la basura! ¡Actívalo!\p"
+    .string "¡Se abrió la primera cerradura\neléctrica!$"
 
 VermilionCity_Gym_Text_SecondLockOpened::
-    .string "The second electric lock opened!\n"
-    .string "The motorized door opened!$"
+    .string "¡Se abrió la segunda cerradura\neléctrica!\n"
+    .string "¡Se abrió la puerta motorizada!$"
 
 VermilionCity_Gym_Text_OnlyTrashLocksWereReset::
-    .string "Nope!\n"
-    .string "There's only trash here.\p"
-    .string "Hey!\n"
-    .string "The electric locks were reset!$"
+    .string "¡No!\n"
+    .string "Aquí solo hay basura.\p"
+    .string "¡Eh!\n"
+    .string "¡Las cerraduras eléctricas se\nhan reiniciado!$"
 

@@ -26,20 +26,20 @@ ViridianCity_PokemonCenter_EventScript_BugCatcher::
 	end
 
 ViridianCity_PokemonCenter_Text_1FCooltrainerM:
-	.string "Where in the world is VIRIDIAN's GYM\n"
-	.string "LEADER? I wanted to challenge him.$"
+	.string "¿Dónde demonios está el LÍDER del\n"
+	.string "GIMNASIO VERDE? Quería retarlo.$"
 
 ViridianCity_PokemonCenter_Text_1FCooltrainerM_BlueReturned:
-	.string "There are no GYM TRAINERS at the\n"
-	.string "VIRIDIAN GYM.\p"
-	.string "The LEADER claims his policy is to\n"
-	.string "win without having any underlings.$"
+	.string "No hay entrenadores en el GIMNASIO\n"
+	.string "de CIUDAD VERDE.\p"
+	.string "El LÍDER dice que gana sin tener\n"
+	.string "subordinados.$"
 
 ViridianCity_PokemonCenter_Text_1FCooltrainerF:
-	.string "I heard that the GYM in CINNABAR is\n"
-	.string "gone.\p"
-	.string "I wonder what became of BLAINE, the\n"
-	.string "GYM LEADER.$"
+	.string "He oído que el GIMNASIO CANELA\n"
+	.string "ha desaparecido.\p"
+	.string "¿Qué habrá sido de BLAINE,\n"
+	.string "el LÍDER del GIMNASIO.$"
 
 ViridianCity_PokemonCenter_Text_1FBugCatcher:
-	.string "My dream is to become a GYM LEADER.$"
+	.string "Mi sueño es ser LÍDER de GIMNASIO.$"

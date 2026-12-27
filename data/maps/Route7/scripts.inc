@@ -16,15 +16,15 @@ Route7_EventScript_Door::
 	end
 
 Route7_Text_UndergroundPathSign:
-	.string "What's this flyer?\p"
-	.string "… Uncouth trainers have been\n"
-	.string "holding battles in the\l"
-	.string "UNDERGROUND PATH.\p"
-	.string "Because of rising complaints by\n"
-	.string "local residents, the UNDERGROUND\l"
-	.string "PATH has been sealed indefinitely.\p"
-	.string "CELADON POLICE$"
+	.string "¿Qué es este folleto?\p"
+	.string "…Entrenadores incívicos han\n"
+	.string "estado combatiendo en la\l"
+	.string "VÍA SUBTERRÁNEA.\p"
+	.string "Ante el aumento de quejas de\n"
+	.string "los vecinos, la VÍA\l"
+	.string "SUBTERRÁNEA queda sellada\nindefinidamente.\p"
+	.string "POLICÍA DE AZULONA$"
 
 Route7_Text_LockedDoor:
-	.string "It's locked…$"
+	.string "Está cerrada con llave…$"
 

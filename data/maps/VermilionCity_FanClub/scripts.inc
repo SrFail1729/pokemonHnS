@@ -82,100 +82,100 @@ VermilionCity_FanClub_EventScript_Bayleef::
 
 
 PokemonFanClub_Text_Chairman_Intro:
-	.string "I'm the CHAIRMAN of the POKéMON\n"
-	.string "FAN CLUB.\p"
-	.string "I've raised over 150 POKéMON.\p"
-	.string "I'm very fussy when it comes to\n"
+	.string "Soy el PRESIDENTE del CLUB DE\n"
+	.string "FANS POKéMON.\p"
+	.string "He criado más de 150 POKéMON.\p"
+	.string "Soy muy exigente con los\n"
 	.string "POKéMON.\p"
-	.string "Did you visit just to hear about\n"
-	.string "my POKéMON?$"
+	.string "¿Viniste solo a oír hablar de\n"
+	.string "mis POKéMON?$"
 
 PokemonFanClub_Text_Chairman_Rapidash:
-	.string "Good! Then listen up!\p"
-	.string "So… my favorite RAPIDASH…\p"
-	.string "It… cute… lovely… smart…\n"
-	.string "unbearably…\l"
-	.string "plus… amazing… oh… you think\l"
-	.string "so?…\l"
-	.string "Too much… wild… beautiful…\l"
-	.string "kindly…\l"
-	.string "love it!\p"
-	.string "Hug it… when… sleeping… warm\n"
-	.string "and cuddly…\l"
-	.string "Oh, and… spectacular…\l"
-	.string "ravishing… simply divine…\p"
-	.string "Oops! Look at the time!\n"
-	.string "I've kept you too long!$"
+	.string "¡Bien! ¡Pues escucha!\p"
+	.string "Pues… mi RAPIDASH favorito…\p"
+	.string "Es… mono… adorable… listo…\n"
+	.string "insoportablemente…\l"
+	.string "además… increíble… oh… ¿tú\l"
+	.string "crees?…\l"
+	.string "Demasiado… salvaje… hermoso…\l"
+	.string "amable…\l"
+	.string "¡me encanta!\p"
+	.string "Abrazarlo… al dormir… cálido\n"
+	.string "y achuchable…\l"
+	.string "Oh, y… espectacular…\l"
+	.string "deslumbrante… simplemente\ndivino…\p"
+	.string "¡Uy! ¡Mira la hora!\n"
+	.string "¡Te he entretenido demasiado!$"
 
 PokemonFanClub_Text_Chairman_Gift:
-	.string "Thanks for hearing me out.\n"
-	.string "I want you to have this!$"
+	.string "Gracias por escucharme.\n"
+	.string "¡Quiero que tengas esto!$"
 
 PokemonFanClub_Text_Chairman_Candy:
-	.string "It's a RARE CANDY that makes\n"
-	.string "POKéMON stronger.\p"
-	.string "I prefer making my POKéMON\n"
-	.string "stronger by battling, so you\l"
-	.string "can have it.$"
+	.string "Es un CARAMELO RARO que hace\n"
+	.string "a los POKéMON más fuertes.\p"
+	.string "Prefiero hacer más fuertes a\n"
+	.string "mis POKéMON combatiendo, así\l"
+	.string "que puedes quedártelo.$"
 
 PokemonFanClub_Text_Chairman_MoreTales:
-	.string "Hello, {PLAYER}!\p"
-	.string "Did you come see me about my\n"
-	.string "POKéMON again?\p"
-	.string "No? Oh… I had more tales to\n"
-	.string "tell…$"
+	.string "¡Hola, {PLAYER}!\p"
+	.string "¿Viniste a verme por mis\n"
+	.string "POKéMON otra vez?\p"
+	.string "¿No? Oh… Tenía más historias\n"
+	.string "que contar…$"
 
 PokemonFanClub_Text_Chairman_Disappointed:
-	.string "How disappointing…\p"
-	.string "Come back if you want to listen.$"
+	.string "Qué decepción…\p"
+	.string "Vuelve si quieres escuchar.$"
 
 PokemonFanClub_Text_Receptionist:
-	.string "Our CHAIRMAN is very vocal when\n"
-	.string "it comes to POKéMON…$"
+	.string "Nuestro PRESIDENTE habla mucho\n"
+	.string "cuando se trata de POKéMON…$"
 
 @=Clefairy=Guy=========================================================================================================
 PokemonFanClub_Text_ClefairyGuy_Adorable:
-	.string "I love the way CLEFAIRY waggles\n"
-	.string "its finger when it's trying to\l"
-	.string "use METRONOME.\p"
-	.string "It's so adorable!$"
+	.string "Me encanta cómo CLEFAIRY mueve\n"
+	.string "el dedo cuando intenta\l"
+	.string "usar METRÓNOMO.\p"
+	.string "¡Es tan adorable!$"
 
 PokemonFanClub_Text_ClefairyGuy_MakingDo:
-	.string "I love CLEFAIRY, but I could\n"
-	.string "never catch one.\p"
-	.string "So I'm making do with a\n"
-	.string "POKé DOLL that I found.$"
+	.string "Me encanta CLEFAIRY, pero nunca\n"
+	.string "pude atrapar uno.\p"
+	.string "Así que me conformo con un\n"
+	.string "POKéMUÑECO que encontré.$"
 
 PokemonFanClub_Text_ClefairyGuy_ReturnDoll:
-	.string "Oh, I see now. The girl who lost\n"
-	.string "this POKé DOLL is sad…\p"
-	.string "OK. Could you take this POKé DOLL\n"
-	.string "back to that poor little girl?\p"
-	.string "I'll befriend a real CLEFAIRY on\n"
-	.string "my own one day. No worries!$"
+	.string "Oh, ya entiendo. La niña que\n"
+	.string "perdió este POKéMUÑECO está\ltriste…\p"
+	.string "Vale. ¿Podrías devolver este\n"
+	.string "POKéMUÑECO a esa pobre niña?\p"
+	.string "Algún día me haré amigo de un\n"
+	.string "CLEFAIRY de verdad. ¡Sin problema!$"
 
 PokemonFanClub_Text_ClefairyGuy_GoingToGetOne:
-	.string "You watch. I'm going to get a\n"
-	.string "real CLEFAIRY as my friend.$"
+	.string "Ya verás. Voy a conseguir un\n"
+	.string "CLEFAIRY de verdad como amigo.$"
 
 @============================================================================================================================
 
 PokemonFanClub_Text_Teacher:
-	.string "Look at my darling BAYLEEF!\p"
-	.string "The leaf on its head is so cute!$"
+	.string "¡Mira mi querido BAYLEEF!\p"
+	.string "¡La hoja de su cabeza es\ntan mona!$"
 
 PokemonFanClub_Text_ClefairyDoll:
-	.string "It's a CLEFAIRY! Huh?\p"
-	.string "Oh, right. It's a CLEFAIRY POKé\n"
-	.string "DOLL.$"
+	.string "¡Es un CLEFAIRY! ¿Eh?\p"
+	.string "Ah, claro. Es un POKéMUÑECO\n"
+	.string "de CLEFAIRY.$"
 
 PokemonFanClub_Text_Bayleef:
-	.string "BAYLEEF: Li liif!$"
+	.string "BAYLEEF: ¡Li liif!$"
 
 PokemonFanClub_Text_Listen:
-	.string "Let's all listen politely to\n"
-	.string "other trainers.$"
+	.string "Escuchemos todos con educación\n"
+	.string "a otros entrenadores.$"
 
 PokemonFanClub_Text_Bragging:
-	.string "If someone brags, brag right\n"
-	.string "back!$"
+	.string "Si alguien presume, ¡presume\n"
+	.string "tú también!$"

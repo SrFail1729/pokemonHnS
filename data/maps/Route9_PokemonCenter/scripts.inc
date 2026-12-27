@@ -13,11 +13,11 @@ Route9_PokemonCenter_EventScript_Engineer2::
 	end
 
 Route9_PokemonCenter_Text_Engineer1:
-	.string "Sometimes us engineers come here\n"
-	.string "for our break. Or just to get away\l"
-	.string "from our MANAGER.\p"
-	.string "That guy is crazy.$"
+	.string "A veces los mecánicos venimos "
+	.string "aquí\nen el descanso. O para "
+	.string "alejarnos\lde nuestro "
+	.string "JEFE.\pEse tío está loco.$"
 
 Route9_PokemonCenter_Text_Engineer2:
-	.string "The POWER PLANT is very remote, so\n"
-	.string "I travel far for work.$"
+	.string "La CENTRAL DE ENERGÍA está "
+	.string "muy\nlejos, viajo mucho por trabajo.$"

@@ -292,56 +292,56 @@ SaffronStation_Movement_SlideLeft:
 	step_end
 
 SaffronMagnetTrainStation_Text_OfficerTrainHasntComeIn:
-    .string "The train hasn't come in…\p"
-    .string "I know! I'll carry the passengers\n"
-    .string "on my back!\p"
-    .string "That won't work.$"
+    .string "El tren aún no ha llegado…\p"
+    .string "¡Ya sé! ¡Llevaré a los pasajeros\n"
+    .string "a mi espalda!\p"
+    .string "Eso no funcionaría.$"
 
 SaffronMagnetTrainStation_Text_OfficerComingAboard:
-    .string "We'll soon depart for GOLDENROD.\p"
-    .string "Are you coming aboard?$"
+    .string "Pronto partiremos a CIUDAD TRIGAL.\p"
+    .string "¿Subes a bordo?$"
 
 SaffronMagnetTrainStation_Text_OfficerRightThisWay:
-    .string "May I see your rail PASS, please?\p"
-    .string "OK. Right this way, please.$"
+    .string "¿Puedo ver tu PASE del tren?\p"
+    .string "Vale. Por aquí, por favor.$"
 
 SaffronMagnetTrainStation_Text_OfficerNoRailPass:
-    .string "Sorry. You don't have a rail PASS.$"
+    .string "Lo siento. No tienes PASE del tren.$"
 
 SaffronMagnetTrainStation_Text_OfficerHopeToSeeYouAgain:
-    .string "We hope to see you again!$"
+    .string "¡Esperamos verte de nuevo!$"
 
 SaffronMagnetTrainStation_Text_OfficerArrivedInSaffron:
-    .string "We have arrived in SAFFRON.\p"
-    .string "We hope to see you again.$"
+    .string "Hemos llegado a CIUDAD AZAFRÁN.\p"
+    .string "Esperamos verte de nuevo.$"
 
 @=============================================================================================================================
 
 SaffronMagnetTrainStation_Text_Officer_TrainNotOperating:
-	.string "I'm sorry, but the MAGNET TRAIN\n"
-	.string "isn't operating now.$"
+	.string "Lo siento, pero el MAGNETOTRÉN\n"
+	.string "no está funcionando ahora.$"
 
 SaffronMagnetTrainStation_Text_GymGuide:
-	.string "The MAGNET TRAIN is a super-modern\n"
-	.string "rail liner that uses electricity\p"
-	.string "and magnets to attain incredible\n"
-	.string "speed.\p"
-	.string "However, if there isn't any\n"
-	.string "electricity…$"
+	.string "El MAGNETOTRÉN es un tren\n"
+	.string "ultramoderno que usa electricidad\p"
+	.string "e imanes para alcanzar una velocidad\n"
+	.string "increíble.\p"
+	.string "Sin embargo, si no hay\n"
+	.string "electricidad…$"
 
 SaffronMagnetTrainStation_Text_GymGuide_ReturnedPart:
-	.string "Whew…\p"
-	.string "How many times have I gone back\n"
-	.string "and forth between KANTO and JOHTO?$"
+	.string "Uf…\p"
+	.string "¿Cuántas veces he ido y venido\n"
+	.string "entre KANTO y JOHTO?$"
 
 SaffronMagnetTrainStation_Text_Teacher:
-	.string "Before the MAGNET TRAIN STATION\n"
-	.string "was built, there was a house there.\p"
-	.string "A little girl named COPYCAT used\n"
-	.string "to live there.$"
+	.string "Antes de que se construyera la\n"
+	.string "ESTACIÓN DEL MAGNETOTRÉN, allí\l"
+	.string "había una casa.\p"
+	.string "Una niña llamada MIMÍ vivía allí.$"
 
 SaffronMagnetTrainStation_Text_Lass:
-	.string "Hi. Do you have a rail PASS?\n"
-	.string "I have one.\p"
-	.string "All the people in SAFFRON who ride\n"
-	.string "the MAGNET TRAIN have PASSES.$"
+	.string "Hola. ¿Tienes un PASE del tren?\n"
+	.string "Yo tengo uno.\p"
+	.string "Toda la gente de AZAFRÁN que viaja\n"
+	.string "en el MAGNETOTRÉN tiene PASE.$"

@@ -75,33 +75,33 @@ SSAqua_RoomSSE_Movement_PlayerEnter:
     step_end
 
 SSAqua_RoomSSE_Text_CantFindGranddaughter:
-    .string "Oh, hello…\p"
-    .string "I still can't find my\n"
-    .string "granddaughter.\p"
-    .string "If she's on the ship,\n"
-    .string "that's OK.\p"
-    .string "She's an energetic child,\n"
-    .string "so she may be bugging someone\l"
-    .string "I'm worried…$"
+    .string "Oh, hola…\p"
+    .string "Todavía no encuentro a mi\n"
+    .string "nieta.\p"
+    .string "Si está en el barco,\n"
+    .string "no pasa nada.\p"
+    .string "Es una niña muy activa,\n"
+    .string "así que puede estar molestando\la alguien…\l"
+    .string "Estoy preocupado…$"
 
 SSAqua_RoomSSE_Text_EntertainedGranddaughter:
-    .string "{PLAYER}, was it?\n"
-    .string "I heard you entertained my\l"
-    .string "granddaughter.\p"
-    .string "I want to thank you for that.$"
+    .string "¿Eres {PLAYER}?\n"
+    .string "Me han dicho que has\l"
+    .string "entretenido a mi nieta.\p"
+    .string "Quiero darte las gracias por eso.$"
 
 SSAqua_RoomSSE_Text_GrandpaHaveThis:
-    .string "I know! I'd like you\n"
-    .string "to have this!$"
+    .string "¡Ya sé! Quiero que\n"
+    .string "¡tengas esto!$"
 
 SSAqua_RoomSSE_Text_GrandpaTravelling:
-    .string "We're traveling around\n"
-    .string "the world.$"
+    .string "Estamos viajando por\n"
+    .string "todo el mundo.$"
 
 SSAqua_RoomSSE_Text_GranddaughterWasPlaying:
-    .string "Grandpa, here I am!\n"
-    .string "I was playing with\l"
-    .string "the CAPTAIN and this person!$"
+    .string "¡Abuelo, aquí estoy!\n"
+    .string "Estaba jugando con\l"
+    .string "¡el CAPITÁN y esta persona!$"
 
 SSAqua_RoomSSE_Text_GranddaughterHadFun:
-    .string "I had lots of fun playing!$"
+    .string "¡Me divertí mucho jugando!$"

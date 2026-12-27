@@ -240,43 +240,43 @@ SSAqua_1F_Movement_GrandpaLeave:
 	step_end
 
 SSAqua_1F_Text_Sailor1_ToVermilion:
-    .string "FAST SHIP S.S.AQUA is en route to\n"
-    .string "VERMILION CITY.\p"
-    .string "We will make an announcement when\n"
-    .string "we arrive.$"
+    .string "El BARCO RÁPIDO S.S. Aqua va\n"
+    .string "rumbo a CIUDAD CARMÍN.\p"
+    .string "Avisaremos por megafonía cuando\n"
+    .string "lleguemos.$"
 
 SSAqua_1F_Text_Sailor1_ToOlivine:
-    .string "FAST SHIP S.S.AQUA is en route to\n"
-    .string "OLIVINE CITY.\p"
-    .string "We will make an announcement when\n"
-    .string "we arrive.$"
+    .string "El BARCO RÁPIDO S.S. Aqua va\n"
+    .string "rumbo a CIUDAD OLIVO.\p"
+    .string "Avisaremos por megafonía cuando\n"
+    .string "lleguemos.$"
 
 SSAqua_1F_Text_Sailor2_FirstTime:
-    .string "Here's your cabin.\p"
-    .string "If your POKéMON are hurt, take a\n"
-    .string "nap in the bed.\p"
-    .string "That will heal them.$"
+    .string "Aquí está tu camarote.\p"
+    .string "Si tus POKéMON están heridos,\n"
+    .string "echa una siesta en la cama.\p"
+    .string "Así se curarán.$"
 
 SSAqua_1F_Text_Sailor3:
-    .string "The passengers are all trainers.\p"
-    .string "They're all itching to battle in\n"
-    .string "their cabins.$"
+    .string "Todos los pasajeros son\p"
+    .string "entrenadores y están deseando\n"
+    .string "combatir en sus camarotes.$"
 
 SSAqua_1F_Text_Grandpa:
-    .string "Whoa! Excuse me. I was in a hurry!\p"
-    .string "My granddaughter is missing!\p"
-    .string "She's just a wee girl. If you see\n"
-    .string "her, please let me know!$"
+    .string "¡Uy! ¡Perdona, tenía prisa!\p"
+    .string "¡Mi nieta ha desaparecido!\p"
+    .string "Es solo una niña pequeña. Si la\n"
+    .string "ves, ¡avísame, por favor!$"
 
 SSAqua_1F_Text_Sailor1_InOlivine:
-    .string "FAST SHIP S.S.AQUA has arrived in\n"
-    .string "OLIVINE CITY.$"
+    .string "El BARCO RÁPIDO S.S. Aqua ha\n"
+    .string "llegado a CIUDAD OLIVO.$"
 
 SSAqua_1F_Text_Sailor1_InVermilion:
-    .string "FAST SHIP S.S.AQUA has arrived in\n"
-    .string "VERMILION CITY.$"
+    .string "El BARCO RÁPIDO S.S. Aqua ha\n"
+    .string "llegado a CIUDAD CARMÍN.$"
 
 
 SSAqua_1F_Text_SailorDoorArrived:
-    .string "We have arrived in VERMILION CITY.\n"
-    .string "Would you like to disembark?$"
+    .string "Hemos llegado a CIUDAD CARMÍN.\n"
+    .string "¿Quieres desembarcar?$"

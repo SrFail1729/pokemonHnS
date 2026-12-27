@@ -33,64 +33,64 @@ Route8_EventScript_Tom::
 	end
 
 Route8_Text_BikerDwayneSeen:
-	.string "We're the KANTO POKéMON FEDERATION\n"
-	.string "trainer group.\p"
-	.string "We'll drive you under our wheels!$"
+	.string "Somos el grupo de entrenadores\n"
+	.string "FEDERACIÓN POKéMON DE KANTO.\p"
+	.string "¡Te pasaremos por encima con\nnuestras ruedas!$"
 
 Route8_Text_BikerDwayneBeaten:
-	.string "S-sorry!$"
+	.string "¡P-perdón!$"
 
 Route8_Text_BikerDwayneAfter:
-	.string "The KANTO POKéMON FEDERATION will\n"
-	.string "never fall!$"
+	.string "¡La FEDERACIÓN POKéMON DE KANTO\n"
+	.string "nunca caerá!$"
 
 Route8_Text_BikerHarrisSeen:
-	.string "The cops shut down our\n"
-	.string "UNDERGROUND PATH!\p"
-	.string "That really fries me!$"
+	.string "¡La policía cerró nuestra\n"
+	.string "VÍA SUBTERRÁNEA!\p"
+	.string "¡Eso me fríe!$"
 
 Route8_Text_BikerHarrisBeaten:
-	.string "F-forgive me!$"
+	.string "¡P-perdóname!$"
 
 Route8_Text_BikerHarrisAfter:
-	.string "Wiped out by some punk from\n"
+	.string "Derrotado por un gamberro de\n"
 	.string "JOHTO…$"
 
 Route8_Text_BikerZekeSeen:
-	.string "We're the KANTO POKéMON FEDERA-\n"
-	.string "TION!\n"
-	.string "Right on!$"
+	.string "¡Somos la FEDERACIÓN POKéMON\n"
+	.string "DE KANTO!\n"
+	.string "¡Eso es!$"
 
 Route8_Text_BikerZekeBeaten:
-	.string "Yikes! Sorry!$"
+	.string "¡Ay! ¡Perdón!$"
 
 Route8_Text_BikerZekeAfter:
-	.string "We'll try not to disturb anyone\n"
-	.string "from now on…$"
+	.string "Intentaremos no molestar a nadie\n"
+	.string "de ahora en adelante…$"
 
 Route8_Text_SupernerdSamSeen:
-	.string "How does the MAGNET TRAIN work?$"
+	.string "¿Cómo funciona el MAGNETOTRÉN?$"
 
 Route8_Text_SupernerdSamBeaten:
-	.string "I just want to see the MAGNET\n"
-	.string "TRAIN…$"
+	.string "Solo quiero ver el\n"
+	.string "MAGNETOTRÉN…$"
 
 Route8_Text_SupernerdSamAfter:
-	.string "The power of magnets is awesome!$"
+	.string "¡El poder de los imanes asombra!$"
 
 Route8_Text_SupernerdTomSeen:
-	.string "Hm… You've got many GYM BADGES.$"
+	.string "Mmm… Tienes muchas MEDALLAS.$"
 
 Route8_Text_SupernerdTomBeaten:
-	.string "Just as I thought… You're tough!$"
+	.string "Como pensaba… ¡Eres duro!$"
 
 Route8_Text_SupernerdTomAfter:
-	.string "GYM BADGES give you advantages in\n"
-	.string "battles.$"
+	.string "Las MEDALLAS DE GIMNASIO dan\n"
+	.string "ventajas en combate.$"
 
 Route8_Text_LockedDoor:
-	.string "It's locked…$"
+	.string "Está cerrada con llave…$"
 
 Route8_Text_UndergroundPathSign:
-	.string "The flyer's torn.\p"
-	.string "It's impossible to read…$"
+	.string "El folleto está roto.\p"
+	.string "Es imposible leerlo…$"

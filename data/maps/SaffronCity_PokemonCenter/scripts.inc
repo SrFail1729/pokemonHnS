@@ -25,25 +25,25 @@ SaffronCity_PokemonCenter_EventScript_Youngster::
 	end
 
 SaffronCity_PokemonCenter1F_Text_Teacher:
-	.string "What are JOHTO's POKéMON CENTERS\n"
-	.string "like?\p"
-	.string "…Oh, I see. So they're not much\n"
-	.string "different from the ones in KANTO.\p"
-	.string "I can go to JOHTO without\n"
-	.string "worrying, then!$"
+	.string "¿Cómo son los CENTROS POKéMON\n"
+	.string "de JOHTO?\p"
+	.string "…Ah, ya veo. Así que no son muy\n"
+	.string "distintos de los de KANTO.\p"
+	.string "¡Entonces puedo ir a JOHTO sin\n"
+	.string "preocuparme!$"
 
 SaffronCity_PokemonCenter1F_Text_Fisher:
-	.string "I just happened to come through\n"
-	.string "ROCK TUNNEL.\p"
-	.string "There was some commotion at the\n"
-	.string "POWER PLANT.$"
+	.string "Acabo de pasar por el\n"
+	.string "TÚNEL ROCA.\p"
+	.string "Había cierto revuelo en la\n"
+	.string "CENTRAL DE ENERGÍA.$"
 
 SaffronCity_PokemonCenter1F_Text_Fisher_ReturnedPart:
-	.string "There's an odd cave in CERULEAN.\p"
-	.string "As a pro HIKER, I should explore it,\n"
-	.string "but that place scares even me.$"
+	.string "Hay una cueva extraña en\nCIUDAD CELESTE.\p"
+	.string "Como MONTAÑERO profesional, debería\nexplorarla, pero me da miedo\l"
+	.string "incluso a mí.$"
 
 SaffronCity_PokemonCenter1F_Text_Youngster:
-	.string "SILPH CO.'s HEAD OFFICE and the\n"
-	.string "MAGNET TRAIN STATION--they're the\l"
-	.string "places to see in SAFFRON.$"
+	.string "La SEDE CENTRAL de SILPH S.A. y la\n"
+	.string "ESTACIÓN DEL MAGNETOTRÉN son los\l"
+	.string "sitios que hay que ver en AZAFRÁN.$"
