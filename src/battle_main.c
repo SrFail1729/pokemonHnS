@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle.h"
+#include "battle_bg.h"
 #include "battle_anim.h"
 #include "battle_ai_script_commands.h"
 #include "battle_arena.h"
@@ -38,6 +39,7 @@
 #include "random.h"
 #include "recorded_battle.h"
 #include "roamer.h"
+#include "trig.h"
 #include "safari_zone.h"
 #include "scanline_effect.h"
 #include "sound.h"
@@ -2742,7 +2744,10 @@ void VBlankCB_Battle(void)
     SetGpuReg(REG_OFFSET_BG1VOFS, gBattle_BG1_Y);
     SetGpuReg(REG_OFFSET_BG2HOFS, gBattle_BG2_X);
     SetGpuReg(REG_OFFSET_BG2VOFS, gBattle_BG2_Y);
-    SetGpuReg(REG_OFFSET_BG3HOFS, gBattle_BG3_X);
+    // PROTOTIPO fondo rico: deriva de camara +-1 px calculada por la
+    // tarea de battle_bg.c (0 fuera del terreno prototipo y dormida
+    // durante animaciones/fades, para no pelear con sacudidas).
+    SetGpuReg(REG_OFFSET_BG3HOFS, gBattle_BG3_X + gBattleBgDriftX);
     SetGpuReg(REG_OFFSET_BG3VOFS, gBattle_BG3_Y);
     SetGpuReg(REG_OFFSET_WIN0H, gBattle_WIN0H);
     SetGpuReg(REG_OFFSET_WIN0V, gBattle_WIN0V);

@@ -1,6 +1,10 @@
 #include "global.h"
 #include "battle.h"
+#include "constants/battle.h"
+#include "scanline_effect.h"
+#include "battle_anim.h"
 #include "battle_bg.h"
+#include "battle_gfx_sfx_util.h"
 #include "battle_main.h"
 #include "battle_message.h"
 #include "battle_setup.h"
@@ -1922,4 +1926,342 @@ bool8 LoadChosenBattleElement(u8 caseId)
     }
 
     return ret;
+}
+
+// PROTOTIPO fondo rico (hierba alta _2): evolucion natural Gen 4/5 en GBA.
+// Banda de foco cuantizada (fondo lejano mas oscuro, centro limpio, como
+// la profundidad de Gen 4), charco de luz calida en las plataformas
+// (paleta), sombras de contacto con color para ambos lados, deriva de
+// camara de +-1 px con Pokemon y sombra anclados a la plataforma, e idle
+// constante estilo Gen 5 (respiracion afin sutil + bob de 1 px).
+// Sin primer plano silueta ni enfriado: leian HD-2D/indie, ajenos a
+// Pokemon (criterio de Ivan). Todo se duerme durante animaciones de
+// movimientos y fades, y se rearma despues y tras reshow.
+#define RICH_SHADOW_GFXTAG 55129
+#define RICH_SHADOW_PALTAG 55131 // 55039 colisiona con TAG_HEALTHBOX_PAL (0xD6FF)
+
+s16 gBattleBgDriftX;
+static s16 sRichPlayerShadowIds[4];
+
+static const u16 sRichShadowPalette[] =
+{
+    RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0),
+    RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0), RGB(5, 13, 10),
+    RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0),
+    RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0), RGB(0, 0, 0),
+};
+
+static const struct SpritePalette sRichShadowSpritePalette =
+{
+    .data = sRichShadowPalette,
+    .tag = RICH_SHADOW_PALTAG,
+};
+
+static const struct OamData sRichPlayerShadowOamData =
+{
+    .y = 0,
+    .affineMode = ST_OAM_AFFINE_OFF,
+    .objMode = ST_OAM_OBJ_NORMAL,
+    .mosaic = FALSE,
+    .bpp = ST_OAM_4BPP,
+    .shape = SPRITE_SHAPE(32x8),
+    .x = 0,
+    .matrixNum = 0,
+    .size = SPRITE_SIZE(32x8),
+    .tileNum = 0,
+    .priority = 2,
+    .paletteNum = 0,
+    .affineParam = 0,
+};
+
+static const struct SpriteTemplate sRichPlayerShadowTemplate =
+{
+    .tileTag = RICH_SHADOW_GFXTAG,
+    .paletteTag = RICH_SHADOW_PALTAG,
+    .oam = &sRichPlayerShadowOamData,
+    .anims = gDummySpriteAnimTable,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = SpriteCallbackDummy,
+};
+
+// data[0] scanline armado, data[1] temporizador,
+// data[2..3] sombras del jugador (posiciones izquierda/derecha),
+// data[4..5] colores originales de plataforma, data[6] paleta guardada,
+// data[7] mascara de idle aplicado, data[8..11] x2 aplicado por battler,
+// data[12..15] y2 aplicado por battler.
+static u16 RichBlendToward(u16 color, u16 target, s32 amount)
+{
+    s32 r = (color & 31) + (((target & 31) - (color & 31)) * amount) / 16;
+    s32 g = ((color >> 5) & 31) + ((((target >> 5) & 31) - ((color >> 5) & 31)) * amount) / 16;
+    s32 b = ((color >> 10) & 31) + ((((target >> 10) & 31) - ((color >> 10) & 31)) * amount) / 16;
+    return RGB(r, g, b);
+}
+
+static void RichRestoreIdle(struct Task *task)
+{
+    s32 i;
+    for (i = 0; i < MAX_BATTLERS_COUNT; i++)
+    {
+        struct Sprite *sprite;
+        if (!(task->data[7] & (1 << i)) || i >= gBattlersCount)
+            continue;
+        sprite = &gSprites[gBattlerSpriteIds[i]];
+        if (sprite->inUse)
+        {
+            if (sprite->x2 == task->data[8 + i])
+                sprite->x2 = 0;
+            if (sprite->y2 == task->data[12 + i])
+                sprite->y2 = 0;
+            if (sprite->oam.affineMode != ST_OAM_AFFINE_OFF)
+                SetSpriteRotScale(gBattlerSpriteIds[i], 0x100, 0x100, 0);
+        }
+    }
+    task->data[7] = 0;
+}
+
+static void RichDisarm(struct Task *task)
+{
+    if (task->data[0])
+    {
+        gScanlineEffect.state = 3;
+        SetGpuReg(REG_OFFSET_BLDCNT, 0);
+        SetGpuReg(REG_OFFSET_BLDY, 0);
+        task->data[0] = 0;
+    }
+    RichRestoreIdle(task);
+    gBattleBgDriftX = 0;
+}
+
+static bool8 RichBattlerAtRest(u8 battlerId)
+{
+    struct Sprite *sprite = &gSprites[gBattlerSpriteIds[battlerId]];
+    return sprite->inUse
+        && IsBattlerSpritePresent(battlerId)
+        && !sprite->invisible
+        && !gBattleSpritesDataPtr->battlerData[battlerId].behindSubstitute
+        && sprite->callback == SpriteCallbackDummy
+        && sprite->affineAnimEnded
+        && !sprite->affineAnimPaused
+        && sprite->oam.affineMode != ST_OAM_AFFINE_OFF
+        && sprite->x == GetBattlerSpriteCoord(battlerId, BATTLER_COORD_X)
+        && sprite->y == GetBattlerSpriteDefault_Y(battlerId);
+}
+
+static void RichUpdatePlayerShadows(struct Task *task)
+{
+    s32 pos;
+    u8 paletteNum = LoadSpritePalette(&sRichShadowSpritePalette);
+
+    // La sombra enemiga existente usa el mismo tag de paleta pero nadie
+    // la cargaba: cargarla aqui le da su color verde azulado (con color,
+    // nunca gris) y corrige su paletteNum.
+    if (paletteNum != 0xFF)
+    {
+        s32 i;
+        for (i = 0; i < gBattlersCount; i++)
+        {
+            u8 shadowId;
+            if (GetBattlerSide(i) == B_SIDE_PLAYER)
+                continue;
+            shadowId = gBattleSpritesDataPtr->healthBoxesData[i].shadowSpriteId;
+            if (shadowId < MAX_SPRITES && gSprites[shadowId].inUse
+                && gSprites[shadowId].template != NULL
+                && gSprites[shadowId].template->tileTag == RICH_SHADOW_GFXTAG)
+            {
+                gSprites[shadowId].oam.paletteNum = paletteNum;
+                // Prioridad 3 queda tras BG3; 2 la pone sobre el terreno
+                // y tras el Pokemon por subprioridad.
+                gSprites[shadowId].oam.priority = 2;
+                // Gen 4: sombra siempre, tambien con elevacion 0. El
+                // propio callback la oculta en animaciones/Sustituto.
+                if (IsBattlerSpritePresent(i))
+                    gSprites[shadowId].callback = SpriteCB_EnemyShadow;
+            }
+        }
+    }
+
+    for (pos = 0; pos < 2; pos++)
+    {
+        u8 battlerId = GetBattlerAtPosition(pos == 0 ? B_POSITION_PLAYER_LEFT : B_POSITION_PLAYER_RIGHT);
+        s32 part;
+        if (battlerId >= gBattlersCount)
+            continue;
+        // Dos mitades sin afin (la matriz afin de la sombra se perdia):
+        // sombra ancha de plataforma propia, mas grande y baja (Gen 4).
+        for (part = 0; part < 2; part++)
+        {
+            s16 shadowId = sRichPlayerShadowIds[pos * 2 + part];
+            struct Sprite *shadow;
+            struct Sprite *mon;
+            s16 offsetX = (part == 0) ? -14 : 14;
+
+            if (shadowId < 0 || shadowId >= MAX_SPRITES
+                || !gSprites[shadowId].inUse
+                || gSprites[shadowId].template != &sRichPlayerShadowTemplate
+                || gSprites[shadowId].data[0] != battlerId)
+            {
+                // Primera vez o tras reshow (ResetSpriteData): recrear
+                // solo si la hoja de la sombra sigue cargada.
+                if (GetSpriteTileStartByTag(RICH_SHADOW_GFXTAG) == 0xFFFF)
+                {
+                    sRichPlayerShadowIds[pos * 2 + part] = -1;
+                    continue;
+                }
+                shadowId = CreateSprite(&sRichPlayerShadowTemplate,
+                                        GetBattlerSpriteCoord(battlerId, BATTLER_COORD_X) + offsetX,
+                                        GetBattlerSpriteCoord(battlerId, BATTLER_COORD_Y) + 26,
+                                        0xC8);
+                if (shadowId >= MAX_SPRITES)
+                {
+                    sRichPlayerShadowIds[pos * 2 + part] = -1;
+                    continue;
+                }
+                sRichPlayerShadowIds[pos * 2 + part] = shadowId;
+                gSprites[shadowId].data[0] = battlerId;
+            }
+            shadow = &gSprites[shadowId];
+            mon = &gSprites[gBattlerSpriteIds[battlerId]];
+            shadow->x = mon->x + offsetX;
+            shadow->x2 = mon->x2;
+            shadow->y = GetBattlerSpriteCoord(battlerId, BATTLER_COORD_Y) + 26;
+            shadow->y2 = 0;
+            shadow->invisible = !mon->inUse || mon->invisible
+                || !IsBattlerSpritePresent(battlerId)
+                || gBattleSpritesDataPtr->battlerData[battlerId].behindSubstitute;
+        }
+    }
+}
+
+static void Task_BattleRichBg(u8 taskId)
+{
+    struct Task *task = &gTasks[taskId];
+    s32 i;
+
+    if (!gMain.inBattle)
+    {
+        RichDisarm(task);
+        DestroyTask(taskId);
+        return;
+    }
+    // La sombra sigue al Pokemon incluso dormidos (animaciones incluidas).
+    RichUpdatePlayerShadows(task);
+    if (gAnimScriptActive || gPaletteFade.active)
+    {
+        RichDisarm(task);
+        return;
+    }
+    task->data[1]++;
+
+    if (!task->data[0] && gScanlineEffect.state == 0)
+    {
+        struct ScanlineEffectParams params;
+        params.dmaDest = (void *)&REG_BLDY;
+        params.dmaControl = SCANLINE_EFFECT_DMACNT_16BIT;
+        params.initState = 1;
+        params.unused9 = 0;
+        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN);
+        ScanlineEffect_SetParams(params);
+        task->data[0] = 1;
+        // Charco de luz calida: los indices 3 y 13 son el interior y el
+        // brillo de ambas plataformas en tall_grass_2. Se calientan desde
+        // el color original guardado, sin componer en cada rearme y
+        // respetando la paleta de la hora (manana/noche).
+        if (!task->data[6])
+        {
+            task->data[4] = gPlttBufferUnfaded[BG_PLTT_ID(2) + 3];
+            task->data[5] = gPlttBufferUnfaded[BG_PLTT_ID(2) + 13];
+            task->data[6] = 1;
+        }
+        gPlttBufferUnfaded[BG_PLTT_ID(2) + 3] = RichBlendToward(task->data[4], RGB(29, 30, 14), 3);
+        gPlttBufferFaded[BG_PLTT_ID(2) + 3] = gPlttBufferUnfaded[BG_PLTT_ID(2) + 3];
+        gPlttBufferUnfaded[BG_PLTT_ID(2) + 13] = RichBlendToward(task->data[5], RGB(30, 31, 18), 3);
+        gPlttBufferFaded[BG_PLTT_ID(2) + 13] = gPlttBufferUnfaded[BG_PLTT_ID(2) + 13];
+    }
+
+    // Deriva de camara +-1 px cuantizada por cuartos (128 frames por
+    // estado: 0, +1, 0, -1); solo con BG3 en su sitio.
+    if (gBattle_BG3_X == 0 && gBattle_BG3_Y == 0)
+    {
+        s32 quarter = (task->data[1] >> 7) & 3;
+        gBattleBgDriftX = (quarter == 1) ? 1 : (quarter == 3) ? -1 : 0;
+    }
+    else
+        gBattleBgDriftX = 0;
+
+    // Idle Gen 5: respiracion afin +-2 % y bob de 1 px, desfasado por
+    // battler. Cede ante cualquier animacion (gAnimScriptActive arriba)
+    // y solo actua sobre sprites en reposo en su plataforma.
+    for (i = 0; i < gBattlersCount; i++)
+    {
+        struct Sprite *sprite = &gSprites[gBattlerSpriteIds[i]];
+        s16 squash;
+        if (!RichBattlerAtRest(i))
+        {
+            if (task->data[7] & (1 << i))
+            {
+                if (sprite->inUse)
+                {
+                    if (sprite->x2 == task->data[8 + i])
+                        sprite->x2 = 0;
+                    if (sprite->y2 == task->data[12 + i])
+                        sprite->y2 = 0;
+                    if (sprite->oam.affineMode != ST_OAM_AFFINE_OFF)
+                        SetSpriteRotScale(gBattlerSpriteIds[i], 0x100, 0x100, 0);
+                }
+                task->data[7] &= ~(1 << i);
+            }
+            continue;
+        }
+        squash = Sin(((task->data[1] * 256) / 96 + i * 64) & 0xFF, 5);
+        SetSpriteRotScale(gBattlerSpriteIds[i], 0x100 + squash, 0x100 - squash, 0);
+        sprite->x2 = gBattleBgDriftX;
+        sprite->y2 = (squash >= 3) ? 1 : 0;
+        task->data[7] |= (1 << i);
+        task->data[8 + i] = sprite->x2;
+        task->data[12 + i] = sprite->y2;
+    }
+}
+
+void StartBattleRichBg(void)
+{
+    int i, buf, taskId;
+    if (gBattleTerrain != BATTLE_TERRAIN_GRASS
+        || gSaveBlock2Ptr->optionsNewBackgrounds != 1
+        || (gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_RECORDED_LINK
+                                | BATTLE_TYPE_SAFARI | BATTLE_TYPE_WALLY_TUTORIAL)))
+        return;
+    if (FindTaskIdByFunc(Task_BattleRichBg) != TASK_NONE)
+        return;
+    // Banda de foco cuantizada en pasos de 12 filas, sin degradado suave:
+    // arboles/cielo lejanos oscuros, ambos Pokemon y plataformas limpios,
+    // borde inferior oscuro y caja de texto intacta.
+    for (buf = 0; buf < 2; buf++)
+    {
+        for (i = 0; i < 160; i++)
+        {
+            u16 v = 0;
+            if (i < 12)
+                v = 4;
+            else if (i < 24)
+                v = 3;
+            else if (i < 36)
+                v = 2;
+            else if (i < 48)
+                v = 1;
+            else if (i >= 104 && i < 108)
+                v = 1;
+            else if (i >= 108 && i < 112)
+                v = 2;
+            gScanlineEffectRegBuffers[buf][i] = v;
+        }
+    }
+    gBattleBgDriftX = 0;
+    taskId = CreateTask(Task_BattleRichBg, 0);
+    gTasks[taskId].data[2] = -1;
+    gTasks[taskId].data[3] = -1;
+    sRichPlayerShadowIds[0] = -1;
+    sRichPlayerShadowIds[1] = -1;
+    sRichPlayerShadowIds[2] = -1;
+    sRichPlayerShadowIds[3] = -1;
 }
