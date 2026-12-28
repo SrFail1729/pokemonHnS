@@ -133,6 +133,8 @@ extern const struct PokedexEntry gPokedexEntries[];
 
 
 static const u8 sText_No000[] = _("{NO}000");
+// ES UX/UI frente D: abreviatura Esmeralda en DATOS; POTENCIA quedaba tapada por la insignia fisico/especial.
+static const u8 sText_PotShort[] = _("POT.");
 static const u8 sCaughtBall_Gfx[] = INCBIN_U8("graphics/pokedex/caught_ball.4bpp");
 static const u8 sText_TenDashes[] = _("----------");
 ALIGNED(4) static const u8 sExpandedPlaceholder_PokedexDescription[] = _("");
@@ -4377,6 +4379,17 @@ static void PrintStatsScreenTextSmallWhite(u8 windowId, const u8* str, u8 left, 
 
     AddTextPrinterParameterized4(windowId, 0, left, top, 0, 0, color, 0, str);
 }
+// ES UX/UI frente D: nombre de habilidad sin sombra oscura (TEXT_DYNAMIC_COLOR_6),
+// que asomaba como resto negro bajo los glifos sobre la banda roja.
+static void PrintStatsScreenAbilityName(u8 windowId, const u8* str, u8 left, u8 top)
+{
+    u8 color[3];
+    color[0] = TEXT_COLOR_TRANSPARENT;
+    color[1] = TEXT_COLOR_WHITE;
+    color[2] = TEXT_COLOR_TRANSPARENT;
+
+    AddTextPrinterParameterized4(windowId, 0, left, top, 0, 0, color, 0, str);
+}
 
 //Type Icon
 static void SetSpriteInvisibility(u8 spriteArrayId, bool8 invisible)
@@ -4994,7 +5007,7 @@ static void LoadTilesetTilemapHGSS(u8 page)
 static u8 ShowSplitIcon(u32 split)
 {
     if (sPokedexView->splitIconSpriteId == 0xFF)
-        sPokedexView->splitIconSpriteId = CreateSprite(&sSpriteTemplate_SplitIcons, 139, 90, 0);
+        sPokedexView->splitIconSpriteId = CreateSprite(&sSpriteTemplate_SplitIcons, 135, 90, 0); // ES UX/UI frente D: 139->135, hueco tras POT. y antes del valor
 
     gSprites[sPokedexView->splitIconSpriteId].invisible = FALSE;
     StartSpriteAnim(&gSprites[sPokedexView->splitIconSpriteId], split);
@@ -5315,7 +5328,7 @@ static void Task_HandleStatsScreenInput(u8 taskId)
         PrintStatsScreen_Moves_Description(taskId);
 
         FillWindowPixelRect(WIN_STATS_MOVES_BOTTOM, PIXEL_FILL(0), 50, 0, 20, 16);
-        FillWindowPixelRect(WIN_STATS_MOVES_BOTTOM, PIXEL_FILL(0), 120, 0, 20, 16);
+        FillWindowPixelRect(WIN_STATS_MOVES_BOTTOM, PIXEL_FILL(0), 116, 0, 20, 16); // ES UX/UI frente D: cubre el valor de precision desplazado
         PrintStatsScreen_Moves_Bottom(taskId);
     }
     if (JOY_REPEAT(DPAD_DOWN) && sPokedexView->moveSelected < sPokedexView->movesTotal -1 )
@@ -5330,7 +5343,7 @@ static void Task_HandleStatsScreenInput(u8 taskId)
         PrintStatsScreen_Moves_Description(taskId);
 
         FillWindowPixelRect(WIN_STATS_MOVES_BOTTOM, PIXEL_FILL(0), 50, 0, 20, 16);
-        FillWindowPixelRect(WIN_STATS_MOVES_BOTTOM, PIXEL_FILL(0), 120, 0, 20, 16);
+        FillWindowPixelRect(WIN_STATS_MOVES_BOTTOM, PIXEL_FILL(0), 116, 0, 20, 16); // ES UX/UI frente D: cubre el valor de precision desplazado
         PrintStatsScreen_Moves_Bottom(taskId);
     }
 
@@ -5598,7 +5611,7 @@ static void PrintStatsScreen_Moves_BottomText(u8 taskId)
     u8 moves_y = 3;
     if (gTasks[taskId].data[5] == 0)
     {
-        PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, gText_Power,  moves_x, moves_y);
+        PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, sText_PotShort,  moves_x, moves_y); // ES UX/UI frente D: POT. en vez de POTENCIA
         PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, gText_Accuracy2,  moves_x + 66, moves_y);
     }
     else
@@ -5630,7 +5643,7 @@ static void PrintStatsScreen_Moves_Bottom(u8 taskId)
             StringCopy(gStringVar1, gText_ThreeDashes);
         else
             ConvertIntToDecimalStringN(gStringVar1, gBattleMoves[move].power, STR_CONV_MODE_RIGHT_ALIGN, 3);
-        PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, gStringVar1, moves_x + 45, moves_y);
+        PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, gStringVar1, moves_x + 43, moves_y); // ES UX/UI frente D: +45->+43, respiro tras la insignia
         //Physical/Special Split from BE
         DestroySplitIcon();
         if (gSaveBlock2Ptr->optionStyle == 0)
@@ -5640,7 +5653,7 @@ static void PrintStatsScreen_Moves_Bottom(u8 taskId)
             StringCopy(gStringVar1, gText_ThreeDashes);
         else
             ConvertIntToDecimalStringN(gStringVar1, gBattleMoves[move].accuracy, STR_CONV_MODE_RIGHT_ALIGN, 3);
-        PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, gStringVar1,  moves_x + 114, moves_y);
+        PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, gStringVar1,  moves_x + 110, moves_y); // ES UX/UI frente D: +114->+110, margen derecho
     }
     else //Appeal + Jam
     {
@@ -5771,7 +5784,7 @@ static void PrintStatsScreen_Left(u8 taskId)
     u8 base_i = 0;
     u8 base_y = 5;
     u32 align_x;
-    u8 total_x = 93;
+    u8 total_x = 91; // ES UX/UI frente D: 93->91, margen derecho en CREC./amistad/grupos
     u8 strEV[25];
     u8 strBase[14];
     u8 EVs[6] = {sPokedexView->sPokemonStats.evYield_HP, sPokedexView->sPokemonStats.evYield_Speed, sPokedexView->sPokemonStats.evYield_Attack, sPokedexView->sPokemonStats.evYield_SpAttack, sPokedexView->sPokemonStats.evYield_Defense, sPokedexView->sPokemonStats.evYield_SpDefense};
@@ -5967,20 +5980,20 @@ static void PrintStatsScreen_Left(u8 taskId)
         u32 catchRate = sPokedexView->sPokemonStats.catchRate;
         u32 growthRate = sPokedexView->sPokemonStats.growthRate;
 
-        //Catch rate
+        //Catch rate // ES UX/UI frente D: valor en base_x+46 (antes +43), hueco tras CAPT.%:
         PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate, base_x, base_y + base_y_offset*base_i);
         if (catchRate <= 10)
-            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_Legend, base_x + x_offset_column, base_y + base_y_offset*base_i);
+            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_Legend, base_x + 46, base_y + base_y_offset*base_i);
         else if (catchRate <= 70)
-            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_VeryHard, base_x + x_offset_column, base_y + base_y_offset*base_i);
+            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_VeryHard, base_x + 46, base_y + base_y_offset*base_i);
         else if (catchRate <= 100)
-            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_Difficult, base_x + x_offset_column, base_y + base_y_offset*base_i);
+            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_Difficult, base_x + 46, base_y + base_y_offset*base_i);
         else if (catchRate <= 150)
-            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_Medium, base_x + x_offset_column, base_y + base_y_offset*base_i);
+            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_Medium, base_x + 46, base_y + base_y_offset*base_i);
         else if (catchRate <= 200)
-            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_Relaxed, base_x + x_offset_column, base_y + base_y_offset*base_i);
+            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_Relaxed, base_x + 46, base_y + base_y_offset*base_i);
         else
-            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_Easy, base_x + x_offset_column, base_y + base_y_offset*base_i);
+            PrintStatsScreenTextSmall(WIN_STATS_LEFT, gText_Stats_CatchRate_Easy, base_x + 46, base_y + base_y_offset*base_i);
         base_i++;
 
         //Growth rate
@@ -6195,8 +6208,8 @@ static void PrintStatsScreen_Left(u8 taskId)
 static void PrintStatsScreen_Abilities(u8 taskId)
 {
     u16 species = NationalPokedexNumToSpeciesHGSS(sPokedexListItem->dexNum);
-    u8 abilities_x = 5;
-    u8 abilities_y = 3;
+    u8 abilities_x = 9; // ES UX/UI frente D: 5->9, margen izquierdo titulo+descripcion
+    u8 abilities_y = 4; // ES UX/UI frente D: 3->4, titulo centrado en la banda roja
     u16 ability0;
     u16 ability1;
     u16 abilityHidden;
@@ -6207,22 +6220,22 @@ static void PrintStatsScreen_Abilities(u8 taskId)
     {
     #endif
         ability0 = sPokedexView->sPokemonStats.ability0;
-        PrintStatsScreenTextSmallWhite(WIN_STATS_ABILITIES, gAbilityNames[ability0], abilities_x, abilities_y);
-        PrintStatsScreenTextSmall(WIN_STATS_ABILITIES, gAbilityDescriptionPointers[ability0], abilities_x, abilities_y + 14);
+        PrintStatsScreenAbilityName(WIN_STATS_ABILITIES, gAbilityNames[ability0], abilities_x, abilities_y);
+        PrintStatsScreenTextSmall(WIN_STATS_ABILITIES, gAbilityDescriptionPointers[ability0], abilities_x, abilities_y + 13); // ES UX/UI frente D: +14->+13, descripcion centrada en la franja blanca
 
         ability1 = sPokedexView->sPokemonStats.ability1;
         if (ability1 != ability0)
         {
-            PrintStatsScreenTextSmallWhite(WIN_STATS_ABILITIES, gAbilityNames[ability1], abilities_x, abilities_y + 30);
-            PrintStatsScreenTextSmall(WIN_STATS_ABILITIES, gAbilityDescriptionPointers[ability1], abilities_x, abilities_y + 44);
+            PrintStatsScreenAbilityName(WIN_STATS_ABILITIES, gAbilityNames[ability1], abilities_x, abilities_y + 30);
+            PrintStatsScreenTextSmall(WIN_STATS_ABILITIES, gAbilityDescriptionPointers[ability1], abilities_x, abilities_y + 43); // ES UX/UI frente D: +44->+43
         }
     #ifdef POKEMON_EXPANSION
     }
     else //Hidden abilities
     {
         abilityHidden = sPokedexView->sPokemonStats.abilityHidden;
-        PrintStatsScreenTextSmallWhite(WIN_STATS_ABILITIES, gAbilityNames[abilityHidden], abilities_x, abilities_y);
-        PrintStatsScreenTextSmall(WIN_STATS_ABILITIES, gAbilityDescriptionPointers[abilityHidden], abilities_x, abilities_y + 14);
+        PrintStatsScreenAbilityName(WIN_STATS_ABILITIES, gAbilityNames[abilityHidden], abilities_x, abilities_y);
+        PrintStatsScreenTextSmall(WIN_STATS_ABILITIES, gAbilityDescriptionPointers[abilityHidden], abilities_x, abilities_y + 13); // ES UX/UI frente D: +14->+13
     }
     #endif
 }
@@ -6782,12 +6795,11 @@ static u8 PrintEvolutionTargetSpeciesAndMethod(u8 taskId, u16 species, u8 depth,
 
     bool8 left = TRUE;
     u8 base_x = 13+8;
-    u8 base_x_offset = 54+8;
+    u8 base_x_offset = 71; // ES UX/UI frente D: metodo en columna fija x=92 (antes 83/99 segun profundidad)
     u8 base_y = 51;
     u8 base_y_offset = 9;
     u8 base_i = 0;
     u8 times = 0;
-    u8 depth_x = 16;
     bool8 isEevee = FALSE;
 
     #ifdef POKEMON_EXPANSION
@@ -6842,8 +6854,8 @@ static u8 PrintEvolutionTargetSpeciesAndMethod(u8 taskId, u16 species, u8 depth,
         if (gSaveBlock1Ptr->tx_Random_Evolutions && targetSpecies != SPECIES_NONE) //tx_difficulty_challenges
             targetSpecies = GetSpeciesRandomSeeded(targetSpecies, TX_RANDOM_T_EVO, 0);
         #endif
-        CreateCaughtBallEvolutionScreen(targetSpecies, base_x + depth_x*depth-9, base_y + base_y_offset*base_i, 0);
-        HandleTargetSpeciesPrint(taskId, targetSpecies, previousTargetSpecies, base_x + depth_x*depth, base_y, base_y_offset, base_i, isEevee); //evolution mon name
+        CreateCaughtBallEvolutionScreen(targetSpecies, base_x - 9, base_y + base_y_offset*base_i, 0); // ES UX/UI frente D: sin escalon por profundidad
+        HandleTargetSpeciesPrint(taskId, targetSpecies, previousTargetSpecies, base_x, base_y, base_y_offset, base_i, isEevee); //evolution mon name, columna fija (frente D)
 
         switch (gEvolutionTable[species][i].method)
         {
@@ -6961,7 +6973,7 @@ static u8 PrintEvolutionTargetSpeciesAndMethod(u8 taskId, u16 species, u8 depth,
             StringExpandPlaceholders(gStringVar4, gText_EVO_UNKNOWN );
             break;
         }//Switch end
-        PrintInfoScreenTextSmall(gStringVar4, base_x + depth_x*depth+base_x_offset, base_y + base_y_offset*base_i); //Print actual instructions
+        PrintInfoScreenTextSmall(gStringVar4, base_x + base_x_offset, base_y + base_y_offset*base_i); //Print actual instructions, columna fija (frente D)
 
         depth_i += PrintEvolutionTargetSpeciesAndMethod(taskId, targetSpecies, depth+1, base_i+1);
     }//For loop end

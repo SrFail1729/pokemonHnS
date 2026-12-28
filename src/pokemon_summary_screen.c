@@ -3269,21 +3269,21 @@ static void PrintPageNamesAndStats(void)
     PrintTextOnWindow(PSS_LABEL_WINDOW_PROMPT_SWITCH, gText_Switch, stringXPos, 1, 0, 0);
 
     PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_INFO_RENTAL, gText_RentalPkmn, 2, 1, 0, 1);
-    PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_INFO_TYPE, sText_TypeSlashSpaced, 2, 1, 0, 0);
+    PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_INFO_TYPE, sText_TypeSlashSpaced, 2, 0, 0, 0); // ES frente C: centrado vertical en su fila
     statsXPos = 4 + GetStringCenterAlignXOffset(FONT_SMALL, gText_HP4, 40);
-    PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_LEFT, gText_HP4, statsXPos, 1, 0, 1);
+    PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_LEFT, gText_HP4, statsXPos, 0, 0, 1);
     statsXPos = 4 + GetStringCenterAlignXOffset(FONT_SMALL, gText_Attack3, 40);
-    PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_LEFT, gText_Attack3, statsXPos, 17, 0, 1);
+    PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_LEFT, gText_Attack3, statsXPos, 16, 0, 1);
     statsXPos = 4 + GetStringCenterAlignXOffset(FONT_SMALL, gText_Defense3, 40);
-    PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_LEFT, gText_Defense3, statsXPos, 33, 0, 1);
+    PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_LEFT, gText_Defense3, statsXPos, 32, 0, 1);
     statsXPos = 2 + GetStringCenterAlignXOffset(FONT_SMALL, gText_SpAtk4, 36);
-    PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, gText_SpAtk4, statsXPos, 1, 0, 1);
+    PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, gText_SpAtk4, statsXPos, 0, 0, 1);
     statsXPos = 2 + GetStringCenterAlignXOffset(FONT_SMALL, sText_SpDefShort, 36);
-    PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, sText_SpDefShort, statsXPos, 17, 0, 1);
+    PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, sText_SpDefShort, statsXPos, 16, 0, 1);
     statsXPos = 2 + GetStringCenterAlignXOffset(FONT_SMALL, sText_SpeedShort, 36);
-    PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, sText_SpeedShort, statsXPos, 33, 0, 1);
-    PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_EXP, gText_ExpPoints, 6, 1, 0, 1);
-    PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_EXP, gText_NextLv, 6, 17, 0, 1);
+    PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, sText_SpeedShort, statsXPos, 32, 0, 1);
+    PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_EXP, gText_ExpPoints, 6, 0, 0, 1); // ES frente C: PUNTOS DE EXP. centrado en su fila
+    PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_EXP, gText_NextLv, 6, 16, 0, 1); // ES frente C: SIG. NIVEL centrado en su fila
     PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATUS, gText_Status, 2, 1, 0, 1);
     PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_MOVES_POWER_ACC, sText_PowerShort, 2, 1, 0, 1);
     PrintTextOnWindowNarrow(PSS_LABEL_WINDOW_MOVES_POWER_ACC, gText_Accuracy2, 2, 17, 0, 1);
@@ -3489,12 +3489,12 @@ static void PrintMonOTName(void)
     if (InBattleFactory() != TRUE && InSlateportBattleTent() != TRUE)
     {
         windowId = AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ORIGINAL_TRAINER);
-        PrintTextOnWindow(windowId, gText_OTSlash, 2, 1, 0, 1);
+        PrintTextOnWindow(windowId, gText_OTSlash, 2, 0, 0, 1); // ES frente C: centrado vertical en su fila
         x = GetStringWidth(FONT_SMALL, gText_OTSlash, 0) + 5; // ES: hueco tras EO/
         if (sMonSummaryScreen->summary.OTGender == 0)
-            PrintTextOnWindow(windowId, sMonSummaryScreen->summary.OTName, x, 1, 0, 5);
+            PrintTextOnWindow(windowId, sMonSummaryScreen->summary.OTName, x, 0, 0, 5);
         else
-            PrintTextOnWindow(windowId, sMonSummaryScreen->summary.OTName, x, 1, 0, 6);
+            PrintTextOnWindow(windowId, sMonSummaryScreen->summary.OTName, x, 0, 0, 6);
     }
 }
 
@@ -3505,20 +3505,20 @@ static void PrintMonOTID(void)
     {
         ConvertIntToDecimalStringN(StringAppend(StringCopy(gStringVar1, gText_IDNumber2), sText_Space), (u16)sMonSummaryScreen->summary.OTID, STR_CONV_MODE_LEADING_ZEROS, 5);
         xPos = GetStringRightAlignXOffset(FONT_SMALL, gStringVar1, 54);
-        PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ID), gStringVar1, xPos, 1, 0, 1);
+        PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ID), gStringVar1, xPos, 0, 0, 1);
     }
 }
 
 static void PrintMonAbilityName(void)
 {
     u8 ability = GetAbilityBySpecies(sMonSummaryScreen->summary.species, sMonSummaryScreen->summary.abilityNum);
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ABILITY), gAbilityNames[ability], 2, 1, 0, 1);
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ABILITY), gAbilityNames[ability], 4, 0, 0, 1); // ES frente C: margen izquierdo (x 2->4, la M de MAR LLAMAS salia recortada) y centrado vertical
 }
 
 static void PrintMonAbilityDescription(void)
 {
     u8 ability = GetAbilityBySpecies(sMonSummaryScreen->summary.species, sMonSummaryScreen->summary.abilityNum);
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ABILITY), gAbilityDescriptionPointers[ability], 2, 17, 0, 0);
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ABILITY), gAbilityDescriptionPointers[ability], 4, 16, 0, 0); // ES frente C: mismo margen que el nombre y centrado vertical
 }
 
 static void BufferMonTrainerMemo(void)
@@ -3582,7 +3582,7 @@ static void BufferMonTrainerMemo(void)
 
 static void PrintMonTrainerMemo(void)
 {
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_MEMO), gStringVar4, 2, 1, 0, 0);
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_MEMO), gStringVar4, 2, 0, 0, 0); // ES frente C: bloque de 3 lineas centrado vertical
 }
 
 static void BufferNatureString(void)
@@ -3657,8 +3657,8 @@ static void PrintEggOTName(void)
 {
     u32 windowId = AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ORIGINAL_TRAINER);
     u32 width = GetStringWidth(FONT_SMALL, gText_OTSlash, 0) + 5; // ES: hueco tras EO/
-    PrintTextOnWindow(windowId, gText_OTSlash, 2, 1, 0, 1);
-    PrintTextOnWindow(windowId, gText_FiveMarks, width, 1, 0, 1);
+    PrintTextOnWindow(windowId, gText_OTSlash, 2, 0, 0, 1); // ES frente C: centrado vertical en su fila
+    PrintTextOnWindow(windowId, gText_FiveMarks, width, 0, 0, 1);
 }
 
 static void PrintEggOTID(void)
@@ -3668,7 +3668,7 @@ static void PrintEggOTID(void)
     StringAppend(gStringVar1, sText_Space);
     StringAppend(gStringVar1, gText_FiveMarks);
     x = GetStringRightAlignXOffset(FONT_SMALL, gStringVar1, 54);
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ID), gStringVar1, x, 1, 0, 1);
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ID), gStringVar1, x, 0, 0, 1);
 }
 
 static void PrintEggState(void)
@@ -3689,7 +3689,7 @@ static void PrintEggState(void)
     else
         text = gText_EggWillTakeALongTime;
 
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ABILITY), text, 2, 1, 0, 0);
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_ABILITY), text, 4, 0, 0, 0); // ES frente C: mismo margen/centrado que el nombre de habilidad
 }
 
 static void PrintEggMemo(void)
@@ -3713,7 +3713,7 @@ static void PrintEggMemo(void)
         text = gText_OddEggFoundByCouple;
     }
 
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_MEMO), text, 2, 1, 0, 0);
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_MEMO), text, 2, 0, 0, 0);
 }
 
 static void PrintSkillsPageText(void)
@@ -3782,8 +3782,8 @@ static void PrintHeldItemName(void)
         text = gStringVar1;
     }
 
-    x = GetStringCenterAlignXOffset(FONT_SMALL, text, 72) + 6;
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_HELD_ITEM), text, x, 1, 0, 0);
+    x = GetStringCenterAlignXOffset(FONT_SMALL, text, 80); // ES frente C: centrado en la ventana/caja de 80 px (antes 72 + 6, desplazado a la derecha)
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_HELD_ITEM), text, x, 0, 0, 0); // ES frente C: centrado vertical, no pegado abajo
 }
 
 static void PrintRibbonCount(void)
@@ -3802,8 +3802,8 @@ static void PrintRibbonCount(void)
         text = gStringVar4;
     }
 
-    x = GetStringCenterAlignXOffset(FONT_SMALL, text, 70) + 6;
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_RIBBON_COUNT), text, x, 1, 0, 0);
+    x = GetStringCenterAlignXOffset(FONT_SMALL, text, 80); // ES frente C: centrado en la ventana/caja de 80 px (antes 70 + 6)
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_RIBBON_COUNT), text, x, 0, 0, 0); // ES frente C: centrado vertical, no pegado abajo
 }
 
 static void BufferIvOrEvStats(u8 mode)
@@ -3910,7 +3910,7 @@ static void BufferLeftColumnStats(void)
 
 static void PrintLeftColumnStats(void)
 {
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_LEFT), gStringVar4, 4, 1, 0, 0);
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_LEFT), gStringVar4, 4, 0, 0, 0); // ES frente C: valores centrados verticalmente en su fila
 }
 
 static void BufferRightColumnStats(void)
@@ -3927,7 +3927,7 @@ static void BufferRightColumnStats(void)
 
 static void PrintRightColumnStats(void)
 {
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_RIGHT), gStringVar4, 2, 1, 0, 0);
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_RIGHT), gStringVar4, 2, 0, 0, 0); // ES frente C: valores centrados verticalmente en su fila
 }
 
 static void PrintExpPointsNextLevel(void)
@@ -3939,7 +3939,7 @@ static void PrintExpPointsNextLevel(void)
 
     ConvertIntToDecimalStringN(gStringVar1, sum->exp, STR_CONV_MODE_RIGHT_ALIGN, 7);
     x = GetStringRightAlignXOffset(FONT_SMALL, gStringVar1, 40) + 4;
-    PrintTextOnWindow(windowId, gStringVar1, x, 1, 0, 0);
+    PrintTextOnWindow(windowId, gStringVar1, x, 0, 0, 0); // ES frente C: valor centrado en la fila de PUNTOS DE EXP.
 
     if ((gMapHeader.regionMapSectionId == MAPSEC_TRAINER_HILL)
     || (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
@@ -3960,7 +3960,7 @@ static void PrintExpPointsNextLevel(void)
 
     ConvertIntToDecimalStringN(gStringVar1, expToNextLevel, STR_CONV_MODE_RIGHT_ALIGN, 6);
     x = GetStringRightAlignXOffset(FONT_SMALL, gStringVar1, 40) + 4;
-    PrintTextOnWindow(windowId, gStringVar1, x, 17, 0, 0);
+    PrintTextOnWindow(windowId, gStringVar1, x, 16, 0, 0); // ES frente C: valor centrado en la fila de SIG. NIVEL
 }
 
 static void PrintBattleMoves(void)
